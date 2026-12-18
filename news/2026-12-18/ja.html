@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIが見つけた暗号の弱点の警告から2週間、チェーンで何が動いたか | ビットコイン考古学</title>
+<meta name="description" content="12月2日、米政府はAI研究所が見つけた暗号の弱点を理由に、ポスト量子暗号への移行を急ぐよう勧めた。ビットコインの曲線が弱まったという根拠はまだない。それでも2009年の採掘報酬や取引所の金庫が、公開鍵の出ていない新しいアドレスへ大量に移された。8つのニュースを選び、確かめられる数字はブロックデータで読み直した。">
+<link rel="canonical" href="https://btc.habitschool.kr/news/2026-12-18/ja.html">
+<link rel="alternate" hreflang="ko" href="https://btc.habitschool.kr/news/2026-12-18/index.html">
+<link rel="alternate" hreflang="en" href="https://btc.habitschool.kr/news/2026-12-18/en.html">
+<link rel="alternate" hreflang="ja" href="https://btc.habitschool.kr/news/2026-12-18/ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://btc.habitschool.kr/news/2026-12-18/zh.html">
+<link rel="alternate" hreflang="es" href="https://btc.habitschool.kr/news/2026-12-18/es.html">
+<link rel="alternate" hreflang="x-default" href="https://btc.habitschool.kr/news/2026-12-18/en.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ビットコイン考古学">
+<meta property="og:title" content="AIが見つけた暗号の弱点の警告から2週間、チェーンで何が動いたか | ビットコイン考古学">
+<meta property="og:description" content="12月2日、米政府はAI研究所が見つけた暗号の弱点を理由に、ポスト量子暗号への移行を急ぐよう勧めた。ビットコインの曲線が弱まったという根拠はまだない。それでも2009年の採掘報酬や取引所の金庫が、公開鍵の出ていない新しいアドレスへ大量に移された。8つのニュースを選び、確かめられる数字はブロックデータで読み直した。">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://btc.habitschool.kr/img/thumb.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="ビットコイン考古学 — チェーンニュース" href="../../feed-ja.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23120d0b'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%23ff4a1c'%3E00%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+JP:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "AIが見つけた暗号の弱点の警告から2週間、チェーンで何が動いたか", "description": "12月2日、米政府はAI研究所が見つけた暗号の弱点を理由に、ポスト量子暗号への移行を急ぐよう勧めた。ビットコインの曲線が弱まったという根拠はまだない。それでも2009年の採掘報酬や取引所の金庫が、公開鍵の出ていない新しいアドレスへ大量に移された。8つのニュースを選び、確かめられる数字はブロックデータで読み直した。", "inLanguage": "ja", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "author": {"@type": "Organization", "name": "ビットコイン考古学"}, "publisher": {"@type": "Organization", "name": "ビットコイン考古学"}, "about": [{"@type": "Thing", "name": "Bitcoin"}], "isAccessibleForFree": true, "url": "https://btc.habitschool.kr/news/2026-12-18/ja.html", "image": "https://btc.habitschool.kr/img/thumb.png", "mainEntityOfPage": "https://btc.habitschool.kr/news/2026-12-18/ja.html"}</script>
+<style>:root{color-scheme:light dark;--acc:light-dark(#ff4a1c,#ff5a2e);--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f2ece6);--mute:light-dark(#5b5753,#a89f97);--rule:light-dark(#e2dfdc,#2e2522);--soft:light-dark(#f4f2f0,#1c1512);--ok:light-dark(#1d7a46,#4cc38a);--part:light-dark(#9a6a00,#e0a83a);--off:light-dark(#5b5753,#a89f97);--bad:light-dark(#b3261e,#ff7a6b);
+--body:"Instrument Sans","Noto Sans KR",system-ui,sans-serif;--head:"Sofia Sans Condensed","Noto Sans KR",sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+.l-ja{--body:"Instrument Sans","Noto Sans JP",system-ui,sans-serif;--head:"Sofia Sans Condensed","Noto Sans JP",sans-serif}
+.l-zh{--body:"Instrument Sans","Noto Sans SC",system-ui,sans-serif;--head:"Sofia Sans Condensed","Noto Sans SC",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--body);-webkit-text-size-adjust:100%}
+.l-ja h1,.l-zh h1,.l-ja h2,.l-zh h2,.l-ko h1,.l-ko h2{word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}
+a:hover{color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.top{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:12px clamp(16px,4vw,40px);border-bottom:1px solid var(--rule);background:#120d0b;color:#f2ece6}
+.brand{font:800 20px/1 var(--head);text-decoration:none;letter-spacing:.01em}
+.brand::before{content:"00";font:700 12px/1 var(--mono);background:#ff4a1c;color:#120d0b;border-radius:4px;padding:4px 5px;margin-right:8px;vertical-align:2px}
+.langs{display:flex;gap:4px;flex-wrap:wrap}
+.langs a{font-size:13px;text-decoration:none;padding:4px 9px;border-radius:99px;border:1px solid #3a2f2a}
+.langs a[aria-current]{background:#ff5a2e;border-color:#ff5a2e;color:#120d0b;font-weight:600}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(28px,6vw,64px) clamp(16px,4vw,24px) 40px}
+.k{font:600 13px/1.5 var(--body);color:var(--acc);margin:0 0 10px;letter-spacing:.02em}
+h1{font:800 clamp(32px,5.4vw,52px)/1.08 var(--head);margin:0 0 16px;letter-spacing:-.005em}
+.lede{font-size:clamp(17px,2.2vw,19px);color:var(--mute);margin:0 0 28px}
+.legend{list-style:none;padding:14px 16px;margin:0 0 28px;background:var(--soft);border-radius:10px;display:grid;gap:6px;font-size:14px;color:var(--mute)}
+.legend .kind{margin-right:8px}
+.kind{display:inline-block;font:600 12px/1 var(--body);padding:5px 8px;border-radius:5px;border:1px solid currentColor;white-space:nowrap}
+.k-confirmed{color:var(--ok)}.k-partial{color:var(--part)}.k-not_chain{color:var(--off)}.k-disputed{color:var(--bad)}
+.toc{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:6px 0;margin:0 0 12px}
+.toc ol{margin:8px 0;padding-left:22px;font-size:15px}
+.toc li{margin:4px 0}
+.it{padding:30px 0;border-bottom:1px solid var(--rule)}
+.meta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 8px;font:13px/1.4 var(--body);color:var(--mute)}
+.it h2{font:800 clamp(24px,3.6vw,32px)/1.15 var(--head);margin:0 0 12px}
+.it h2 a{text-decoration:none}
+.it p{margin:0 0 12px}
+.chain{margin:16px 0 14px;padding:14px 16px;border-left:3px solid var(--acc);background:var(--soft);border-radius:0 8px 8px 0}
+.chain h3{font:600 13px/1.4 var(--body);color:var(--acc);margin:0 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.chain p{font-size:15px}
+.chain dl{margin:8px 0 0;display:grid;gap:6px}
+.chain dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;border-top:1px dashed var(--rule);padding-top:6px}
+.chain dt{font-size:14px;color:var(--mute)}
+.chain dd{margin:0;font:600 14px/1.5 var(--mono);overflow-wrap:anywhere}
+.chain .how{font-size:13px;color:var(--mute);margin:10px 0 0}
+.rel,.src{font-size:14px;color:var(--mute)}
+.src a{overflow-wrap:anywhere}
+.note{font-size:14px;color:var(--mute);margin-top:28px}
+.issues{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.issues a{display:grid;gap:4px;padding:18px;border:1px solid var(--rule);border-radius:10px;text-decoration:none}
+.issues a:hover{border-color:var(--acc)}
+.issues time{font:600 13px var(--body);color:var(--acc)}
+.issues b{font:800 22px/1.2 var(--head)}
+.issues span{color:var(--mute);font-size:15px}
+.foot{border-top:1px solid var(--rule);padding:24px clamp(16px,4vw,40px) 40px;font-size:14px;color:var(--mute);text-align:center}
+.foot p{margin:6px auto;max-width:640px}
+</style>
+</head>
+<body class="l-ja">
+<header class="top"><a class="brand" href="../../index.html">ビットコイン考古学</a><nav class="langs" aria-label="言語"><a href="index.html" hreflang="ko" lang="ko">한국어</a><a href="en.html" hreflang="en" lang="en">English</a><a href="ja.html" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="es.html" hreflang="es" lang="es">Español</a></nav></header>
+<main class="wrap">
+<p class="k">チェーンニュース · <time datetime="2026-12-18">2026年12月18日</time> · 2026年11月18日〜2026年12月18日のニュース</p>
+<h1>AIが見つけた暗号の弱点の警告から2週間、チェーンで何が動いたか</h1>
+<p class="lede">12月2日、米政府はAI研究所が見つけた暗号の弱点を理由に、ポスト量子暗号への移行を急ぐよう勧めた。ビットコインの曲線が弱まったという根拠はまだない。それでも2009年の採掘報酬や取引所の金庫が、公開鍵の出ていない新しいアドレスへ大量に移された。8つのニュースを選び、確かめられる数字はブロックデータで読み直した。</p>
+<ul class="legend"><li><span class="kind k-confirmed">チェーンで確認</span>ブロックと取引のデータから直接確かめたもの</li><li><span class="kind k-partial">一部確認</span>数字はチェーンで確かめたが、「誰が」「なぜ」は発表や報道に頼るもの</li><li><span class="kind k-not_chain">チェーン外の出来事</span>チェーンに痕跡が残らない出来事なので、公式文書と報道だけでまとめたもの</li><li><span class="kind k-disputed">論争・未定</span>まだ決まっていないか、解釈が分かれるもの</li></ul>
+<nav class="toc"><ol><li><a href="#nsa-ai-cryptography">米政府「ポスト量子暗号へ直ちに移行を」 AI研究所が見つけた弱点が理由</a></li><li><a href="#early-miner-sweep">2009年に採掘された報酬数百個が17年ぶりに動いた</a></li><li><a href="#binance-cold-wallet">バイナンス、最も有名なコールドウォレットから24万8千BTCを3時間で移した</a></li><li><a href="#upbit-bithumb-migration">Upbit がビットコインのコールドウォレット移行を完了、Bithumb は1月末まで 移した量は報道で10倍の差</a></li><li><a href="#exposed-supply-share">「量子に露出したビットコイン」36%から33%へ 数え方で変わる</a></li><li><a href="#developers-pq-plan">開発者9人「ポスト量子署名を最優先に」 1月末までに草案、有効化の予定はなし</a></li><li><a href="#difficulty-swings">採掘難易度 −9.13%、+7.61%、−7.18% 1か月で3度大きく揺れた</a></li><li><a href="#fee-0-98-btc">報じられていない失敗? 109バイトの取引が手数料に0.98 BTCを払った</a></li></ol></nav>
+<article class="it" id="nsa-ai-cryptography">
+<p class="meta"><time datetime="2026-12-02">2026年12月2日</time><span class="kind k-not_chain">チェーン外の出来事</span></p>
+<h2><a href="#nsa-ai-cryptography">米政府「ポスト量子暗号へ直ちに移行を」 AI研究所が見つけた弱点が理由</a></h2>
+<p>米国家安全保障局(NSA)は12月2日、国家安全保障システムの運用者にポスト量子暗号(PQC)への移行を急ぐよう勧めた。AI企業が非公開で伝えた発見が理由だった。12月5日、AnthropicとOpenAIは未公開モデルの試験中に、一部の暗号の数学的な弱点をそれぞれ見つけたと発表した。どのアルゴリズムかは明かさず、差し迫った脅威ではなく、NISTのポスト量子暗号標準には影響しないとした。</p>
+<div class="chain"><h3>確かめたこと</h3><p>このニュース自体はチェーンに痕跡を残さない。確かめたことは一つ。これまでの政府文書にも2社の発表にも、ビットコインが使う曲線(secp256k1)が弱まったという記述はない。「ビットコインの暗号が破られた」という投稿は根拠のない推測だ。</p></div>
+<p class="rel">関連する話: <a href="../../index.html#qkeys">露出した公開鍵</a></p>
+<p class="src">出典: <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" rel="noopener nofollow" target="_blank">NSA</a> · <a href="https://www.anthropic.com/news/joint-statement-cryptography" rel="noopener nofollow" target="_blank">Anthropic · OpenAI</a> · <a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" rel="noopener nofollow" target="_blank">TechCrunch</a></p>
+</article>
+<article class="it" id="early-miner-sweep">
+<p class="meta"><time datetime="2026-12-03">2026年12月3日</time><span class="kind k-partial">一部確認</span></p>
+<h2><a href="#early-miner-sweep">2009年に採掘された報酬数百個が17年ぶりに動いた</a></h2>
+<p>12月2日から、2009〜2010年のブロックの50 BTCの採掘報酬が一つずつ新しいアドレスへ移された。Galaxy Researchは12月11日までに397個、19,860 BTCと数え、サトシの採掘パターンとは合わないとみた。すべて同じ人のものか、なぜ今動かしたのかはチェーンからはわからない。</p>
+<div class="chain"><h3>チェーンで見たこと</h3><p>見本として取引3件を直接読んだ。3件とも、公開鍵がそのまま見えるP2PK出力から2009年のブロックの報酬50 BTCを取り出し、公開鍵がまだ出ていない新しいP2WSHアドレス一つへ送っていた。報道ごとに総額が9,450〜20,250 BTCと違うのは、数えた日が違うためだ。</p><dl><div><dt>取引1が取り出した報酬のブロック</dt><dd><a href="https://mempool.space/tx/bb008701cb9c9f858e64b8c49b03c0f8c27e0201082fb23db42e260815ad9fe7" rel="noopener" target="_blank">29,989</a></dd></div><div><dt>取引1の送り元の出力の種類</dt><dd><a href="https://mempool.space/tx/bb008701cb9c9f858e64b8c49b03c0f8c27e0201082fb23db42e260815ad9fe7" rel="noopener" target="_blank">P2PK</a></dd></div><div><dt>取引1の受け取り側アドレスの種類</dt><dd><a href="https://mempool.space/tx/bb008701cb9c9f858e64b8c49b03c0f8c27e0201082fb23db42e260815ad9fe7" rel="noopener" target="_blank">P2WSH</a></dd></div><div><dt>取引1が入った時刻</dt><dd><a href="https://mempool.space/tx/bb008701cb9c9f858e64b8c49b03c0f8c27e0201082fb23db42e260815ad9fe7" rel="noopener" target="_blank">2026-12-03 07:58 UTC</a></dd></div><div><dt>取引2が取り出した報酬のブロック</dt><dd><a href="https://mempool.space/tx/db8166ccc8e8a99a87c226e45e349bbd3a496f52b4e4b934950db827d6681032" rel="noopener" target="_blank">33,935</a></dd></div><div><dt>取引3が取り出した報酬のブロック</dt><dd><a href="https://mempool.space/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140" rel="noopener" target="_blank">30,178</a></dd></div><div><dt>取引3が入った時刻</dt><dd><a href="https://mempool.space/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140" rel="noopener" target="_blank">2026-12-05 10:53 UTC</a></dd></div></dl><p class="how">数字はこのページを作った時点でブロックデータ(blockstream.info API)から読んだ値。押すとブロックエクスプローラーで同じ値が見られる。</p></div>
+<p class="rel">関連する話: <a href="../../index.html#patoshi">パトシ・パターン</a></p>
+<p class="src">出典: <a href="https://www.galaxy.com/insights/research/bitcoin-post-quantum-address-migration" rel="noopener nofollow" target="_blank">Galaxy Research</a> · <a href="https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781" rel="noopener nofollow" target="_blank">The Block</a></p>
+</article>
+<article class="it" id="binance-cold-wallet">
+<p class="meta"><time datetime="2026-12-06">2026年12月6日</time><span class="kind k-partial">一部確認</span></p>
+<h2><a href="#binance-cold-wallet">バイナンス、最も有名なコールドウォレットから24万8千BTCを3時間で移した</a></h2>
+<p>バイナンスは12月5日、公開鍵がチェーンに出たことのないアドレスへコールドウォレットの資産を移すと発表し、6日に実際に移した。Galaxyは旧アドレス9個から計340,525.76 BTCが移ったと数えた。バイナンスは、アドレスを変えるだけで量子耐性が得られるわけではないと付け加えた。</p>
+<div class="chain"><h3>チェーンで見たこと</h3><p>アドレス34xp4v…から12月6日14時19分〜17時30分(UTC)、ブロック979,022〜979,037にわたって大口送金6件が出ており、合計は248,597 BTC。受け取り側はすべて新しいP2WPKHアドレスだ。こうしたアドレスも一度使えば公開鍵が出るので、永続的に「量子安全」ではない。このアドレスがバイナンスのものだという点は、同社の準備金証明と発表に頼る。</p><dl><div><dt>最初の大口送金のブロック</dt><dd><a href="https://mempool.space/tx/d08aad8d7aec8d6d5535fdd79e3c5f7dc77f95635b23a0e63abd6b217be8dda2" rel="noopener" target="_blank">979,022</a></dd></div><div><dt>最大の1回の送金</dt><dd><a href="https://mempool.space/tx/6d40173f2afdd9c4589b98056d03b0d745383a88e93dea34f949ed76316d102b" rel="noopener" target="_blank">65,999.99998482 BTC</a></dd></div><div><dt>受け取り側アドレスの種類</dt><dd><a href="https://mempool.space/tx/6d40173f2afdd9c4589b98056d03b0d745383a88e93dea34f949ed76316d102b" rel="noopener" target="_blank">P2WPKH</a></dd></div><div><dt>最後の送金のブロック</dt><dd><a href="https://mempool.space/tx/0913c4a23812a635ba979b8ed50952fcce1664fda66ae942ccb207bd5e919285" rel="noopener" target="_blank">979,037</a></dd></div><div><dt>旧アドレスの残高</dt><dd><a href="https://mempool.space/address/34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo" rel="noopener" target="_blank">0.03972387 BTC</a></dd></div></dl><p class="how">数字はこのページを作った時点でブロックデータ(blockstream.info API)から読んだ値。押すとブロックエクスプローラーで同じ値が見られる。</p></div>
+<p class="rel">関連する話: <a href="../../index.html#whale">8万BTCの移動</a></p>
+<p class="src">出典: <a href="https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears" rel="noopener nofollow" target="_blank">Decrypt</a> · <a href="https://bitbo.io/news/quantum-exposed-bitcoin-supply-falls/" rel="noopener nofollow" target="_blank">Bitbo (Galaxy)</a></p>
+</article>
+<article class="it" id="upbit-bithumb-migration">
+<p class="meta"><time datetime="2026-12-10">2026年12月10日</time><span class="kind k-disputed">論争・未定</span></p>
+<h2><a href="#upbit-bithumb-migration">Upbit がビットコインのコールドウォレット移行を完了、Bithumb は1月末まで 移した量は報道で10倍の差</a></h2>
+<p>Upbitは12月10日の告知で、コールドウォレットのビットコインを新しいウォレットへ移し、残高やサービスに影響はないと説明した。Bithumbは11日、公開鍵が出ていないアドレスへ1月末まで段階的に移すと発表した。Upbitは「量子アップグレード」を口実にコインの送金を求める詐欺に注意するよう呼びかけた。</p>
+<div class="chain"><h3>確かめたこと</h3><p>Upbitは移した量を明かしていない。報道された数字は1万8千BTC(ヘラルド経済)、約18万7千BTC(BlockTempo)、200,940 BTC(Galaxy)と10倍以上の差がある。最後の数字は、Dunamuが9月末に顧客分として保管していたとされる175,473 BTCより大きい。取引所がアドレスを公開していないため、どれが正しいかはまだチェーンで決められない。</p></div>
+<p class="src">出典: <a href="https://www.upbit.com/service_center/notice?id=1b4b0aa5-1c27-4eaf-92b9-bd349e3b8c38&amp;view=share" rel="noopener nofollow" target="_blank">Upbit</a> · <a href="https://crypto.news/upbit-bitcoin-cold-wallet-migration-quantum-security/" rel="noopener nofollow" target="_blank">crypto.news</a> · <a href="https://www.blocktempo.com/upbit-moves-186939-bitcoin-new-cold-wallets-quantum-scam-warning/" rel="noopener nofollow" target="_blank">BlockTempo</a></p>
+</article>
+<article class="it" id="exposed-supply-share">
+<p class="meta"><time datetime="2026-12-11">2026年12月11日</time><span class="kind k-disputed">論争・未定</span></p>
+<h2><a href="#exposed-supply-share">「量子に露出したビットコイン」36%から33%へ 数え方で変わる</a></h2>
+<p>Chainalysisは、1週間あまりで300億ドルを超えるビットコインが公開鍵の出たアドレスを離れ、露出の割合が35.9%から33%に下がったとみた。Galaxyも36%から33%と数えた。15年以上眠っていた23,100 BTCが30日間で動き、これまでの記録の10倍だったという集計も出た。</p>
+<div class="chain"><h3>確かめたこと</h3><p>「露出」をどう数えるかで出発点は35.4〜36%に分かれる。タップルート(P2TR)出力を含めるか、すでに一度使ったアドレスに残る資金を含めるかが違う。Delving Bitcoinに投稿された独自集計は、ブロック975,019時点で7,164,754 BTC、未使用出力価値の35.6%と数えた。33%へという方向は正しいが、正確な値は方法で変わる。</p></div>
+<p class="rel">関連する話: <a href="../../index.html#qkeys">露出した公開鍵</a></p>
+<p class="src">出典: <a href="https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/" rel="noopener nofollow" target="_blank">Chainalysis</a> · <a href="https://delvingbitcoin.org/t/how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019/3088" rel="noopener nofollow" target="_blank">Delving Bitcoin</a> · <a href="https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy" rel="noopener nofollow" target="_blank">Cointelegraph</a></p>
+</article>
+<article class="it" id="developers-pq-plan">
+<p class="meta"><time datetime="2026-12-04">2026年12月4日</time><span class="kind k-disputed">論争・未定</span></p>
+<h2><a href="#developers-pq-plan">開発者9人「ポスト量子署名を最優先に」 1月末までに草案、有効化の予定はなし</a></h2>
+<p>ピーター・ウーレら開発者9人は個人の立場で出した共同声明で、ポスト量子署名方式、スクリプトへの組み込み、新しい出力形式の草案を2027年1月末までに作るとした。続いてP-521曲線とハッシュベース署名SHRINCSを組み合わせる設計が出され、SHRINCSはBIP-363の番号を得た。古い曲線の経路を強制的に止める「トリップワイヤー」規則には反対が多い。</p>
+<div class="chain"><h3>確かめたこと</h3><p>声明は、具体的な攻撃は知らず、非公開の情報もないと書いている。BIP-360、361、363のどれにも有効化の日程はない。「ビットコインが曲線を変える」という記事は早すぎる。</p></div>
+<p class="rel">関連する話: <a href="../../index.html#qdebate">凍結論争</a></p>
+<p class="src">出典: <a href="https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166" rel="noopener nofollow" target="_blank">Delving Bitcoin</a> · <a href="https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" rel="noopener nofollow" target="_blank">Delving Bitcoin</a> · <a href="https://github.com/bitcoin/bips/pull/2407" rel="noopener nofollow" target="_blank">GitHub bips #2407</a></p>
+</article>
+<article class="it" id="difficulty-swings">
+<p class="meta"><time datetime="2026-12-12">2026年12月12日</time><span class="kind k-confirmed">チェーンで確認</span></p>
+<h2><a href="#difficulty-swings">採掘難易度 −9.13%、+7.61%、−7.18% 1か月で3度大きく揺れた</a></h2>
+<p>採掘収益が底値近くにとどまるなか、難易度は11月14日、11月27日、12月12日と続けて大きく変わった。12月12日には11月27日の上昇分以上に下がった。ハッシュレートが1年前より約8%低いという集計も出た。</p>
+<div class="chain"><h3>チェーンで見たこと</h3><p>3つの調整ブロックの難易度をブロックヘッダーから直接読んだ。一部の記事は12月12日の調整ブロックを「976,776」、難易度を「1.3468兆」と書いた。実際のブロックは979,776で、難易度は約134.68兆だ。</p><dl><div><dt>11月14日の調整(ブロック975,744)</dt><dd><a href="https://mempool.space/block/0000000000000000000123e2681e2f82acdcb9430a15eec24cc85b400691d479" rel="noopener" target="_blank">134,823,837,323,273</a></dd></div><div><dt>11月27日の調整(ブロック977,760)</dt><dd><a href="https://mempool.space/block/0000000000000000000141189eb49e8b217f8e8dc9871358c4661d9f13f345cc" rel="noopener" target="_blank">145,088,938,867,954</a></dd></div><div><dt>12月12日の調整(ブロック979,776)</dt><dd><a href="https://mempool.space/block/00000000000000000000c067ef208d790c0c7412a13491415298d39117cb8324" rel="noopener" target="_blank">134,676,186,573,114</a></dd></div><div><dt>ブロック979,776の採掘時刻</dt><dd><a href="https://mempool.space/block/00000000000000000000c067ef208d790c0c7412a13491415298d39117cb8324" rel="noopener" target="_blank">2026-12-12 07:16 UTC</a></dd></div></dl><p class="how">数字はこのページを作った時点でブロックデータ(blockstream.info API)から読んだ値。押すとブロックエクスプローラーで同じ値が見られる。</p></div>
+<p class="rel">関連する話: <a href="../../index.html#retarget">最初の難易度調整</a></p>
+<p class="src">出典: <a href="https://mempool.space/api/v1/mining/difficulty-adjustments/3m" rel="noopener nofollow" target="_blank">mempool.space</a> · <a href="https://news.bitcoin.com/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival" rel="noopener nofollow" target="_blank">Bitcoin.com News</a></p>
+</article>
+<article class="it" id="fee-0-98-btc">
+<p class="meta"><time datetime="2026-11-29">2026年11月29日</time><span class="kind k-confirmed">チェーンで確認</span></p>
+<h2><a href="#fee-0-98-btc">報じられていない失敗? 109バイトの取引が手数料に0.98 BTCを払った</a></h2>
+<p>11月29日のブロック978,066に入ったある取引は、約0.02 BTCを送るのに手数料を0.98 BTC近く払った。このブロックの手数料全体の95%がこの取引一つから出ている。探した範囲では、これを取り上げた報道はない。</p>
+<div class="chain"><h3>チェーンで見たこと</h3><p>取引の大きさは109vBで、1vBあたり約90万サトシを払った計算だ。失敗か意図的かはチェーンだけではわからない。初めてのことではない。2023年11月にはブロック818,087のある取引が手数料に83.65 BTCを払った。</p><dl><div><dt>払った手数料</dt><dd><a href="https://mempool.space/tx/4d4fd16c8c7add18612adb8c10339bd355f69ecbbdfb4d53d96b1e7e42e38de4" rel="noopener" target="_blank">0.97970918 BTC</a></dd></div><div><dt>実際に送った金額</dt><dd><a href="https://mempool.space/tx/4d4fd16c8c7add18612adb8c10339bd355f69ecbbdfb4d53d96b1e7e42e38de4" rel="noopener" target="_blank">0.02028698 BTC</a></dd></div><div><dt>取引の大きさ</dt><dd><a href="https://mempool.space/tx/4d4fd16c8c7add18612adb8c10339bd355f69ecbbdfb4d53d96b1e7e42e38de4" rel="noopener" target="_blank">109 vB</a></dd></div><div><dt>ブロック978,066の手数料合計</dt><dd><a href="https://mempool.space/block/0000000000000000000170e40ce9053f88cc93891e11b5b0ece5a4705e0d1b73" rel="noopener" target="_blank">1.02534835 BTC</a></dd></div><div><dt>2023年のブロック818,087の取引の手数料</dt><dd><a href="https://mempool.space/tx/b5a2af5845a8d3796308ff9840e567b14cf6bb158ff26c999e6f9a1f5448f9aa" rel="noopener" target="_blank">83.65497568 BTC</a></dd></div></dl><p class="how">数字はこのページを作った時点でブロックデータ(blockstream.info API)から読んだ値。押すとブロックエクスプローラーで同じ値が見られる。</p></div>
+<p class="src">出典: <a href="https://mempool.space/tx/4d4fd16c8c7add18612adb8c10339bd355f69ecbbdfb4d53d96b1e7e42e38de4" rel="noopener nofollow" target="_blank">mempool.space</a></p>
+</article>
+<p class="note">要約は出典を読んで書き直したもの。投資助言ではない。数字ごとにブロックや取引へのリンクを付け、もう一度確かめられるようにした。</p>
+</main>
+<footer class="foot"><p>ビットコイン考古学は、ビットコインの話を実際のブロックと取引の原本で計算し直して確かめる。</p><p><a href="../../index.html">21の話の検証を見る</a> · <a href="../../news/ja.html">過去のチェーンニュース</a> · <a href="../../feed-ja.xml">RSS</a></p></footer>
+</body>
+</html>
