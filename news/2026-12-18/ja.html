@@ -91,7 +91,7 @@ h1{font:800 clamp(32px,5.4vw,52px)/1.08 var(--head);margin:0 0 16px;letter-spaci
 <h2><a href="#nsa-ai-cryptography">米政府「ポスト量子暗号へ直ちに移行を」 AI研究所が見つけた弱点が理由</a></h2>
 <p>米国家安全保障局(NSA)は12月2日、国家安全保障システムの運用者にポスト量子暗号(PQC)への移行を急ぐよう勧めた。AI企業が非公開で伝えた発見が理由だった。12月5日、AnthropicとOpenAIは未公開モデルの試験中に、一部の暗号の数学的な弱点をそれぞれ見つけたと発表した。どのアルゴリズムかは明かさず、差し迫った脅威ではなく、NISTのポスト量子暗号標準には影響しないとした。</p>
 <div class="chain"><h3>確かめたこと</h3><p>このニュース自体はチェーンに痕跡を残さない。確かめたことは一つ。これまでの政府文書にも2社の発表にも、ビットコインが使う曲線(secp256k1)が弱まったという記述はない。「ビットコインの暗号が破られた」という投稿は根拠のない推測だ。</p></div>
-<p class="rel">関連する話: <a href="../../index.html#qkeys">露出した公開鍵</a></p>
+<p class="rel">関連する話: <a href="../../story/bitcoin-quantum-exposed-public-keys/ja.html">露出した公開鍵</a></p>
 <p class="src">出典: <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" rel="noopener nofollow" target="_blank">NSA</a> · <a href="https://www.anthropic.com/news/joint-statement-cryptography" rel="noopener nofollow" target="_blank">Anthropic · OpenAI</a> · <a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" rel="noopener nofollow" target="_blank">TechCrunch</a></p>
 </article>
 <article class="it" id="early-miner-sweep">
@@ -99,7 +99,7 @@ h1{font:800 clamp(32px,5.4vw,52px)/1.08 var(--head);margin:0 0 16px;letter-spaci
 <h2><a href="#early-miner-sweep">2009年に採掘された報酬数百個が17年ぶりに動いた</a></h2>
 <p>12月2日から、2009〜2010年のブロックの50 BTCの採掘報酬が一つずつ新しいアドレスへ移された。Galaxy Researchは12月11日までに397個、19,860 BTCと数え、サトシの採掘パターンとは合わないとみた。すべて同じ人のものか、なぜ今動かしたのかはチェーンからはわからない。</p>
 <div class="chain"><h3>チェーンで見たこと</h3><p>見本として取引3件を直接読んだ。3件とも、公開鍵がそのまま見えるP2PK出力から2009年のブロックの報酬50 BTCを取り出し、公開鍵がまだ出ていない新しいP2WSHアドレス一つへ送っていた。報道ごとに総額が9,450〜20,250 BTCと違うのは、数えた日が違うためだ。</p><dl><div><dt>取引1が取り出した報酬のブロック</dt><dd><a href="https://mempool.space/tx/bb008701cb9c9f858e64b8c49b03c0f8c27e0201082fb23db42e260815ad9fe7" rel="noopener" target="_blank">29,989</a></dd></div><div><dt>取引1の送り元の出力の種類</dt><dd><a href="https://mempool.space/tx/bb008701cb9c9f858e64b8c49b03c0f8c27e0201082fb23db42e260815ad9fe7" rel="noopener" target="_blank">P2PK</a></dd></div><div><dt>取引1の受け取り側アドレスの種類</dt><dd><a href="https://mempool.space/tx/bb008701cb9c9f858e64b8c49b03c0f8c27e0201082fb23db42e260815ad9fe7" rel="noopener" target="_blank">P2WSH</a></dd></div><div><dt>取引1が入った時刻</dt><dd><a href="https://mempool.space/tx/bb008701cb9c9f858e64b8c49b03c0f8c27e0201082fb23db42e260815ad9fe7" rel="noopener" target="_blank">2026-12-03 07:58 UTC</a></dd></div><div><dt>取引2が取り出した報酬のブロック</dt><dd><a href="https://mempool.space/tx/db8166ccc8e8a99a87c226e45e349bbd3a496f52b4e4b934950db827d6681032" rel="noopener" target="_blank">33,935</a></dd></div><div><dt>取引3が取り出した報酬のブロック</dt><dd><a href="https://mempool.space/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140" rel="noopener" target="_blank">30,178</a></dd></div><div><dt>取引3が入った時刻</dt><dd><a href="https://mempool.space/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140" rel="noopener" target="_blank">2026-12-05 10:53 UTC</a></dd></div></dl><p class="how">数字はこのページを作った時点でブロックデータ(blockstream.info API)から読んだ値。押すとブロックエクスプローラーで同じ値が見られる。</p></div>
-<p class="rel">関連する話: <a href="../../index.html#patoshi">パトシ・パターン</a></p>
+<p class="rel">関連する話: <a href="../../story/patoshi-pattern-satoshi-coins/ja.html">パトシ・パターン</a></p>
 <p class="src">出典: <a href="https://www.galaxy.com/insights/research/bitcoin-post-quantum-address-migration" rel="noopener nofollow" target="_blank">Galaxy Research</a> · <a href="https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781" rel="noopener nofollow" target="_blank">The Block</a></p>
 </article>
 <article class="it" id="binance-cold-wallet">
@@ -107,7 +107,7 @@ h1{font:800 clamp(32px,5.4vw,52px)/1.08 var(--head);margin:0 0 16px;letter-spaci
 <h2><a href="#binance-cold-wallet">バイナンス、最も有名なコールドウォレットから24万8千BTCを3時間で移した</a></h2>
 <p>バイナンスは12月5日、公開鍵がチェーンに出たことのないアドレスへコールドウォレットの資産を移すと発表し、6日に実際に移した。Galaxyは旧アドレス9個から計340,525.76 BTCが移ったと数えた。バイナンスは、アドレスを変えるだけで量子耐性が得られるわけではないと付け加えた。</p>
 <div class="chain"><h3>チェーンで見たこと</h3><p>アドレス34xp4v…から12月6日14時19分〜17時30分(UTC)、ブロック979,022〜979,037にわたって大口送金6件が出ており、合計は248,597 BTC。受け取り側はすべて新しいP2WPKHアドレスだ。こうしたアドレスも一度使えば公開鍵が出るので、永続的に「量子安全」ではない。このアドレスがバイナンスのものだという点は、同社の準備金証明と発表に頼る。</p><dl><div><dt>最初の大口送金のブロック</dt><dd><a href="https://mempool.space/tx/d08aad8d7aec8d6d5535fdd79e3c5f7dc77f95635b23a0e63abd6b217be8dda2" rel="noopener" target="_blank">979,022</a></dd></div><div><dt>最大の1回の送金</dt><dd><a href="https://mempool.space/tx/6d40173f2afdd9c4589b98056d03b0d745383a88e93dea34f949ed76316d102b" rel="noopener" target="_blank">65,999.99998482 BTC</a></dd></div><div><dt>受け取り側アドレスの種類</dt><dd><a href="https://mempool.space/tx/6d40173f2afdd9c4589b98056d03b0d745383a88e93dea34f949ed76316d102b" rel="noopener" target="_blank">P2WPKH</a></dd></div><div><dt>最後の送金のブロック</dt><dd><a href="https://mempool.space/tx/0913c4a23812a635ba979b8ed50952fcce1664fda66ae942ccb207bd5e919285" rel="noopener" target="_blank">979,037</a></dd></div><div><dt>旧アドレスの残高</dt><dd><a href="https://mempool.space/address/34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo" rel="noopener" target="_blank">0.03972387 BTC</a></dd></div></dl><p class="how">数字はこのページを作った時点でブロックデータ(blockstream.info API)から読んだ値。押すとブロックエクスプローラーで同じ値が見られる。</p></div>
-<p class="rel">関連する話: <a href="../../index.html#whale">8万BTCの移動</a></p>
+<p class="rel">関連する話: <a href="../../story/80000-btc-whale-july-2025/ja.html">8万BTCの移動</a></p>
 <p class="src">出典: <a href="https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears" rel="noopener nofollow" target="_blank">Decrypt</a> · <a href="https://bitbo.io/news/quantum-exposed-bitcoin-supply-falls/" rel="noopener nofollow" target="_blank">Bitbo (Galaxy)</a></p>
 </article>
 <article class="it" id="upbit-bithumb-migration">
@@ -122,7 +122,7 @@ h1{font:800 clamp(32px,5.4vw,52px)/1.08 var(--head);margin:0 0 16px;letter-spaci
 <h2><a href="#exposed-supply-share">「量子に露出したビットコイン」36%から33%へ 数え方で変わる</a></h2>
 <p>Chainalysisは、1週間あまりで300億ドルを超えるビットコインが公開鍵の出たアドレスを離れ、露出の割合が35.9%から33%に下がったとみた。Galaxyも36%から33%と数えた。15年以上眠っていた23,100 BTCが30日間で動き、これまでの記録の10倍だったという集計も出た。</p>
 <div class="chain"><h3>確かめたこと</h3><p>「露出」をどう数えるかで出発点は35.4〜36%に分かれる。タップルート(P2TR)出力を含めるか、すでに一度使ったアドレスに残る資金を含めるかが違う。Delving Bitcoinに投稿された独自集計は、ブロック975,019時点で7,164,754 BTC、未使用出力価値の35.6%と数えた。33%へという方向は正しいが、正確な値は方法で変わる。</p></div>
-<p class="rel">関連する話: <a href="../../index.html#qkeys">露出した公開鍵</a></p>
+<p class="rel">関連する話: <a href="../../story/bitcoin-quantum-exposed-public-keys/ja.html">露出した公開鍵</a></p>
 <p class="src">出典: <a href="https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/" rel="noopener nofollow" target="_blank">Chainalysis</a> · <a href="https://delvingbitcoin.org/t/how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019/3088" rel="noopener nofollow" target="_blank">Delving Bitcoin</a> · <a href="https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy" rel="noopener nofollow" target="_blank">Cointelegraph</a></p>
 </article>
 <article class="it" id="developers-pq-plan">
@@ -130,7 +130,7 @@ h1{font:800 clamp(32px,5.4vw,52px)/1.08 var(--head);margin:0 0 16px;letter-spaci
 <h2><a href="#developers-pq-plan">開発者9人「ポスト量子署名を最優先に」 1月末までに草案、有効化の予定はなし</a></h2>
 <p>ピーター・ウーレら開発者9人は個人の立場で出した共同声明で、ポスト量子署名方式、スクリプトへの組み込み、新しい出力形式の草案を2027年1月末までに作るとした。続いてP-521曲線とハッシュベース署名SHRINCSを組み合わせる設計が出され、SHRINCSはBIP-363の番号を得た。古い曲線の経路を強制的に止める「トリップワイヤー」規則には反対が多い。</p>
 <div class="chain"><h3>確かめたこと</h3><p>声明は、具体的な攻撃は知らず、非公開の情報もないと書いている。BIP-360、361、363のどれにも有効化の日程はない。「ビットコインが曲線を変える」という記事は早すぎる。</p></div>
-<p class="rel">関連する話: <a href="../../index.html#qdebate">凍結論争</a></p>
+<p class="rel">関連する話: <a href="../../story/freeze-satoshi-coins-quantum/ja.html">凍結論争</a></p>
 <p class="src">出典: <a href="https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166" rel="noopener nofollow" target="_blank">Delving Bitcoin</a> · <a href="https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" rel="noopener nofollow" target="_blank">Delving Bitcoin</a> · <a href="https://github.com/bitcoin/bips/pull/2407" rel="noopener nofollow" target="_blank">GitHub bips #2407</a></p>
 </article>
 <article class="it" id="difficulty-swings">
@@ -138,7 +138,7 @@ h1{font:800 clamp(32px,5.4vw,52px)/1.08 var(--head);margin:0 0 16px;letter-spaci
 <h2><a href="#difficulty-swings">採掘難易度 −9.13%、+7.61%、−7.18% 1か月で3度大きく揺れた</a></h2>
 <p>採掘収益が底値近くにとどまるなか、難易度は11月14日、11月27日、12月12日と続けて大きく変わった。12月12日には11月27日の上昇分以上に下がった。ハッシュレートが1年前より約8%低いという集計も出た。</p>
 <div class="chain"><h3>チェーンで見たこと</h3><p>3つの調整ブロックの難易度をブロックヘッダーから直接読んだ。一部の記事は12月12日の調整ブロックを「976,776」、難易度を「1.3468兆」と書いた。実際のブロックは979,776で、難易度は約134.68兆だ。</p><dl><div><dt>11月14日の調整(ブロック975,744)</dt><dd><a href="https://mempool.space/block/0000000000000000000123e2681e2f82acdcb9430a15eec24cc85b400691d479" rel="noopener" target="_blank">134,823,837,323,273</a></dd></div><div><dt>11月27日の調整(ブロック977,760)</dt><dd><a href="https://mempool.space/block/0000000000000000000141189eb49e8b217f8e8dc9871358c4661d9f13f345cc" rel="noopener" target="_blank">145,088,938,867,954</a></dd></div><div><dt>12月12日の調整(ブロック979,776)</dt><dd><a href="https://mempool.space/block/00000000000000000000c067ef208d790c0c7412a13491415298d39117cb8324" rel="noopener" target="_blank">134,676,186,573,114</a></dd></div><div><dt>ブロック979,776の採掘時刻</dt><dd><a href="https://mempool.space/block/00000000000000000000c067ef208d790c0c7412a13491415298d39117cb8324" rel="noopener" target="_blank">2026-12-12 07:16 UTC</a></dd></div></dl><p class="how">数字はこのページを作った時点でブロックデータ(blockstream.info API)から読んだ値。押すとブロックエクスプローラーで同じ値が見られる。</p></div>
-<p class="rel">関連する話: <a href="../../index.html#retarget">最初の難易度調整</a></p>
+<p class="rel">関連する話: <a href="../../story/first-difficulty-adjustment/ja.html">最初の難易度調整</a></p>
 <p class="src">出典: <a href="https://mempool.space/api/v1/mining/difficulty-adjustments/3m" rel="noopener nofollow" target="_blank">mempool.space</a> · <a href="https://news.bitcoin.com/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival" rel="noopener nofollow" target="_blank">Bitcoin.com News</a></p>
 </article>
 <article class="it" id="fee-0-98-btc">

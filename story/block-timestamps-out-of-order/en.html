@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Bitcoin block timestamps can go backwards | Bitcoin Archaeology</title>
+<meta name="description" content="Not true. Block 156,114 is stamped 1 hour 58 minutes 45 seconds earlier than the block right before it, 156,113.">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://btc.habitschool.kr/story/block-timestamps-out-of-order/en.html">
+<link rel="alternate" hreflang="ko" href="https://btc.habitschool.kr/story/block-timestamps-out-of-order/">
+<link rel="alternate" hreflang="en" href="https://btc.habitschool.kr/story/block-timestamps-out-of-order/en.html">
+<link rel="alternate" hreflang="ja" href="https://btc.habitschool.kr/story/block-timestamps-out-of-order/ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://btc.habitschool.kr/story/block-timestamps-out-of-order/zh.html">
+<link rel="alternate" hreflang="es" href="https://btc.habitschool.kr/story/block-timestamps-out-of-order/es.html">
+<link rel="alternate" hreflang="x-default" href="https://btc.habitschool.kr/story/block-timestamps-out-of-order/en.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Bitcoin Archaeology">
+<meta property="og:title" content="Why Bitcoin block timestamps can go backwards">
+<meta property="og:description" content="Not true. Block 156,114 is stamped 1 hour 58 minutes 45 seconds earlier than the block right before it, 156,113.">
+<meta property="og:url" content="https://btc.habitschool.kr/story/block-timestamps-out-of-order/en.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://btc.habitschool.kr/og/block-timestamps-out-of-order-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A clock that ran backwards: block 156,114">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23120d0b'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%23ff4a1c'%3E00%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+KR:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="../../story/story.css?v=d7e09d41">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Why Bitcoin block timestamps can go backwards","description":"Not true. Block 156,114 is stamped 1 hour 58 minutes 45 seconds earlier than the block right before it, 156,113.","inLanguage":"en","url":"https://btc.habitschool.kr/story/block-timestamps-out-of-order/en.html","mainEntityOfPage":"https://btc.habitschool.kr/story/block-timestamps-out-of-order/en.html","image":"https://btc.habitschool.kr/og/block-timestamps-out-of-order-en.jpg","datePublished":"2026-12-18","dateModified":"2026-12-18","author":{"@type":"Organization","name":"Bitcoin Archaeology","url":"https://btc.habitschool.kr/"},"publisher":{"@type":"Organization","name":"Bitcoin Archaeology","url":"https://btc.habitschool.kr/"},"articleSection":"Mining and difficulty","isAccessibleForFree":true,"about":[{"@type":"Thing","name":"Bitcoin"}],"citation":["https://en.bitcoin.it/wiki/Block_timestamp","https://mempool.space/block/000000000000008384e9d6e4e0c6266e824d90ed3e7f7b59149799cc697613fd"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://btc.habitschool.kr/"},{"@type":"ListItem","position":2,"name":"Stories","item":"https://btc.habitschool.kr/story/en.html"},{"@type":"ListItem","position":3,"name":"Clock runs back","item":"https://btc.habitschool.kr/story/block-timestamps-out-of-order/en.html"}]}]}</script>
+</head>
+<body class="l-en">
+<header class="top"><a class="brand" href="../../?l=en">Bitcoin Archaeology</a><nav class="langs" aria-label="Language"><a href="./" hreflang="ko" lang="ko">한국어</a><a href="en.html" hreflang="en" lang="en" aria-current="page">English</a><a href="ja.html" hreflang="ja" lang="ja">日本語</a><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="es.html" hreflang="es" lang="es">Español</a></nav></header>
+<main class="wrap">
+<nav class="crumb" aria-label="You are here"><a href="../../?l=en">Home</a> › <a href="../en.html">Stories</a> › <span aria-current="page">Clock runs back</span></nav>
+<article>
+<p class="when">December 5, 2011 · Blocks 156,113-156,114</p>
+<h1>A clock that ran backwards: block 156,114</h1>
+<p class="badge b-confirmed">Confirmed</p>
+<p class="claim"><b>The claim</b>A blockchain is stacked in time order. So the time written in a block is always later than the block before it.</p>
+<p class="verdict"><b>One-line conclusion</b>Not true. Block 156,114 is stamped 1 hour 58 minutes 45 seconds earlier than the block right before it, 156,113. So far 16,451 blocks (1.68%) carry an earlier time than their predecessor. The rule accepts a block time as long as it is later than the median of the previous 11 blocks and not more than 2 hours ahead of the receiving node’s clock. The order of blocks is set by the previous block’s hash, not by time.</p>
+<figure class="art"><svg viewBox="0 0 400 262" role="img" aria-label="Time vs block 156,110 (top to bottom = chain order)"><text x="14" y="20" font-size="12" class="f-mute t-strong">Time vs block 156,110 (top to bottom = chain order)</text><line x1="96.0" y1="32" x2="96.0" y2="226" class="s-mute"/><text x="96" y="244" font-size="12" class="f-mute t-mono" text-anchor="middle">0:00</text><line x1="212.0" y1="32" x2="212.0" y2="226" class="s-mute"/><text x="212" y="244" font-size="12" class="f-mute t-mono" text-anchor="middle">+1:00</text><line x1="328.0" y1="32" x2="328.0" y2="226" class="s-mute"/><text x="328" y="244" font-size="12" class="f-mute t-mono" text-anchor="middle">+2:00</text><path d="M96.0 44 L107.1 73 L151.9 102 L383.2 131 L153.6 160 L159.6 189 L161.6 218" class="s-ink" fill="none" stroke-width="1.5"/><text x="84" y="48" font-size="12" class="f-ink t-mono" text-anchor="end">156,110</text><circle cx="96.0" cy="44" r="6" class="f-bg s-ink" stroke-width="2"/><text x="84" y="77" font-size="12" class="f-ink t-mono" text-anchor="end">156,111</text><circle cx="107.1" cy="73" r="6" class="f-bg s-ink" stroke-width="2"/><text x="84" y="106" font-size="12" class="f-ink t-mono" text-anchor="end">156,112</text><circle cx="151.9" cy="102" r="6" class="f-bg s-ink" stroke-width="2"/><text x="84" y="135" font-size="12" class="f-ink t-mono" text-anchor="end">156,113</text><circle cx="383.2" cy="131" r="6" class="f-acc s-ink" stroke-width="2"/><text x="84" y="164" font-size="12" class="f-ink t-mono" text-anchor="end">156,114</text><circle cx="153.6" cy="160" r="6" class="f-ink s-ink" stroke-width="2"/><text x="84" y="193" font-size="12" class="f-ink t-mono" text-anchor="end">156,115</text><circle cx="159.6" cy="189" r="6" class="f-bg s-ink" stroke-width="2"/><text x="84" y="222" font-size="12" class="f-ink t-mono" text-anchor="end">156,116</text><circle cx="161.6" cy="218" r="6" class="f-bg s-ink" stroke-width="2"/></svg><figcaption>Blocks stack in the order their hashes link, but the times written in them need not follow that order. 156,113 carried a time about 2 hours ahead of its neighbours.</figcaption></figure>
+<section class="run"><h2>Check it yourself</h2><p>Loads the raw blocks and transactions behind this story and recomputes them on this page, starting from the hashes.</p><button type="button" id="st-run">Compute in this browser</button><p class="sum" id="st-sum" role="status"></p><ol class="out" id="st-out"></ol></section>
+<h2>Verified by hashing</h2>
+<ul class="facts"><li>Block 156,113 is stamped 2011-12-05 08:16:43 UTC, and the next block, 156,114, 06:17:58 UTC. Time went back 1 h 58 m 45 s (7,125 seconds), the largest step back on record.</li><li>156,114 is 53 seconds after 156,112, two blocks earlier, and the next block 156,115 is 187 seconds after 156,114. Against its neighbours, the odd one is not 156,114 but 156,113, stamped about 2 hours ahead.</li><li>The time of 156,114 is later than 05:25:24 UTC, the median of the 11 blocks before it (156,103-156,113). That is all the rule asks.</li><li>From block 1 to 980,555, 16,451 blocks (1.68%) carry an earlier time than the block before. The latest is block 980,540 on December 17, 2026.</li></ul>
+<h2>Evidence from outside the chain</h2>
+<ul class="facts other"><li><span class="kind2">Rules and arithmetic</span>A node rejects a block whose time is more than 2 hours ahead of its own clock. So block times can wobble back and forth within a few hours but cannot drift far.</li></ul>
+<h2>Interpretation and attribution</h2>
+<ul class="facts interp"><li>Mining machines can have wrong clocks, and miners sometimes use the time field as extra room for hashing. Why 156,113 ran 2 hours ahead is not written in the chain.</li></ul>
+<h2>What we did not check</h2>
+<ul class="nots"><li>Why the clock of whoever mined 156,113 was ahead.</li></ul>
+<h2>Transactions and addresses</h2>
+<dl class="keys"><div><dt>Block 156,113 hash</dt><dd>0000000000000eff97d64b8160ba579007051531cdb45cff413d081df77c68f5</dd></div><div><dt>Block 156,114 hash</dt><dd>000000000000008384e9d6e4e0c6266e824d90ed3e7f7b59149799cc697613fd</dd></div></dl>
+<h2>Sources</h2>
+<ul class="srcs"><li><a href="https://en.bitcoin.it/wiki/Block_timestamp" rel="noopener" target="_blank">Bitcoin Wiki: Block timestamp</a></li><li><a href="https://mempool.space/block/000000000000008384e9d6e4e0c6266e824d90ed3e7f7b59149799cc697613fd" rel="noopener" target="_blank">mempool.space: block 156,114</a></li></ul>
+<p class="stamp">Updated: <time datetime="2026-12-18">December 18, 2026</time></p>
+</article>
+<div class="share"><button type="button" class="ghost" id="st-share">Share this story</button><output id="st-shout"></output></div>
+<p class="more"><a href="../../?l=en#timeback">See it on the home page, with the timeline, quiz and hands-on panels</a></p>
+<h2>More on this topic: Mining and difficulty</h2>
+<ul class="cards"><li><a href="../first-difficulty-adjustment/en.html"><i>December 30, 2009 · Confirmed</i><b>The first difficulty adjustment</b><span>Bitcoin&#x27;s difficulty changed for the first time on December 30, 2009, at block 32,256.</span></a></li><li><a href="../difficulty-4x-cap-july-2010/en.html"><i>July 16, 2010 · Partly confirmed</i><b>Difficulty hits the cap: July 2010</b><span>In July 2010, after Slashdot covered Bitcoin, miners rushed in and difficulty jumped fourfold in one step.</span></a></li><li><a href="../china-mining-ban-difficulty-drop-2021/en.html"><i>July 3, 2021 · Partly confirmed</i><b>The biggest difficulty drop: July 2021</b><span>In summer 2021, after China shut down mining, Bitcoin’s difficulty fell by nearly 28% in one step, the largest drop ever.</span></a></li><li><a href="../lowest-bitcoin-block-hash/en.html"><i>October 4, 2022 · Confirmed</i><b>The luckiest hash: block 756,951</b><span>Block 756,951, mined in October 2022, has the smallest hash in history. So it is the hardest block ever mined in Bitcoin.</span></a></li></ul>
+<nav class="pn" aria-label="Read in order of time"><a class="pv" href="../largest-bitcoin-transaction-550000-btc/en.html"><small>Earlier story</small>One transaction that moved 550,000 BTC</a><a class="nx" href="../first-bitcoin-halving-2012/en.html"><small>Later story</small>The first halving: from 50 BTC to 25 BTC</a></nav>
+</main>
+<script type="application/json" id="st-cfg">{"lang":"en","loc":"en-US","tr":{"j001":"Block ","j002":" header: double SHA-256 of 80 bytes","j003":"Proof of work: hash is below the target (bits ","j004":")","j005":"below","n255":"The 12 headers 156,102-156,113 and 156,114 link one by one through the previous block hash","n256":"Time of block 156,113","n257":"Time of block 156,114 (difference from the block before)","n258":" s","n259":"Median time of the previous 11 blocks (156,114 must be later)"},"st":["Computed","Match","Mismatch"],"title":"A clock that ran backwards: block 156,114","url":"https://btc.habitschool.kr/story/block-timestamps-out-of-order/en.html","data":"data.json?v=b935a71a","ui":{"run_ok":"All {n} comparisons match.","run_bad":"{b} of {n} comparisons do not match.","run_wait":"Computing…","run_err":"The raw data could not be loaded. Please try again in a moment.","copied":"Link copied.","copyfail":"Could not copy. Copy the address from the address bar instead."}}</script>
+<script src="../story.js?v=4afe85b8" defer></script>
+<footer class="foot"><p>Bitcoin Archaeology re-computes Bitcoin stories from the actual blocks and transactions. Not investment advice.</p><p><a href="../../story/en.html">See all 46 stories</a> · <a href="../../news/en.html">Chain News</a></p></footer>
+</body>
+</html>

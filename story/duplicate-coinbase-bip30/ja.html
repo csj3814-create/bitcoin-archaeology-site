@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ビットコインに同じ取引が2回:重複txidとBIP30 | ビットコイン考古学</title>
+<meta name="description" content="2010年11月14日、txidがまったく同じコインベース取引が、別々の2つのブロック（91,812と91,842）に入った。事実である。しかも1組ではなく、2組ある。">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://btc.habitschool.kr/story/duplicate-coinbase-bip30/ja.html">
+<link rel="alternate" hreflang="ko" href="https://btc.habitschool.kr/story/duplicate-coinbase-bip30/">
+<link rel="alternate" hreflang="en" href="https://btc.habitschool.kr/story/duplicate-coinbase-bip30/en.html">
+<link rel="alternate" hreflang="ja" href="https://btc.habitschool.kr/story/duplicate-coinbase-bip30/ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://btc.habitschool.kr/story/duplicate-coinbase-bip30/zh.html">
+<link rel="alternate" hreflang="es" href="https://btc.habitschool.kr/story/duplicate-coinbase-bip30/es.html">
+<link rel="alternate" hreflang="x-default" href="https://btc.habitschool.kr/story/duplicate-coinbase-bip30/en.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ビットコイン考古学">
+<meta property="og:title" content="ビットコインに同じ取引が2回:重複txidとBIP30">
+<meta property="og:description" content="2010年11月14日、txidがまったく同じコインベース取引が、別々の2つのブロック（91,812と91,842）に入った。事実である。しかも1組ではなく、2組ある。">
+<meta property="og:url" content="https://btc.habitschool.kr/story/duplicate-coinbase-bip30/ja.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://btc.habitschool.kr/og/duplicate-coinbase-bip30-ja.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="同じ取引が2回：BIP30のきっかけ">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23120d0b'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%23ff4a1c'%3E00%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+JP:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="../../story/story.css?v=d7e09d41">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"ビットコインに同じ取引が2回:重複txidとBIP30","description":"2010年11月14日、txidがまったく同じコインベース取引が、別々の2つのブロック（91,812と91,842）に入った。事実である。しかも1組ではなく、2組ある。","inLanguage":"ja","url":"https://btc.habitschool.kr/story/duplicate-coinbase-bip30/ja.html","mainEntityOfPage":"https://btc.habitschool.kr/story/duplicate-coinbase-bip30/ja.html","image":"https://btc.habitschool.kr/og/duplicate-coinbase-bip30-ja.jpg","datePublished":"2026-12-18","dateModified":"2026-12-18","author":{"@type":"Organization","name":"ビットコイン考古学","url":"https://btc.habitschool.kr/"},"publisher":{"@type":"Organization","name":"ビットコイン考古学","url":"https://btc.habitschool.kr/"},"articleSection":"バグ、分岐、ルール変更","isAccessibleForFree":true,"about":[{"@type":"Thing","name":"Bitcoin"}],"citation":["https://en.bitcoin.it/wiki/BIP_0030","https://bitcoinops.org/en/topics/duplicate-transactions/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://btc.habitschool.kr/"},{"@type":"ListItem","position":2,"name":"話の一覧","item":"https://btc.habitschool.kr/story/ja.html"},{"@type":"ListItem","position":3,"name":"同じ取引が2回","item":"https://btc.habitschool.kr/story/duplicate-coinbase-bip30/ja.html"}]}]}</script>
+</head>
+<body class="l-ja">
+<header class="top"><a class="brand" href="../../?l=ja">ビットコイン考古学</a><nav class="langs" aria-label="言語"><a href="./" hreflang="ko" lang="ko">한국어</a><a href="en.html" hreflang="en" lang="en">English</a><a href="ja.html" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="es.html" hreflang="es" lang="es">Español</a></nav></header>
+<main class="wrap">
+<nav class="crumb" aria-label="現在の位置"><a href="../../?l=ja">トップ</a> › <a href="../ja.html">話の一覧</a> › <span aria-current="page">同じ取引が2回</span></nav>
+<article>
+<p class="when">2010年11月14日 · ブロック91,812・91,842</p>
+<h1>同じ取引が2回：BIP30のきっかけ</h1>
+<p class="badge b-confirmed">確認済み</p>
+<p class="claim"><b>知られている主張</b>2010年11月14日、txidがまったく同じコインベース取引が、別々の2つのブロック（91,812と91,842）に入った。</p>
+<p class="verdict"><b>一行結論</b>事実である。しかも1組ではなく、2組ある。</p>
+<figure class="pic"><img src="../../img/bip30.webp" alt="同じ取引が2回：BIP30のきっかけ" width="1200" height="797" decoding="async"><figcaption>出来事の図はAI画像生成で作った挿絵である。実際の場面や人物を描いたものではない。</figcaption></figure>
+<figure class="art"><svg viewBox="0 0 400 250" role="img" aria-label="ブロック91,812と91,842に同じtxidのスタンプが押され、台帳には2回受け取った50 BTCのうち1つだけが残る図"><rect x="14" y="20" width="168" height="104" class="f-bg s-ink" stroke-width="2"/><rect x="14" y="20" width="168" height="30" class="f-ink"/><text x="24" y="41" font-size="14" class="f-bg t-strong">ブロック91,812</text><text x="24" y="68" font-size="12" class="f-mute">2010-11-14 17:59:48 UTC</text><g transform="rotate(-4 98 98)"><rect x="28" y="78" width="140" height="38" class="f-acc"/><text x="98" y="94" font-size="12" class="f-onacc" text-anchor="middle">コインベース取引txid</text><text x="98" y="110" font-size="13" class="f-onacc t-mono" text-anchor="middle">d5d27987…</text></g><rect x="218" y="20" width="168" height="104" class="f-bg s-ink" stroke-width="2"/><rect x="218" y="20" width="168" height="30" class="f-ink"/><text x="228" y="41" font-size="14" class="f-bg t-strong">ブロック91,842</text><text x="228" y="68" font-size="12" class="f-mute">2010-11-14 21:04:51 UTC</text><g transform="rotate(-4 302 98)"><rect x="232" y="78" width="140" height="38" class="f-acc"/><text x="302" y="94" font-size="12" class="f-onacc" text-anchor="middle">コインベース取引txid</text><text x="302" y="110" font-size="13" class="f-onacc t-mono" text-anchor="middle">d5d27987…</text></g><text x="200" y="82" font-size="30" class="f-acc t-head" text-anchor="middle">=</text><text x="14" y="156" font-size="12" class="f-mute">台帳はtxidでお金を探す</text><circle cx="46" cy="200" r="26" class="f-bg s-mute" stroke-width="2" stroke-dasharray="4 3"/><text x="46" y="205" font-size="13" class="f-mute t-strong" text-anchor="middle">50</text><circle cx="78" cy="200" r="26" class="f-soft s-ink" stroke-width="2"/><text x="78" y="205" font-size="13" class="f-ink t-strong" text-anchor="middle">50</text><text x="46" y="242" font-size="12" class="f-mute" text-anchor="middle">上書き</text><line x1="116" y1="200" x2="200" y2="200" class="s-ink" stroke-width="2"/><polygon points="208,200 199,195 199,205" class="f-ink"/><rect x="214" y="168" width="172" height="64" class="f-bg s-ink" stroke-width="2"/><text x="226" y="198" font-size="24" class="f-ink t-head">50 BTCだけ</text><text x="226" y="220" font-size="12" class="f-mute">100 BTCを受けても使える額</text></svg></figure>
+<section class="run"><h2>自分で確かめる</h2><p>この話のブロックと取引の原本を読み込み、この画面でハッシュから計算し直す。</p><button type="button" id="st-run">このブラウザーで計算する</button><p class="sum" id="st-sum" role="status"></p><ol class="out" id="st-out"></ol></section>
+<h2>ハッシュで確認したこと</h2>
+<ul class="facts"><li>2つのブロックのヘッダーハッシュをそれぞれ計算し直すと一致する。時刻は同じ日の17:59:48と21:04:51 UTCである。</li><li>コインベース取引の生データ（133バイト）を作り直してハッシュすると、d5d27987…が出る。</li><li>ブロック91,812には取引が2件あり、このtxidと777ed67c…から計算したマークルルートがヘッダーと同じである。ブロック91,842にはこの取引1件だけなので、マークルルートがそのままこのtxidになる。2つのブロックが同じ取引を含んでいる。</li><li>報酬アドレスはどちらも16va6NxJrMGe5d2LP6wUzuVnzBBoKQZKomである。</li><li>当時のコインベース取引にはブロック高が入っていなかった。この取引の入力欄にも、難易度の値（1b0e7256）と空の値が1つあるだけである。同じ公開鍵で同じ内容を書けば、1文字まで同じ取引になる。</li><li>もう1組も確認した。ブロック91,722（11月14日）と91,880（11月15日）のコインベース取引はバイトまで同じで、txidはどちらもe3bf3d07…である。</li></ul>
+<h2>チェーン外の根拠</h2>
+<ul class="facts other"><li><span class="kind2">ルール・計算</span>台帳はtxidでお金を探すため、2つ目の取引が1つ目を上書きする。そのため2回受け取った100 BTCのうち、使えるのは50 BTCだけである。これはソフトウェアの動作であり、ブロックに書かれた内容ではない。</li><li><span class="kind2">記録・証言</span>BIP30は、先に出た同じtxidが使い切られていなければ同じtxidを再び作れないようにし、すでに生じていた2組は例外として残した。その後BIP34が、コインベース取引にブロック高を書くようにした。</li></ul>
+<h2>取引とアドレス</h2>
+<dl class="keys"><div><dt>重複したtxid</dt><dd>d5d27987d2a3dfc724e359870c6644b40e497bdc0589a033220fe15429d88599</dd></div><div><dt>ブロック91,812</dt><dd>00000000000af0aed4792b1acee3d966af36cf5def14935db8de83d6f9306f2f</dd></div><div><dt>ブロック91,842</dt><dd>00000000000a4d0a398161ffc163c503763b1f4360639393e0e4c8e300e0caec</dd></div></dl>
+<h2>出典</h2>
+<ul class="srcs"><li><a href="https://en.bitcoin.it/wiki/BIP_0030" rel="noopener" target="_blank">Bitcoin Wiki: BIP 0030</a></li><li><a href="https://bitcoinops.org/en/topics/duplicate-transactions/" rel="noopener" target="_blank">Bitcoin Optech: Duplicate transactions</a></li></ul>
+<p class="stamp">更新日: <time datetime="2026-12-18">2026年12月18日</time></p>
+</article>
+<div class="share"><button type="button" class="ghost" id="st-share">この話を共有</button><output id="st-shout"></output></div>
+<p class="more"><a href="../../?l=ja#bip30">年表、クイズ、体験パネルのあるトップページで見る</a></p>
+<h2>同じテーマの話: バグ、分岐、ルール変更</h2>
+<ul class="cards"><li><a href="../184-billion-bitcoin-overflow-bug/ja.html"><i>2010年8月15日 · チェーンだけでは確認不可</i><b>1,844億BTCが生まれて消えた日</b><span>2010年8月15日、バグを突いた取引で1,844億BTCを超える額が作られ、数時間のうちに修正されたソフトウェアと新しいチェーンによって消された。</span></a></li><li><a href="../march-2013-chain-fork/ja.html"><i>2013年3月11日 · 一部確認</i><b>捨てられたブロック:2013年3月の分岐</b><span>ビットコインのブロックチェーンは一度も巻き戻されたことがない。</span></a></li><li><a href="../july-2015-bip66-fork/ja.html"><i>2015年7月4日 · 一部確認</i><b>検証せずに積んだブロック:2015年7月の分岐</b><span>2015年7月のソフトフォーク直後、大手マイナーがルールに反するブロックの上にブロックを積み、チェーンが6ブロック分かれた。</span></a></li><li><a href="../bitcoin-cash-fork-2017/ja.html"><i>2017年8月1日 · 確認済み</i><b>ビットコインキャッシュの分岐：同じ高さにブロックが二つ</b><span>2017年8月1日、ビットコインは二つに分かれた。そのときビットコインを持っていた人は、同じ量のビットコインキャッシュ（BCH）を受け取った。</span></a></li></ul>
+<nav class="pn" aria-label="時間順に読む"><a class="pv" href="../184-billion-bitcoin-overflow-bug/ja.html"><small>前の話</small>1,844億BTCが生まれて消えた日</a><a class="nx" href="../1feex-mt-gox-79957-btc/ja.html"><small>次の話</small>1Feexアドレスの79,957 BTC</a></nav>
+</main>
+<script type="application/json" id="st-cfg">{"lang":"ja","loc":"ja-JP","tr":{"j001":"ブロック","j002":"のヘッダー80バイトの二重SHA-256","j003":"プルーフ・オブ・ワーク：ハッシュがbits ","j004":"のターゲットより小さい","j005":"小さい","j027":"取引の生データ（","j028":"バイト）の二重SHA-256","j032":"個から計算したマークルルート = ブロック","j033":"のヘッダー","j011":"コインベース取引のtxid = ヘッダーのマークルルート（取引1件）","n040":"取引","n041":"件のうち","n042":"番目のマークル証明 = ブロック","n043":"のヘッダー"},"st":["計算","一致","不一致"],"title":"同じ取引が2回：BIP30のきっかけ","url":"https://btc.habitschool.kr/story/duplicate-coinbase-bip30/ja.html","data":"data.json?v=067e8759","ui":{"run_ok":"照合した{n}件がすべて一致した。","run_bad":"{n}件のうち{b}件が一致しない。","run_wait":"計算中…","run_err":"原本データを読み込めなかった。少し待ってからもう一度押してほしい。","copied":"リンクをコピーした。","copyfail":"コピーできなかった。アドレスバーのアドレスを使ってほしい。"}}</script>
+<script src="../story.js?v=4afe85b8" defer></script>
+<footer class="foot"><p>ビットコイン考古学は、ビットコインの話を実際のブロックと取引の原本で計算し直して確かめる。 投資助言ではない。</p><p><a href="../../story/ja.html">46本の話をすべて見る</a> · <a href="../../news/ja.html">チェーンニュース</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Por qué la hora de los bloques de Bitcoin puede ir hacia atrás | Arqueología de Bitcoin</title>
+<meta name="description" content="No es cierto. El bloque 156,114 lleva una hora 1 hora 58 minutos 45 segundos anterior a la del bloque justo anterior, el 156,113.">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://btc.habitschool.kr/story/block-timestamps-out-of-order/es.html">
+<link rel="alternate" hreflang="ko" href="https://btc.habitschool.kr/story/block-timestamps-out-of-order/">
+<link rel="alternate" hreflang="en" href="https://btc.habitschool.kr/story/block-timestamps-out-of-order/en.html">
+<link rel="alternate" hreflang="ja" href="https://btc.habitschool.kr/story/block-timestamps-out-of-order/ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://btc.habitschool.kr/story/block-timestamps-out-of-order/zh.html">
+<link rel="alternate" hreflang="es" href="https://btc.habitschool.kr/story/block-timestamps-out-of-order/es.html">
+<link rel="alternate" hreflang="x-default" href="https://btc.habitschool.kr/story/block-timestamps-out-of-order/en.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Arqueología de Bitcoin">
+<meta property="og:title" content="Por qué la hora de los bloques de Bitcoin puede ir hacia atrás">
+<meta property="og:description" content="No es cierto. El bloque 156,114 lleva una hora 1 hora 58 minutos 45 segundos anterior a la del bloque justo anterior, el 156,113.">
+<meta property="og:url" content="https://btc.habitschool.kr/story/block-timestamps-out-of-order/es.html">
+<meta property="og:locale" content="es_419">
+<meta property="og:image" content="https://btc.habitschool.kr/og/block-timestamps-out-of-order-es.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un reloj que fue hacia atrás: bloque 156,114">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23120d0b'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%23ff4a1c'%3E00%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+KR:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="../../story/story.css?v=d7e09d41">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Por qué la hora de los bloques de Bitcoin puede ir hacia atrás","description":"No es cierto. El bloque 156,114 lleva una hora 1 hora 58 minutos 45 segundos anterior a la del bloque justo anterior, el 156,113.","inLanguage":"es","url":"https://btc.habitschool.kr/story/block-timestamps-out-of-order/es.html","mainEntityOfPage":"https://btc.habitschool.kr/story/block-timestamps-out-of-order/es.html","image":"https://btc.habitschool.kr/og/block-timestamps-out-of-order-es.jpg","datePublished":"2026-12-18","dateModified":"2026-12-18","author":{"@type":"Organization","name":"Arqueología de Bitcoin","url":"https://btc.habitschool.kr/"},"publisher":{"@type":"Organization","name":"Arqueología de Bitcoin","url":"https://btc.habitschool.kr/"},"articleSection":"Minería y dificultad","isAccessibleForFree":true,"about":[{"@type":"Thing","name":"Bitcoin"}],"citation":["https://en.bitcoin.it/wiki/Block_timestamp","https://mempool.space/block/000000000000008384e9d6e4e0c6266e824d90ed3e7f7b59149799cc697613fd"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://btc.habitschool.kr/"},{"@type":"ListItem","position":2,"name":"Historias","item":"https://btc.habitschool.kr/story/es.html"},{"@type":"ListItem","position":3,"name":"Reloj hacia atrás","item":"https://btc.habitschool.kr/story/block-timestamps-out-of-order/es.html"}]}]}</script>
+</head>
+<body class="l-es">
+<header class="top"><a class="brand" href="../../?l=es">Arqueología de Bitcoin</a><nav class="langs" aria-label="Idioma"><a href="./" hreflang="ko" lang="ko">한국어</a><a href="en.html" hreflang="en" lang="en">English</a><a href="ja.html" hreflang="ja" lang="ja">日本語</a><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="es.html" hreflang="es" lang="es" aria-current="page">Español</a></nav></header>
+<main class="wrap">
+<nav class="crumb" aria-label="Estás aquí"><a href="../../?l=es">Inicio</a> › <a href="../es.html">Historias</a> › <span aria-current="page">Reloj hacia atrás</span></nav>
+<article>
+<p class="when">5 de diciembre de 2011 · Bloques 156,113-156,114</p>
+<h1>Un reloj que fue hacia atrás: bloque 156,114</h1>
+<p class="badge b-confirmed">Confirmado</p>
+<p class="claim"><b>Lo que se afirma</b>Una cadena de bloques se apila por orden de tiempo. Así que la hora escrita en un bloque siempre es posterior a la del bloque anterior.</p>
+<p class="verdict"><b>Conclusión en una línea</b>No es cierto. El bloque 156,114 lleva una hora 1 hora 58 minutos 45 segundos anterior a la del bloque justo anterior, el 156,113. Hasta hoy, 16,451 bloques (1.68%) llevan una hora anterior a la de su predecesor. La regla acepta la hora de un bloque si es posterior a la mediana de los 11 bloques anteriores y no va más de 2 horas por delante del reloj del nodo que lo recibe. El orden de los bloques lo fija el hash del bloque anterior, no la hora.</p>
+<figure class="art"><svg viewBox="0 0 400 262" role="img" aria-label="Hora respecto al 156,110 (arriba→abajo = orden)"><text x="14" y="20" font-size="12" class="f-mute t-strong">Hora respecto al 156,110 (arriba→abajo = orden)</text><line x1="96.0" y1="32" x2="96.0" y2="226" class="s-mute"/><text x="96" y="244" font-size="12" class="f-mute t-mono" text-anchor="middle">0:00</text><line x1="212.0" y1="32" x2="212.0" y2="226" class="s-mute"/><text x="212" y="244" font-size="12" class="f-mute t-mono" text-anchor="middle">+1:00</text><line x1="328.0" y1="32" x2="328.0" y2="226" class="s-mute"/><text x="328" y="244" font-size="12" class="f-mute t-mono" text-anchor="middle">+2:00</text><path d="M96.0 44 L107.1 73 L151.9 102 L383.2 131 L153.6 160 L159.6 189 L161.6 218" class="s-ink" fill="none" stroke-width="1.5"/><text x="84" y="48" font-size="12" class="f-ink t-mono" text-anchor="end">156,110</text><circle cx="96.0" cy="44" r="6" class="f-bg s-ink" stroke-width="2"/><text x="84" y="77" font-size="12" class="f-ink t-mono" text-anchor="end">156,111</text><circle cx="107.1" cy="73" r="6" class="f-bg s-ink" stroke-width="2"/><text x="84" y="106" font-size="12" class="f-ink t-mono" text-anchor="end">156,112</text><circle cx="151.9" cy="102" r="6" class="f-bg s-ink" stroke-width="2"/><text x="84" y="135" font-size="12" class="f-ink t-mono" text-anchor="end">156,113</text><circle cx="383.2" cy="131" r="6" class="f-acc s-ink" stroke-width="2"/><text x="84" y="164" font-size="12" class="f-ink t-mono" text-anchor="end">156,114</text><circle cx="153.6" cy="160" r="6" class="f-ink s-ink" stroke-width="2"/><text x="84" y="193" font-size="12" class="f-ink t-mono" text-anchor="end">156,115</text><circle cx="159.6" cy="189" r="6" class="f-bg s-ink" stroke-width="2"/><text x="84" y="222" font-size="12" class="f-ink t-mono" text-anchor="end">156,116</text><circle cx="161.6" cy="218" r="6" class="f-bg s-ink" stroke-width="2"/></svg><figcaption>Los bloques se apilan en el orden en que se enlazan sus hashes, pero las horas escritas no tienen por qué seguir ese orden. El 156,113 llevó una hora unas 2 horas adelantada respecto a sus vecinos.</figcaption></figure>
+<section class="run"><h2>Compruébalo tú</h2><p>Descarga los bloques y transacciones originales de esta historia y los recalcula en esta página, empezando por los hashes.</p><button type="button" id="st-run">Calcular en este navegador</button><p class="sum" id="st-sum" role="status"></p><ol class="out" id="st-out"></ol></section>
+<h2>Lo comprobado con hashes</h2>
+<ul class="facts"><li>El bloque 156,113 lleva la hora 2011-12-05 08:16:43 UTC, y el siguiente, 156,114, las 06:17:58 UTC. La hora retrocedió 1 h 58 min 45 s (7,125 segundos), el mayor retroceso registrado.</li><li>El 156,114 va 53 segundos después del 156,112, dos bloques antes, y el siguiente, 156,115, va 187 segundos después del 156,114. Frente a sus vecinos, el raro no es el 156,114 sino el 156,113, con una hora unas 2 horas adelantada.</li><li>La hora del 156,114 es posterior a las 05:25:24 UTC, la mediana de los 11 bloques anteriores (156,103-156,113). Es todo lo que pide la regla.</li><li>Del bloque 1 al 980,555, 16,451 bloques (1.68%) llevan una hora anterior a la del bloque previo. El más reciente es el bloque 980,540, del 17 de diciembre de 2026.</li></ul>
+<h2>Evidencia de fuera de la cadena</h2>
+<ul class="facts other"><li><span class="kind2">Reglas y aritmética</span>Un nodo rechaza un bloque cuya hora vaya más de 2 horas por delante de su propio reloj. Así, las horas de los bloques pueden oscilar unas horas, pero no desviarse mucho.</li></ul>
+<h2>Interpretación y atribución</h2>
+<ul class="facts interp"><li>Las máquinas de minería pueden tener el reloj mal, y los mineros a veces usan el campo de la hora como margen extra para el hash. Por qué el 156,113 iba 2 horas adelantado no está escrito en la cadena.</li></ul>
+<h2>Lo que no comprobamos</h2>
+<ul class="nots"><li>Por qué iba adelantado el reloj de quien minó el 156,113.</li></ul>
+<h2>Transacciones y direcciones</h2>
+<dl class="keys"><div><dt>Hash del bloque 156,113</dt><dd>0000000000000eff97d64b8160ba579007051531cdb45cff413d081df77c68f5</dd></div><div><dt>Hash del bloque 156,114</dt><dd>000000000000008384e9d6e4e0c6266e824d90ed3e7f7b59149799cc697613fd</dd></div></dl>
+<h2>Fuentes</h2>
+<ul class="srcs"><li><a href="https://en.bitcoin.it/wiki/Block_timestamp" rel="noopener" target="_blank">Bitcoin Wiki: Block timestamp</a></li><li><a href="https://mempool.space/block/000000000000008384e9d6e4e0c6266e824d90ed3e7f7b59149799cc697613fd" rel="noopener" target="_blank">mempool.space: block 156,114</a></li></ul>
+<p class="stamp">Actualizado: <time datetime="2026-12-18">18 de diciembre de 2026</time></p>
+</article>
+<div class="share"><button type="button" class="ghost" id="st-share">Compartir esta historia</button><output id="st-shout"></output></div>
+<p class="more"><a href="../../?l=es#timeback">Verla en la página principal, con cronología, cuestionario y paneles interactivos</a></p>
+<h2>Más sobre este tema: Minería y dificultad</h2>
+<ul class="cards"><li><a href="../first-difficulty-adjustment/es.html"><i>30 de diciembre de 2009 · Confirmado</i><b>Primer ajuste de dificultad</b><span>La dificultad de Bitcoin cambió por primera vez el 30 de diciembre de 2009, en el bloque 32,256.</span></a></li><li><a href="../difficulty-4x-cap-july-2010/es.html"><i>16 de julio de 2010 · Confirmado en parte</i><b>La dificultad toca el tope: julio de 2010</b><span>En julio de 2010, tras aparecer Bitcoin en Slashdot, llegaron mineros en masa y la dificultad se multiplicó por cuatro de una vez.</span></a></li><li><a href="../china-mining-ban-difficulty-drop-2021/es.html"><i>3 de julio de 2021 · Confirmado en parte</i><b>La mayor caída de dificultad: julio de 2021</b><span>En el verano de 2021, después de que China cerrara la minería, la dificultad de Bitcoin cayó casi un 28% de una vez, la mayor caída de la historia.</span></a></li><li><a href="../lowest-bitcoin-block-hash/es.html"><i>4 de octubre de 2022 · Confirmado</i><b>El hash con más suerte: bloque 756,951</b><span>El bloque 756,951, de octubre de 2022, tiene el hash más pequeño de la historia. Por tanto es el bloque más difícil de minar en Bitcoin.</span></a></li></ul>
+<nav class="pn" aria-label="Leer en orden cronológico"><a class="pv" href="../largest-bitcoin-transaction-550000-btc/es.html"><small>Historia anterior</small>Una transacción que movió 550,000 BTC</a><a class="nx" href="../first-bitcoin-halving-2012/es.html"><small>Historia siguiente</small>Primer halving: de 50 BTC a 25 BTC</a></nav>
+</main>
+<script type="application/json" id="st-cfg">{"lang":"es","loc":"es-419","tr":{"j001":"Bloque ","j002":" · doble SHA-256 de la cabecera de 80 bytes","j003":"Prueba de trabajo: el hash es menor que el objetivo (bits ","j004":")","j005":"menor","n255":"Las 12 cabeceras 156,102-156,113 y la 156,114 se enlazan una a una por el hash del bloque anterior","n256":"Hora del bloque 156,113","n257":"Hora del bloque 156,114 (diferencia con el anterior)","n258":" s","n259":"Mediana de las horas de los 11 bloques anteriores (156,114 debe ser posterior)"},"st":["Cálculo","Coincide","No coincide"],"title":"Un reloj que fue hacia atrás: bloque 156,114","url":"https://btc.habitschool.kr/story/block-timestamps-out-of-order/es.html","data":"data.json?v=b935a71a","ui":{"run_ok":"Las {n} comparaciones coinciden.","run_bad":"{b} de {n} comparaciones no coinciden.","run_wait":"Calculando…","run_err":"No se pudieron cargar los datos originales. Inténtalo de nuevo en un momento.","copied":"Enlace copiado.","copyfail":"No se pudo copiar. Copia la dirección desde la barra del navegador."}}</script>
+<script src="../story.js?v=4afe85b8" defer></script>
+<footer class="foot"><p>Arqueología de Bitcoin vuelve a calcular las historias de Bitcoin con los bloques y transacciones reales. No es asesoramiento de inversión.</p><p><a href="../../story/es.html">Ver las 46 historias</a> · <a href="../../news/es.html">Noticias en cadena</a></p></footer>
+</body>
+</html>

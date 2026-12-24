@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The July 2015 BIP66 fork: six blocks abandoned | Bitcoin Archaeology</title>
+<meta name="description" content="Mostly true. Counting block versions shows the new rule (BIP66) was enforced from block 363,725 (2015-07-04 01:54 UTC).">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://btc.habitschool.kr/story/july-2015-bip66-fork/en.html">
+<link rel="alternate" hreflang="ko" href="https://btc.habitschool.kr/story/july-2015-bip66-fork/">
+<link rel="alternate" hreflang="en" href="https://btc.habitschool.kr/story/july-2015-bip66-fork/en.html">
+<link rel="alternate" hreflang="ja" href="https://btc.habitschool.kr/story/july-2015-bip66-fork/ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://btc.habitschool.kr/story/july-2015-bip66-fork/zh.html">
+<link rel="alternate" hreflang="es" href="https://btc.habitschool.kr/story/july-2015-bip66-fork/es.html">
+<link rel="alternate" hreflang="x-default" href="https://btc.habitschool.kr/story/july-2015-bip66-fork/en.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Bitcoin Archaeology">
+<meta property="og:title" content="The July 2015 BIP66 fork: six blocks abandoned">
+<meta property="og:description" content="Mostly true. Counting block versions shows the new rule (BIP66) was enforced from block 363,725 (2015-07-04 01:54 UTC).">
+<meta property="og:url" content="https://btc.habitschool.kr/story/july-2015-bip66-fork/en.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://btc.habitschool.kr/og/july-2015-bip66-fork-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Blocks built without checking: the July 2015 fork">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23120d0b'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%23ff4a1c'%3E00%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+KR:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="../../story/story.css?v=d7e09d41">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"The July 2015 BIP66 fork: six blocks abandoned","description":"Mostly true. Counting block versions shows the new rule (BIP66) was enforced from block 363,725 (2015-07-04 01:54 UTC).","inLanguage":"en","url":"https://btc.habitschool.kr/story/july-2015-bip66-fork/en.html","mainEntityOfPage":"https://btc.habitschool.kr/story/july-2015-bip66-fork/en.html","image":"https://btc.habitschool.kr/og/july-2015-bip66-fork-en.jpg","datePublished":"2026-12-18","dateModified":"2026-12-18","author":{"@type":"Organization","name":"Bitcoin Archaeology","url":"https://btc.habitschool.kr/"},"publisher":{"@type":"Organization","name":"Bitcoin Archaeology","url":"https://btc.habitschool.kr/"},"articleSection":"Bugs, forks and rule changes","isAccessibleForFree":true,"about":[{"@type":"Thing","name":"Bitcoin"}],"citation":["https://bitcoin.org/en/alert/2015-07-04-spv-mining","https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-July/009328.html","https://github.com/bitcoin/bips/blob/master/bip-0066.mediawiki","https://www.coindesk.com/markets/2015/07/06/double-spending-risk-remains-after-july-4th-bitcoin-fork"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://btc.habitschool.kr/"},{"@type":"ListItem","position":2,"name":"Stories","item":"https://btc.habitschool.kr/story/en.html"},{"@type":"ListItem","position":3,"name":"2015 BIP66 fork","item":"https://btc.habitschool.kr/story/july-2015-bip66-fork/en.html"}]}]}</script>
+</head>
+<body class="l-en">
+<header class="top"><a class="brand" href="../../?l=en">Bitcoin Archaeology</a><nav class="langs" aria-label="Language"><a href="./" hreflang="ko" lang="ko">한국어</a><a href="en.html" hreflang="en" lang="en" aria-current="page">English</a><a href="ja.html" hreflang="ja" lang="ja">日本語</a><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="es.html" hreflang="es" lang="es">Español</a></nav></header>
+<main class="wrap">
+<nav class="crumb" aria-label="You are here"><a href="../../?l=en">Home</a> › <a href="../en.html">Stories</a> › <span aria-current="page">2015 BIP66 fork</span></nav>
+<article>
+<p class="when">July 4, 2015 · Blocks 363,725-363,736</p>
+<h1>Blocks built without checking: the July 2015 fork</h1>
+<p class="badge b-partial">Partly confirmed</p>
+<p class="claim"><b>The claim</b>Right after a soft fork in July 2015, large miners built blocks on top of a block that broke the rules, and the chain split for 6 blocks.</p>
+<p class="verdict"><b>One-line conclusion</b>Mostly true. Counting block versions shows the new rule (BIP66) was enforced from block 363,725 (2015-07-04 01:54 UTC). Soon after, a small miner produced a block under the old rules, and large pools that built on blocks without validating them added blocks on top of it. The 6 abandoned blocks are not in today’s chain, so we cannot read them. In today’s chain, all we see is a trace: blocks came in slower than usual around that time.</p>
+<figure class="art"><svg viewBox="0 0 400 250" role="img" aria-label="Share of version 3 blocks in the last 1,000 blocks (2015)"><text x="14" y="20" font-size="12" class="f-mute t-strong">Share of version 3 blocks in the last 1,000 blocks (2015)</text><line x1="40" y1="200" x2="380" y2="200" class="s-mute"/><text x="34" y="204" font-size="12" class="f-mute t-mono" text-anchor="end">0%</text><line x1="40" y1="120" x2="380" y2="120" class="s-mute"/><text x="34" y="124" font-size="12" class="f-mute t-mono" text-anchor="end">50%</text><line x1="40" y1="40" x2="380" y2="40" class="s-mute"/><text x="34" y="44" font-size="12" class="f-mute t-mono" text-anchor="end">100%</text><line x1="40" y1="80" x2="380" y2="80" class="s-ink" stroke-dasharray="3 3"/><circle cx="302.4" cy="80" r="5" class="f-ink s-ink"/><line x1="40" y1="48" x2="380" y2="48" class="s-ink" stroke-dasharray="3 3"/><circle cx="361.2" cy="48" r="5" class="f-acc s-ink"/><polyline points="40.0,200.0 54.8,198.4 69.6,196.8 84.3,198.4 99.1,195.2 113.9,192.0 128.7,185.6 143.5,177.6 158.3,171.2 173.0,171.2 187.8,168.0 202.6,152.0 217.4,140.8 232.2,142.4 247.0,139.2 261.7,126.4 276.5,112.0 291.3,104.0 306.1,76.8 320.9,76.8 335.7,60.8 350.4,52.8 365.2,46.4 380.0,40.0" fill="none" class="s-ink" stroke-width="2"/><text x="294.435652173913" y="72" font-size="12" class="f-ink t-mono halo" text-anchor="end">75% · 359,753</text><text x="353.1521739130435" y="40" font-size="12" class="f-ink t-strong t-mono halo" text-anchor="end">95% · 363,725</text><text x="40" y="222" font-size="12" class="f-mute t-mono">2015-02</text><text x="380" y="222" font-size="12" class="f-mute t-mono" text-anchor="end">2015-07</text></svg><figcaption>At 75%, the new rule applies to version 3 blocks; from block 363,725, where it reached 95%, old-version blocks are rejected.</figcaption></figure>
+<section class="run"><h2>Check it yourself</h2><p>Loads the raw blocks and transactions behind this story and recomputes them on this page, starting from the hashes.</p><button type="button" id="st-run">Compute in this browser</button><p class="sum" id="st-sum" role="status"></p><ol class="out" id="st-out"></ol></section>
+<h2>Verified by hashing</h2>
+<ul class="facts"><li>Version 3 blocks first appeared in block 341,942 (2015-02-04). Version 3 reached 750 of the last 1,000 blocks at 359,753 (2015-06-06) and 950 at 363,725 (2015-07-04 01:54:32 UTC). There has not been a single version 2 block since.</li><li>In today’s chain, block 363,731 came 38 m 35 s after 363,730, and the six blocks 363,731-363,736 took 1 h 37 m 39 s, 16.3 minutes a block.</li></ul>
+<h2>Evidence from outside the chain</h2>
+<ul class="facts other"><li><span class="kind2">Rules and arithmetic</span>BIP66 is a soft fork that allows signatures only in strict DER format. Once 750 of 1,000 blocks are version 3, the new rule applies to version 3 blocks; once 950 are, blocks of the old version are rejected.</li><li><span class="kind2">Records and testimony</span>A bitcoin.org alert reported a 6-block fork on July 4 between 02:10 and 03:50 UTC and a 3-block fork on July 5. It said about half the hash power was mining without validating blocks and that large miners lost over $50,000. It advised old-version wallets to wait 30 extra confirmations.</li><li><span class="kind2">Records and testimony</span>In a bitcoin-dev email that day, Gregory Maxwell wrote that BTC Nuggets, which had not upgraded, produced an invalid block, and that F2Pool and AntPool built empty blocks on top of it. CoinDesk wrote that F2Pool started the fork, so the records differ.</li></ul>
+<h2>Interpretation and attribution</h2>
+<ul class="facts interp"><li>The slow blocks read as a trace of part of the hash power working on a chain that would be abandoned. But block intervals vary widely anyway, so slow blocks alone cannot prove a fork.</li></ul>
+<h2>What we did not check</h2>
+<ul class="nots"><li>The contents and hashes of the 6 abandoned blocks. Explorers today do not have them.</li><li>Why BTC Nuggets had not upgraded.</li></ul>
+<h2>Transactions and addresses</h2>
+<dl class="keys"><div><dt>Hash of block 363,725</dt><dd>00000000000000000379eaa19dce8c9b722d46ae6a57c2f1a988119488b50931</dd></div><div><dt>Height where BIP66 enforcement began</dt><dd>363,725</dd></div></dl>
+<h2>Sources</h2>
+<ul class="srcs"><li><a href="https://bitcoin.org/en/alert/2015-07-04-spv-mining" rel="noopener" target="_blank">bitcoin.org: Some miners generating invalid blocks (2015-07-04)</a></li><li><a href="https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-July/009328.html" rel="noopener" target="_blank">bitcoin-dev: Fork of invalid blocks due to BIP66 violations (2015-07-04)</a></li><li><a href="https://github.com/bitcoin/bips/blob/master/bip-0066.mediawiki" rel="noopener" target="_blank">BIP 66: Strict DER signatures</a></li><li><a href="https://www.coindesk.com/markets/2015/07/06/double-spending-risk-remains-after-july-4th-bitcoin-fork" rel="noopener" target="_blank">CoinDesk: Double spending risk remains after July 4th bitcoin fork (2015-07-06)</a></li></ul>
+<p class="stamp">Updated: <time datetime="2026-12-18">December 18, 2026</time></p>
+</article>
+<div class="share"><button type="button" class="ghost" id="st-share">Share this story</button><output id="st-shout"></output></div>
+<p class="more"><a href="../../?l=en#bip66">See it on the home page, with the timeline, quiz and hands-on panels</a></p>
+<h2>More on this topic: Bugs, forks and rule changes</h2>
+<ul class="cards"><li><a href="../march-2013-chain-fork/en.html"><i>March 11, 2013 · Partly confirmed</i><b>Blocks left behind: the March 2013 fork</b><span>The Bitcoin blockchain has never been rolled back.</span></a></li><li><a href="../bitcoin-cash-fork-2017/en.html"><i>August 1, 2017 · Confirmed</i><b>The Bitcoin Cash split: two blocks at the same height</b><span>On August 1, 2017, Bitcoin split in two. Everyone who held bitcoin at that moment received the same amount of Bitcoin Cash (BCH).</span></a></li><li><a href="../segwit-activation-2017/en.html"><i>August 24, 2017 · Partly confirmed</i><b>SegWit activation: separating signatures from the transaction</b><span>The SegWit (Segregated Witness) rules took effect starting with block 481,824 on August 24, 2017. BTCC, which mined this block, left text supporting the “New York Agreement”.</span></a></li><li><a href="../taproot-activation-2021/en.html"><i>November 14, 2021 · Confirmed</i><b>Taproot activation: on day one, missing from the first three blocks</b><span>Taproot rules applied from block 709,632 on November 14, 2021. It was the result of more than 90% of miners signaling support.</span></a></li></ul>
+<nav class="pn" aria-label="Read in order of time"><a class="pv" href="../bitcoin-puzzle-66-solved/en.html"><small>Earlier story</small>The Bitcoin puzzle: the day #66 was solved</a><a class="nx" href="../craig-wright-satoshi-signature/en.html"><small>Later story</small>What was Craig Wright’s “Satoshi signature”?</a></nav>
+</main>
+<script type="application/json" id="st-cfg">{"lang":"en","loc":"en-US","tr":{"j001":"Block ","j002":" header: double SHA-256 of 80 bytes","j003":"Proof of work: hash is below the target (bits ","j004":")","j005":"below","n307":"Headers 363,724-363,736 link one by one through the previous block hash","n308":"Versions of blocks 363,725-363,736 (all 3 or higher)","n309":"Time of block 363,731 in today’s chain (difference from the block before)","n258":" s","n310":"Average interval of the six blocks 363,731-363,736","n311":" min/block"},"st":["Computed","Match","Mismatch"],"title":"Blocks built without checking: the July 2015 fork","url":"https://btc.habitschool.kr/story/july-2015-bip66-fork/en.html","data":"data.json?v=fa52dc44","ui":{"run_ok":"All {n} comparisons match.","run_bad":"{b} of {n} comparisons do not match.","run_wait":"Computing…","run_err":"The raw data could not be loaded. Please try again in a moment.","copied":"Link copied.","copyfail":"Could not copy. Copy the address from the address bar instead."}}</script>
+<script src="../story.js?v=4afe85b8" defer></script>
+<footer class="foot"><p>Bitcoin Archaeology re-computes Bitcoin stories from the actual blocks and transactions. Not investment advice.</p><p><a href="../../story/en.html">See all 46 stories</a> · <a href="../../news/en.html">Chain News</a></p></footer>
+</body>
+</html>

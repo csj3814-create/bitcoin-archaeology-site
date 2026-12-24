@@ -91,7 +91,7 @@ h1{font:800 clamp(32px,5.4vw,52px)/1.08 var(--head);margin:0 0 16px;letter-spaci
 <h2><a href="#nsa-ai-cryptography">미국 정부 “양자 이후 암호로 즉시 옮겨라”… AI 연구소가 찾은 약점 때문</a></h2>
 <p>미국 국가안보국(NSA)은 12월 2일 국가안보 시스템 운영자들에게 양자 이후 암호(PQC)로의 이전을 서두르라고 권했다. AI 기업들이 비공개로 알린 발견이 이유였다. 12월 5일 앤스로픽과 오픈AI는 공개 전 모델을 시험하다 일부 암호의 수학적 약점을 각자 찾았다고 밝혔다. 어떤 알고리즘인지는 밝히지 않았고, 즉각적인 위협은 아니며 NIST의 양자 이후 암호 표준과는 무관하다고 했다.</p>
 <div class="chain"><h3>확인한 점</h3><p>이 소식 자체는 체인에 흔적을 남기지 않는다. 확인한 점은 하나다. 지금까지 나온 정부 문서와 두 회사의 발표 어디에도 비트코인이 쓰는 곡선(secp256k1)이 약해졌다는 말은 없다. “비트코인 암호가 뚫렸다”는 글은 근거 없는 추측이다.</p></div>
-<p class="rel">관련 이야기: <a href="../../index.html#qkeys">드러난 공개키</a></p>
+<p class="rel">관련 이야기: <a href="../../story/bitcoin-quantum-exposed-public-keys/">드러난 공개키</a></p>
 <p class="src">출처: <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" rel="noopener nofollow" target="_blank">NSA</a> · <a href="https://www.anthropic.com/news/joint-statement-cryptography" rel="noopener nofollow" target="_blank">Anthropic · OpenAI</a> · <a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" rel="noopener nofollow" target="_blank">TechCrunch</a></p>
 </article>
 <article class="it" id="early-miner-sweep">
@@ -99,7 +99,7 @@ h1{font:800 clamp(32px,5.4vw,52px)/1.08 var(--head);margin:0 0 16px;letter-spaci
 <h2><a href="#early-miner-sweep">2009년에 캔 채굴 보상 수백 개가 17년 만에 움직였다</a></h2>
 <p>12월 2일부터 2009~2010년 블록의 50 BTC 채굴 보상이 하나씩 새 주소로 옮겨졌다. 갤럭시 리서치는 12월 11일까지 397개, 19,860 BTC로 셌고, 사토시의 채굴 패턴과는 맞지 않는다고 봤다. 모두 한 사람의 것인지, 왜 지금 옮겼는지는 체인이 말해 주지 않는다.</p>
 <div class="chain"><h3>체인에서 본 것</h3><p>표본으로 거래 3개를 직접 읽었다. 셋 다 2009년 블록의 채굴 보상 50 BTC를 공개키가 그대로 드러난 P2PK 출력에서 꺼내, 공개키가 아직 드러나지 않은 새 P2WSH 주소 하나로 보냈다. 보도마다 총량이 9,450~20,250 BTC로 다른 것은 집계한 날짜가 달라서다.</p><dl><div><dt>거래 1이 꺼낸 채굴 보상의 블록</dt><dd><a href="https://mempool.space/tx/bb008701cb9c9f858e64b8c49b03c0f8c27e0201082fb23db42e260815ad9fe7" rel="noopener" target="_blank">29,989</a></dd></div><div><dt>거래 1의 보낸 쪽 출력 종류</dt><dd><a href="https://mempool.space/tx/bb008701cb9c9f858e64b8c49b03c0f8c27e0201082fb23db42e260815ad9fe7" rel="noopener" target="_blank">P2PK</a></dd></div><div><dt>거래 1의 받는 쪽 주소 종류</dt><dd><a href="https://mempool.space/tx/bb008701cb9c9f858e64b8c49b03c0f8c27e0201082fb23db42e260815ad9fe7" rel="noopener" target="_blank">P2WSH</a></dd></div><div><dt>거래 1이 담긴 시각</dt><dd><a href="https://mempool.space/tx/bb008701cb9c9f858e64b8c49b03c0f8c27e0201082fb23db42e260815ad9fe7" rel="noopener" target="_blank">2026-12-03 07:58 UTC</a></dd></div><div><dt>거래 2가 꺼낸 채굴 보상의 블록</dt><dd><a href="https://mempool.space/tx/db8166ccc8e8a99a87c226e45e349bbd3a496f52b4e4b934950db827d6681032" rel="noopener" target="_blank">33,935</a></dd></div><div><dt>거래 3이 꺼낸 채굴 보상의 블록</dt><dd><a href="https://mempool.space/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140" rel="noopener" target="_blank">30,178</a></dd></div><div><dt>거래 3이 담긴 시각</dt><dd><a href="https://mempool.space/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140" rel="noopener" target="_blank">2026-12-05 10:53 UTC</a></dd></div></dl><p class="how">숫자는 이 페이지를 만들 때 블록 데이터(blockstream.info API)에서 읽은 값이다. 누르면 블록 탐색기에서 같은 값을 볼 수 있다.</p></div>
-<p class="rel">관련 이야기: <a href="../../index.html#patoshi">파토시 패턴</a></p>
+<p class="rel">관련 이야기: <a href="../../story/patoshi-pattern-satoshi-coins/">파토시 패턴</a></p>
 <p class="src">출처: <a href="https://www.galaxy.com/insights/research/bitcoin-post-quantum-address-migration" rel="noopener nofollow" target="_blank">Galaxy Research</a> · <a href="https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781" rel="noopener nofollow" target="_blank">The Block</a></p>
 </article>
 <article class="it" id="binance-cold-wallet">
@@ -107,7 +107,7 @@ h1{font:800 clamp(32px,5.4vw,52px)/1.08 var(--head);margin:0 0 16px;letter-spaci
 <h2><a href="#binance-cold-wallet">바이낸스, 가장 유명한 콜드월렛에서 24만 8천 BTC를 3시간 만에 비웠다</a></h2>
 <p>바이낸스는 12월 5일, 공개키가 체인에 드러난 적 없는 주소로 콜드월렛 자산을 옮기겠다고 밝혔고 6일 실제로 옮겼다. 갤럭시는 옛 주소 9개에서 모두 340,525.76 BTC가 옮겨졌다고 셌다. 바이낸스는 주소를 바꾸는 것만으로 양자 내성이 생기지는 않는다고 덧붙였다.</p>
 <div class="chain"><h3>체인에서 본 것</h3><p>주소 34xp4v…에서 12월 6일 14시 19분부터 17시 30분(UTC) 사이 블록 979,022~979,037에 걸쳐 큰 이체 6건이 나갔고, 합은 248,597 BTC다. 받는 쪽은 모두 새 P2WPKH 주소다. 이런 주소도 한 번 돈을 쓰면 공개키가 드러나므로 영구적인 ‘양자 안전’은 아니다. 이 주소가 바이낸스 것이라는 점은 바이낸스의 준비금 증명과 발표에 기댄다.</p><dl><div><dt>첫 대량 이체가 담긴 블록</dt><dd><a href="https://mempool.space/tx/d08aad8d7aec8d6d5535fdd79e3c5f7dc77f95635b23a0e63abd6b217be8dda2" rel="noopener" target="_blank">979,022</a></dd></div><div><dt>가장 큰 한 번의 이체</dt><dd><a href="https://mempool.space/tx/6d40173f2afdd9c4589b98056d03b0d745383a88e93dea34f949ed76316d102b" rel="noopener" target="_blank">65,999.99998482 BTC</a></dd></div><div><dt>받는 쪽 주소 종류</dt><dd><a href="https://mempool.space/tx/6d40173f2afdd9c4589b98056d03b0d745383a88e93dea34f949ed76316d102b" rel="noopener" target="_blank">P2WPKH</a></dd></div><div><dt>마지막 이체가 담긴 블록</dt><dd><a href="https://mempool.space/tx/0913c4a23812a635ba979b8ed50952fcce1664fda66ae942ccb207bd5e919285" rel="noopener" target="_blank">979,037</a></dd></div><div><dt>옛 주소에 남은 잔액</dt><dd><a href="https://mempool.space/address/34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo" rel="noopener" target="_blank">0.03972387 BTC</a></dd></div></dl><p class="how">숫자는 이 페이지를 만들 때 블록 데이터(blockstream.info API)에서 읽은 값이다. 누르면 블록 탐색기에서 같은 값을 볼 수 있다.</p></div>
-<p class="rel">관련 이야기: <a href="../../index.html#whale">8만 BTC 이동</a></p>
+<p class="rel">관련 이야기: <a href="../../story/80000-btc-whale-july-2025/">8만 BTC 이동</a></p>
 <p class="src">출처: <a href="https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears" rel="noopener nofollow" target="_blank">Decrypt</a> · <a href="https://bitbo.io/news/quantum-exposed-bitcoin-supply-falls/" rel="noopener nofollow" target="_blank">Bitbo (Galaxy)</a></p>
 </article>
 <article class="it" id="upbit-bithumb-migration">
@@ -122,7 +122,7 @@ h1{font:800 clamp(32px,5.4vw,52px)/1.08 var(--head);margin:0 0 16px;letter-spaci
 <h2><a href="#exposed-supply-share">“양자에 노출된 비트코인” 36%에서 33%로… 세는 방법마다 다르다</a></h2>
 <p>체이널리시스는 일주일 남짓 사이 300억 달러어치가 넘는 비트코인이 공개키가 드러난 주소를 떠나, 노출 비중이 35.9%에서 33%로 줄었다고 봤다. 갤럭시도 36%에서 33%로 셌다. 15년 넘게 잠들어 있던 23,100 BTC가 30일 사이 움직여 이전 기록의 열 배였다는 집계도 나왔다.</p>
 <div class="chain"><h3>확인한 점</h3><p>“노출”을 어떻게 세느냐에 따라 출발점이 35.4~36%로 갈린다. 탭루트(P2TR) 출력을 넣는지, 이미 한 번 쓴 주소에 남은 돈을 넣는지가 다르다. 델빙 비트코인에 올라온 독립 집계는 블록 975,019 기준 7,164,754 BTC, 미사용 출력 가치의 35.6%로 셌다. 33%라는 방향은 맞지만 정확한 값은 방법에 따라 달라진다.</p></div>
-<p class="rel">관련 이야기: <a href="../../index.html#qkeys">드러난 공개키</a></p>
+<p class="rel">관련 이야기: <a href="../../story/bitcoin-quantum-exposed-public-keys/">드러난 공개키</a></p>
 <p class="src">출처: <a href="https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/" rel="noopener nofollow" target="_blank">Chainalysis</a> · <a href="https://delvingbitcoin.org/t/how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019/3088" rel="noopener nofollow" target="_blank">Delving Bitcoin</a> · <a href="https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy" rel="noopener nofollow" target="_blank">Cointelegraph</a></p>
 </article>
 <article class="it" id="developers-pq-plan">
@@ -130,7 +130,7 @@ h1{font:800 clamp(32px,5.4vw,52px)/1.08 var(--head);margin:0 0 16px;letter-spaci
 <h2><a href="#developers-pq-plan">개발자 9명 “양자 이후 서명을 최우선으로”… 1월 말까지 초안, 활성화 일정은 없다</a></h2>
 <p>피터 바일레 등 비트코인 개발자 9명은 개인 자격으로 낸 공동 성명에서, 양자 이후 서명 방식과 스크립트 연동, 새 출력 형식의 초안을 2027년 1월 말까지 만들겠다고 했다. 이어 P-521 곡선과 해시 기반 서명 SHRINCS를 함께 쓰는 설계가 나왔고, SHRINCS는 BIP-363 번호를 받았다. 옛 곡선 경로를 강제로 끄는 “트립와이어” 규칙에는 반대가 많다.</p>
 <div class="chain"><h3>확인한 점</h3><p>성명은 구체적인 공격을 알지 못하며 비공개 정보도 없다고 적었다. BIP-360, 361, 363 어느 것도 활성화 일정이 없다. “비트코인이 곡선을 바꾼다”는 기사는 이르다.</p></div>
-<p class="rel">관련 이야기: <a href="../../index.html#qdebate">동결 논쟁</a></p>
+<p class="rel">관련 이야기: <a href="../../story/freeze-satoshi-coins-quantum/">동결 논쟁</a></p>
 <p class="src">출처: <a href="https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166" rel="noopener nofollow" target="_blank">Delving Bitcoin</a> · <a href="https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" rel="noopener nofollow" target="_blank">Delving Bitcoin</a> · <a href="https://github.com/bitcoin/bips/pull/2407" rel="noopener nofollow" target="_blank">GitHub bips #2407</a></p>
 </article>
 <article class="it" id="difficulty-swings">
@@ -138,7 +138,7 @@ h1{font:800 clamp(32px,5.4vw,52px)/1.08 var(--head);margin:0 0 16px;letter-spaci
 <h2><a href="#difficulty-swings">채굴 난이도 −9.13%, +7.61%, −7.18%… 한 달 사이 세 번 크게 흔들렸다</a></h2>
 <p>채굴 수익이 바닥 근처에 머물면서 난이도가 11월 14일, 11월 27일, 12월 12일 잇달아 크게 바뀌었다. 12월 12일에는 11월 27일에 오른 것보다 더 내려갔다. 해시레이트가 1년 전보다 8%쯤 낮다는 집계도 나왔다.</p>
 <div class="chain"><h3>체인에서 본 것</h3><p>세 조정 블록의 난이도 값을 블록 헤더에서 직접 읽었다. 일부 기사는 12월 12일 조정 블록을 “976,776”으로, 난이도를 “1.3468조”로 적었다. 실제 블록은 979,776이고 난이도는 약 134.68조다.</p><dl><div><dt>11월 14일 조정 (블록 975,744)</dt><dd><a href="https://mempool.space/block/0000000000000000000123e2681e2f82acdcb9430a15eec24cc85b400691d479" rel="noopener" target="_blank">134,823,837,323,273</a></dd></div><div><dt>11월 27일 조정 (블록 977,760)</dt><dd><a href="https://mempool.space/block/0000000000000000000141189eb49e8b217f8e8dc9871358c4661d9f13f345cc" rel="noopener" target="_blank">145,088,938,867,954</a></dd></div><div><dt>12월 12일 조정 (블록 979,776)</dt><dd><a href="https://mempool.space/block/00000000000000000000c067ef208d790c0c7412a13491415298d39117cb8324" rel="noopener" target="_blank">134,676,186,573,114</a></dd></div><div><dt>블록 979,776이 캐진 시각</dt><dd><a href="https://mempool.space/block/00000000000000000000c067ef208d790c0c7412a13491415298d39117cb8324" rel="noopener" target="_blank">2026-12-12 07:16 UTC</a></dd></div></dl><p class="how">숫자는 이 페이지를 만들 때 블록 데이터(blockstream.info API)에서 읽은 값이다. 누르면 블록 탐색기에서 같은 값을 볼 수 있다.</p></div>
-<p class="rel">관련 이야기: <a href="../../index.html#retarget">첫 난이도 조정</a></p>
+<p class="rel">관련 이야기: <a href="../../story/first-difficulty-adjustment/">첫 난이도 조정</a></p>
 <p class="src">출처: <a href="https://mempool.space/api/v1/mining/difficulty-adjustments/3m" rel="noopener nofollow" target="_blank">mempool.space</a> · <a href="https://news.bitcoin.com/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival" rel="noopener nofollow" target="_blank">Bitcoin.com News</a></p>
 </article>
 <article class="it" id="fee-0-98-btc">
