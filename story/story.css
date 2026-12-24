@@ -93,3 +93,5 @@ button:disabled{opacity:.6;cursor:default}button.ghost{background:transparent;co
 .more{margin:26px 0 0;font-size:15px}.stamp{margin-top:26px;font-size:14px;color:var(--mute)}
 @media(min-width:680px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.out li{grid-template-columns:minmax(0,1fr);gap:2px}.pn{grid-template-columns:1fr}.pn .nx{text-align:left}}
+.digit{display:grid;gap:16px;justify-items:start;margin:34px 0 0;padding:clamp(20px,4vw,34px);text-decoration:none;color:#fff0d6;background:linear-gradient(90deg,#1d0f09f2 0 34%,#1d0f0955),url(../img/hero.webp) 40% 74%/cover #1d0f09}
+.digit b{font:800 clamp(27px,5vw,38px)/1.08 var(--head);max-width:11em}.digit span{background:#ff5a2e;color:#1d0f09;font-weight:600;padding:12px 20px}.digit:hover span{background:#ffd27a}
