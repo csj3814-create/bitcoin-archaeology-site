@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>誕生日のビットコインブロックを探す：その日最初のブロック番号とハッシュ | ビットコイン考古学</title>
+<meta name="description" content="誕生日の月と日を選ぶと、2009年から毎年その日に最初に採掘されたビットコインのブロックが出る。番号、時刻、報酬、ハッシュを見て、カードに保存して送れる。登録不要で無料。">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://btc.habitschool.kr/birthday/ja.html">
+<link rel="alternate" hreflang="ko" href="https://btc.habitschool.kr/birthday/">
+<link rel="alternate" hreflang="en" href="https://btc.habitschool.kr/birthday/en.html">
+<link rel="alternate" hreflang="ja" href="https://btc.habitschool.kr/birthday/ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://btc.habitschool.kr/birthday/zh.html">
+<link rel="alternate" hreflang="es" href="https://btc.habitschool.kr/birthday/es.html">
+<link rel="alternate" hreflang="x-default" href="https://btc.habitschool.kr/birthday/en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ビットコイン考古学">
+<meta property="og:title" content="誕生日のビットコインブロックを探す：その日最初のブロック番号とハッシュ">
+<meta property="og:description" content="誕生日の月と日を選ぶと、2009年から毎年その日に最初に採掘されたビットコインのブロックが出る。番号、時刻、報酬、ハッシュを見て、カードに保存して送れる。登録不要で無料。">
+<meta property="og:url" content="https://btc.habitschool.kr/birthday/ja.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://btc.habitschool.kr/og/birthday-ja.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23120d0b'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%23ff4a1c'%3E00%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+JP:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="../story/story.css?v=a6a0815e">
+<link rel="stylesheet" href="bday.css?v=6a92c2c3">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"誕生日に採掘されたビットコインのブロック","description":"誕生日の月と日を選ぶと、2009年から毎年その日に最初に採掘されたビットコインのブロックが出る。番号、時刻、報酬、ハッシュを見て、カードに保存して送れる。登録不要で無料。","url":"https://btc.habitschool.kr/birthday/ja.html","image":"https://btc.habitschool.kr/og/birthday-ja.jpg","inLanguage":"ja","isAccessibleForFree":true,"applicationCategory":"EducationalApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"ビットコイン考古学","url":"https://btc.habitschool.kr/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://btc.habitschool.kr/ja.html"},{"@type":"ListItem","position":2,"name":"誕生日ブロック","item":"https://btc.habitschool.kr/birthday/ja.html"}]}]}</script>
+</head>
+<body class="l-ja">
+<header class="top"><a class="brand" href="../ja.html">ビットコイン考古学</a><nav class="langs" aria-label="言語"><a href="./" hreflang="ko" lang="ko">한국어</a><a href="en.html" hreflang="en" lang="en">English</a><a href="ja.html" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="es.html" hreflang="es" lang="es">Español</a></nav></header>
+<main class="wrap">
+<nav class="crumb" aria-label="現在の位置"><a href="../ja.html">トップ</a> › <span aria-current="page">誕生日ブロック</span></nav>
+<h1>誕生日に採掘されたビットコインのブロック</h1>
+<p class="lede">誕生日の月と日を選ぶだけ。生まれた年は聞かない。</p>
+<div class="bd-pick"><label>月<select id="bd-m"></select></label><label>日<select id="bd-d"></select></label><button type="button" class="ghost" id="bd-r">適当な日</button></div>
+<div class="bd-card" id="bd-card" aria-live="polite"><p class="f">ブロックを取り出している。</p></div>
+<div class="bd-act"><button type="button" class="go" id="bd-share">友だちに送る</button><button type="button" class="ghost" id="bd-save">カードを保存</button></div><output id="bd-say"></output>
+<h2>毎年その日の最初のブロック</h2>
+<ul class="yrs" id="bd-y"></ul>
+<h2>この日に近いビットコインの出来事</h2>
+<div class="bd-near" id="bd-near"></div>
+<a class="digit" href="../dig/ja.html"><b>読むだけでなく掘ってみよう</b><span>今日の発掘</span></a>
+<h2>誕生日がこの日なら</h2>
+<ul class="known"><li><a href="#0103"><b>1月3日</b><span>ジェネシスブロックとタイムズ紙の見出し (2009)</span></a></li><li><a href="#0311"><b>3月11日</b><span>捨てられたブロック:2013年3月の分岐 (2013)</span></a></li><li><a href="#0522"><b>5月22日</b><span>ピザ2枚、10,000 BTC (2010)</span></a></li><li><a href="#0709"><b>7月9日</b><span>2回目の半減期：25 BTCから12.5 BTCへ (2016)</span></a></li><li><a href="#0815"><b>8月15日</b><span>1,844億BTCが生まれて消えた日 (2010)</span></a></li><li><a href="#1004"><b>10月4日</b><span>最も運のいいハッシュ:ブロック756,951 (2022)</span></a></li><li><a href="#1114"><b>11月14日</b><span>タップルート有効化：始まった初日、最初の3ブロックには現れなかった (2021)</span></a></li><li><a href="#1128"><b>11月28日</b><span>最初の半減期：50 BTCから25 BTCへ (2012)</span></a></li><li><a href="#1214"><b>12月14日</b><span>最初のオーディナルズ・インスクリプション：署名の場所に入った絵 (2022)</span></a></li></ul>
+<h2>よくある質問</h2>
+<div class="faq"><h3>ビットコインのブロックとは？</h3><p>取引の記録を平均10分ごとにまとめたもの。2009年1月3日のブロック0から、番号が1つずつ増える。</p><h3>1日はどの時刻が基準？</h3><p>協定世界時（UTC）。日本時間ではその日の午前9時から翌日の午前9時まで。</p><h3>この数字はどう確かめる？</h3><p>ブロックヘッダー80バイトを、この画面で2回ハッシュして見せている。ブロックエクスプローラーで同じ番号を調べると、同じハッシュが出る。</p><h3>このブロックは買える？</h3><p>買えない。ここで作るカードは記念の絵で、コインでも投資商品でもない。</p></div>
+<p class="more"><a href="../story/ja.html">ビットコインの話46本を見る</a></p>
+</main>
+<script type="application/json" id="bd-cfg">{"loc":"ja-JP","v":"b063cf62","url":"https://btc.habitschool.kr/birthday/ja.html","brand":"ビットコイン考古学","font":"Noto Sans JP","days":"{n}日","ui":{"first":"{d}（UTC）に最初に採掘されたブロック","time":"採掘時刻","reward":"ブロック報酬","hash":"このブラウザが今計算したハッシュ","ok":"プルーフ・オブ・ワークが合う本物のブロックだ。","bad":"ハッシュが合わない。","look":"ブロックエクスプローラーで見る","copied":"文とリンクをコピーした。","copyfail":"コピーできなかった。アドレスバーのURLをコピーしてほしい。","err":"ブロックを読み込めなかった。日付をもう一度選んでほしい。","sharet":"{d}のビットコインブロックは#{h}。あなたの誕生日ブロックは何番？","same":"まさにこの日","off":"{n}日ちがい","off1":"1日ちがい","og":"あなたの誕生日ブロックは？"},"story":[{"d":"01-03","t":"ジェネシスブロックとタイムズ紙の見出し","w":"2009年1月3日","u":"../story/genesis-block/ja.html"},{"d":"01-08","t":"2,100万枚の上限:最後まで行っても2,100万枚に届かない","w":"2009年1月8日","u":"../story/21-million-bitcoin-limit/ja.html"},{"d":"01-09","t":"ブロック1と6日間の空白","w":"2009年1月9日","u":"../story/block-1-six-day-gap/ja.html"},{"d":"01-12","t":"最初の送金：サトシがハル・フィニーに送った10 BTC","w":"2009年1月12日","u":"../story/first-bitcoin-transaction-hal-finney/ja.html"},{"d":"12-30","t":"初の難易度調整","w":"2009年12月30日","u":"../story/first-difficulty-adjustment/ja.html"},{"d":"05-22","t":"ピザ2枚、10,000 BTC","w":"2010年5月22日","u":"../story/bitcoin-pizza-day-10000-btc/ja.html"},{"d":"07-16","t":"上限に達した難易度:2010年7月","w":"2010年7月16日","u":"../story/difficulty-4x-cap-july-2010/ja.html"},{"d":"08-15","t":"1,844億BTCが生まれて消えた日","w":"2010年8月15日","u":"../story/184-billion-bitcoin-overflow-bug/ja.html"},{"d":"11-14","t":"同じ取引が2回：BIP30のきっかけ","w":"2010年11月14日","u":"../story/duplicate-coinbase-bip30/ja.html"},{"d":"03-01","t":"1Feexアドレスの79,957 BTC","w":"2011年3月1日","u":"../story/1feex-mt-gox-79957-btc/ja.html"},{"d":"06-14","t":"ウィキリークスの寄付アドレスとサトシの退場","w":"2011年6月14日","u":"../story/satoshi-wikileaks-disappearance/ja.html"},{"d":"06-21","t":"ビットコインを食べるアドレス:1BitcoinEater…","w":"2011年6月21日","u":"../story/bitcoin-eater-address/ja.html"},{"d":"10-28","t":"使えなくなった2,609 BTC:マウントゴックスのミス","w":"2011年10月28日","u":"../story/mt-gox-2609-btc-burned/ja.html"},{"d":"11-16","t":"55万BTCが動いた一つの取引","w":"2011年11月16日","u":"../story/largest-bitcoin-transaction-550000-btc/ja.html"},{"d":"12-05","t":"逆戻りした時計:ブロック156,114","w":"2011年12月5日","u":"../story/block-timestamps-out-of-order/ja.html"},{"d":"11-28","t":"最初の半減期：50 BTCから25 BTCへ","w":"2012年11月28日","u":"../story/first-bitcoin-halving-2012/ja.html"},{"d":"03-11","t":"捨てられたブロック:2013年3月の分岐","w":"2013年3月11日","u":"../story/march-2013-chain-fork/ja.html"},{"d":"04-06","t":"ビットコインの白書は、ビットコインの中に入っている","w":"2013年4月6日","u":"../story/bitcoin-whitepaper-in-blockchain/ja.html"},{"d":"01-15","t":"ビットコインパズル:66番が解かれた日","w":"2015年1月15日","u":"../story/bitcoin-puzzle-66-solved/ja.html"},{"d":"07-04","t":"検証せずに積んだブロック:2015年7月の分岐","w":"2015年7月4日","u":"../story/july-2015-bip66-fork/ja.html"},{"d":"05-02","t":"クレイグ・ライトの「サトシの署名」とは何だったのか","w":"2016年5月2日","u":"../story/craig-wright-satoshi-signature/ja.html"},{"d":"07-09","t":"2回目の半減期：25 BTCから12.5 BTCへ","w":"2016年7月9日","u":"../story/second-bitcoin-halving-2016/ja.html"},{"d":"08-01","t":"ビットコインキャッシュの分岐：同じ高さにブロックが二つ","w":"2017年8月1日","u":"../story/bitcoin-cash-fork-2017/ja.html"},{"d":"08-24","t":"SegWit有効化：署名を取引の外に切り離す","w":"2017年8月24日","u":"../story/segwit-activation-2017/ja.html"},{"d":"02-06","t":"QuadrigaCXのビットコインは代表とともに封じられたのか","w":"2019年2月6日","u":"../story/quadrigacx-gerald-cotten-cold-wallet/ja.html"},{"d":"05-11","t":"3回目の半減期と2020年のニューヨーク・タイムズの見出し","w":"2020年5月11日","u":"../story/third-bitcoin-halving-2020-nyt-headline/ja.html"},{"d":"07-15","t":"Twitter乗っ取り詐欺のアドレスへ行ったビットコイン","w":"2020年7月15日","u":"../story/twitter-hack-2020-bitcoin-scam/ja.html"},{"d":"11-03","t":"シルクロードのコイン:8年間ひとかたまりのままだった","w":"2020年11月3日","u":"../story/silk-road-69370-btc-seized/ja.html"},{"d":"12-28","t":"LuBianの12万BTCは誰が持ち去ったのか","w":"2020年12月28日","u":"../story/lubian-127000-btc-chen-zhi/ja.html"},{"d":"07-03","t":"最大の難易度下落:2021年7月","w":"2021年7月3日","u":"../story/china-mining-ban-difficulty-drop-2021/ja.html"},{"d":"11-14","t":"タップルート有効化：始まった初日、最初の3ブロックには現れなかった","w":"2021年11月14日","u":"../story/taproot-activation-2021/ja.html"},{"d":"02-01","t":"Bitfinexハッキングのコインはどこにあるか","w":"2022年2月1日","u":"../story/bitfinex-hack-bitcoin-returned/ja.html"},{"d":"10-04","t":"最も運のいいハッシュ:ブロック756,951","w":"2022年10月4日","u":"../story/lowest-bitcoin-block-hash/ja.html"},{"d":"11-17","t":"エルサルバドルは本当に毎日1 BTCを買っているのか","w":"2022年11月17日","u":"../story/el-salvador-1-btc-a-day/ja.html"},{"d":"12-14","t":"最初のオーディナルズ・インスクリプション：署名の場所に入った絵","w":"2022年12月14日","u":"../story/first-ordinals-inscription/ja.html"},{"d":"02-01","t":"最大のブロック：絵一枚が99.6%","w":"2023年2月1日","u":"../story/largest-bitcoin-block-774628/ja.html"},{"d":"11-23","t":"83.65 BTCの手数料：うっかりではなく掃き取り","w":"2023年11月23日","u":"../story/83-btc-transaction-fee/ja.html"},{"d":"04-20","t":"4回目の半減期：報酬の12倍の手数料","w":"2024年4月20日","u":"../story/fourth-bitcoin-halving-2024/ja.html"},{"d":"07-16","t":"マウントゴックスの管財人はビットコインをすべて返したのか","w":"2024年7月16日","u":"../story/mt-gox-repayment-bitcoin-left/ja.html"},{"d":"07-04","t":"14年眠っていた8万BTC：量子コンピューターが盗んだのか","w":"2025年7月4日","u":"../story/80000-btc-whale-july-2025/ja.html"},{"d":"03-30","t":"Googleの論文：「9分で解ける」の正確な意味","w":"2026年3月30日","u":"../story/google-quantum-bitcoin-9-minutes/ja.html"},{"d":"04-24","t":"「量子コンピューターがビットコインの暗号を解いた」という賞","w":"2026年4月24日","u":"../story/quantum-computer-15-bit-key-prize/ja.html"},{"d":"12-03","t":"2009年の報酬が移動:17年ぶりに動いた50 BTC","w":"2026年12月3日","u":"../story/2009-bitcoin-moved-2026/ja.html"}]}</script>
+<script src="bday.js?v=3f5b8bc6" defer></script>
+<footer class="foot"><p>ビットコイン考古学は、ビットコインの話を実際のブロックと取引の原本で計算し直して確かめる。 投資助言ではない。</p><p><a href="../story/ja.html">46本の話をすべて見る</a> · <a href="../birthday/ja.html">誕生日ブロック</a> · <a href="../news/ja.html">チェーンニュース</a></p></footer>
+</body>
+</html>
