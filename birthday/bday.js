@@ -138,7 +138,7 @@ function runStep(s,D){
              {label:TR.n309,value:utc(f[7].time)+' (+'+(f[7].time-f[6].time).toLocaleString('en-US')+TR.n258+')',ok:f[7].time-f[6].time===2315},{label:TR.n310,value:((f[12].time-f[6].time)/360).toFixed(1)+TR.n311,ok:f[12].time-f[6].time===5859}]}
     case 'since':{const a=Date.parse(s.t0)/1000,b=fields(H[s.h].hex).time,dd=(b-a)/86400;
       return[{label:TR[s.l0||'n312'],value:utc(a),ok:null},{label:TR[s.l1||'n313'],value:utc(b),ok:null},{label:TR.n314,value:dd.toFixed(1)+TR.n261,ok:Math.round(dd)===s.days}]}
-    case 'insum':{const t=parseTx(R[s.raw]);let ok=t.ins.length===D.bxprev.length,sum=0n;t.ins.forEach((x,k)=>{const p=D.bxprev[k];if(hashHex(hex2b(p))!==x.prev)ok=false;sum+=outputs(p)[x.vout].sats});
+    case 'insum':{const t=parseTx(R[s.raw]);let ok=t.ins.length===D[s.k||'bxprev'].length,sum=0n;t.ins.forEach((x,k)=>{const p=D[s.k||'bxprev'][k];if(hashHex(hex2b(p))!==x.prev)ok=false;sum+=outputs(p)[x.vout].sats});
       return[{label:TR.n315+' ('+t.ins.length+')',value:ok?'OK':'✗',ok},{label:TR.n316,value:fmtBTC(sum)+' BTC',ok:ok&&fmtBTC(sum)===s.amt}]}
     case 'segpay':{const C='qpzry9x8gf2tvdw0s3jn54khce6mua7l',G=[0x3b6a57b2,0x26508e6d,0x1ea119fa,0x3d4233dd,0x2a1462b3],pm=x=>{let c=1;for(const y of x){const k=c>>>25;c=((c&0x1ffffff)<<5^y)>>>0;for(let i=0;i<5;i++)if(k>>i&1)c=(c^G[i])>>>0}return c},
       enc=q=>{const v=[0];let acc=0,bits=0;for(const b of q){acc=(acc<<8|b)&0xfff;bits+=8;while(bits>=5){bits-=5;v.push(acc>>bits&31)}}if(bits)v.push(acc<<(5-bits)&31);const m=(pm([3,3,0,2,3].concat(v,[0,0,0,0,0,0]))^1)>>>0;return'bc1'+v.map(x=>C[x]).join('')+[0,1,2,3,4,5].map(i=>C[m>>>5*(5-i)&31]).join('')},
@@ -148,6 +148,7 @@ function runStep(s,D){
       return[{label:TR.n343,value:t,ok:o.length===1&&b[1]===b.length-2&&t===s.text}]}
     case 'lines':{const o=outputs(R[s.raw]),l=o.filter(o=>/^76a914[0-9a-f]{40}88ac$/.test(o.spk)).map(o=>hex2b(o.spk.slice(6,46))).filter(b=>b.every(c=>c>31)).map(b=>new TextDecoder().decode(b).trim());
       return[{label:TR.n381,value:l.length+' / '+o.length,ok:l.length===76&&o.length===78},{label:TR.n406,value:l[0]+' … '+(l.find(x=>x.startsWith('Len was'))||'—')+' … '+l[l.length-1],ok:l[0].includes('BEGIN TRIBUTE')&&l[l.length-1].includes('END TRIBUTE')}]}
+    case 'clock':{const b=hex2b(H[s.h].hex).slice(68,72),v=u32(b,0);return[{label:TR.n436,value:b2hex(b)+' = '+utc(v),ok:v===fields(H[s.h].hex).time},{label:TR.n437,value:'ffffffff = '+utc(2**32-1),ok:2**32-1===Date.UTC(2106,1,7,6,28,15)/1000},{label:TR.n438,value:utc(2**31),ok:null}]}
     case 'sigcopy':{const a=b2hex(Uint8Array.from(atob(s.b64),c=>c.charCodeAt(0))),t=parseTx(R[s.raw]),sc=t.ins[0].script,b=b2hex(sc.slice(1,1+sc[0]));
       return[{label:TR.n368,value:a,ok:null},{label:TR.n369,value:b,ok:b===a+'01'}]}
     case 'pk':{const o=outputs(R[s.raw])[0].spk;return[{label:TR.n044+s.h+TR.n045,value:o.slice(2,-2),ok:o.length===134&&o.startsWith('4104')&&o.endsWith('ac')}]}
