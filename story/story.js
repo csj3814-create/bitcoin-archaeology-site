@@ -146,6 +146,8 @@ function runStep(s,D){
       return[{label:TR.n317,value:o.length?s.addr:'—',ok:o.length===1},{label:TR.n300,value:o.length?fmtBTC(o[0].sats)+' BTC':'—',ok:o.length===1&&fmtBTC(o[0].sats)===s.amt}]}
     case 'opret':{const o=outputs(R[s.raw]).filter(o=>o.spk.startsWith('6a')),b=o.length?hex2b(o[0].spk):new Uint8Array(),t=new TextDecoder().decode(b.slice(2));
       return[{label:TR.n343,value:t,ok:o.length===1&&b[1]===b.length-2&&t===s.text}]}
+    case 'lines':{const o=outputs(R[s.raw]),l=o.filter(o=>/^76a914[0-9a-f]{40}88ac$/.test(o.spk)).map(o=>hex2b(o.spk.slice(6,46))).filter(b=>b.every(c=>c>31)).map(b=>new TextDecoder().decode(b).trim());
+      return[{label:TR.n381,value:l.length+' / '+o.length,ok:l.length===76&&o.length===78},{label:TR.n406,value:l[0]+' … '+(l.find(x=>x.startsWith('Len was'))||'—')+' … '+l[l.length-1],ok:l[0].includes('BEGIN TRIBUTE')&&l[l.length-1].includes('END TRIBUTE')}]}
     case 'sigcopy':{const a=b2hex(Uint8Array.from(atob(s.b64),c=>c.charCodeAt(0))),t=parseTx(R[s.raw]),sc=t.ins[0].script,b=b2hex(sc.slice(1,1+sc[0]));
       return[{label:TR.n368,value:a,ok:null},{label:TR.n369,value:b,ok:b===a+'01'}]}
     case 'pk':{const o=outputs(R[s.raw])[0].spk;return[{label:TR.n044+s.h+TR.n045,value:o.slice(2,-2),ok:o.length===134&&o.startsWith('4104')&&o.endsWith('ac')}]}
