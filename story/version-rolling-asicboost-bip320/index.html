@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>블록 버전 번호가 1,162가지인 이유: BIP 320과 버전 롤링 | 비트코인 고고학</title>
+<meta name="description" content="사실이다. 최근 2,016블록의 헤더에는 서로 다른 버전 값이 1,162가지 있고, 95.3%가 BIP 320이 신호와 상관없이 쓰라고 떼어 둔 13~28번 비트를 켰다.">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/">
+<link rel="alternate" hreflang="ko" href="https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/">
+<link rel="alternate" hreflang="en" href="https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/en.html">
+<link rel="alternate" hreflang="ja" href="https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/zh.html">
+<link rel="alternate" hreflang="es" href="https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/es.html">
+<link rel="alternate" hreflang="x-default" href="https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/en.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="비트코인 고고학">
+<meta property="og:title" content="블록 버전 번호가 1,162가지인 이유: BIP 320과 버전 롤링">
+<meta property="og:description" content="사실이다. 최근 2,016블록의 헤더에는 서로 다른 버전 값이 1,162가지 있고, 95.3%가 BIP 320이 신호와 상관없이 쓰라고 떼어 둔 13~28번 비트를 켰다.">
+<meta property="og:url" content="https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://btc.habitschool.kr/og/version-rolling-asicboost-bip320-ko.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="블록 2,016개에 버전 번호가 1,162가지">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-26">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23120d0b'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%23ff4a1c'%3E00%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+KR:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="../../story/story.css?v=10ab2629">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"블록 버전 번호가 1,162가지인 이유: BIP 320과 버전 롤링","description":"사실이다. 최근 2,016블록의 헤더에는 서로 다른 버전 값이 1,162가지 있고, 95.3%가 BIP 320이 신호와 상관없이 쓰라고 떼어 둔 13~28번 비트를 켰다.","inLanguage":"ko","url":"https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/","mainEntityOfPage":"https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/","image":"https://btc.habitschool.kr/og/version-rolling-asicboost-bip320-ko.jpg","datePublished":"2026-12-26","dateModified":"2026-12-26","author":{"@type":"Organization","name":"비트코인 고고학","url":"https://btc.habitschool.kr/"},"publisher":{"@type":"Organization","name":"비트코인 고고학","url":"https://btc.habitschool.kr/"},"articleSection":"채굴과 난이도","isAccessibleForFree":true,"about":[{"@type":"Thing","name":"Bitcoin"}],"citation":["https://github.com/bitcoin/bips/blob/master/bip-0320.mediawiki","https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki","https://github.com/bitcoin/bips/blob/master/bip-0109.mediawiki","https://mempool.space/block/000000000000000000299bafb05053bb4f043b7425848abdd57a6eadbe404393"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"처음 화면","item":"https://btc.habitschool.kr/"},{"@type":"ListItem","position":2,"name":"이야기","item":"https://btc.habitschool.kr/story/"},{"@type":"ListItem","position":3,"name":"버전 1,162가지","item":"https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/"}]}]}</script>
+</head>
+<body class="l-ko">
+<header class="top"><a class="brand" href="../../?l=ko">비트코인 고고학</a><nav class="langs" aria-label="언어"><a href="./" hreflang="ko" lang="ko" aria-current="page">한국어</a><a href="en.html" hreflang="en" lang="en">English</a><a href="ja.html" hreflang="ja" lang="ja">日本語</a><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="es.html" hreflang="es" lang="es">Español</a></nav></header>
+<main class="wrap">
+<nav class="crumb" aria-label="현재 위치"><a href="../../?l=ko">처음 화면</a> › <a href="../">이야기</a> › <span aria-current="page">버전 1,162가지</span></nav>
+<article>
+<p class="when">2018년 3월~2026년 12월 · 블록 513,424~980,555</p>
+<h1>블록 2,016개에 버전 번호가 1,162가지</h1>
+<p class="badge b-confirmed">확인됨</p>
+<p class="claim"><b>알려진 주장</b>요즘 블록 헤더의 버전 번호는 규칙을 바꾸자는 신호가 아니다. 채굴기가 해시를 더 많이 시도하려고 바꿔 대는 값이다.</p>
+<p class="verdict"><b>한 줄 결론</b>사실이다. 최근 2,016블록의 헤더에는 서로 다른 버전 값이 1,162가지 있고, 95.3%가 BIP 320이 신호와 상관없이 쓰라고 떼어 둔 13~28번 비트를 켰다. 이 비트를 쓴 첫 블록은 2018년 3월 14일의 513,424다. 그 전에 이 자리를 쓴 것은 Bitcoin Classic의 신호 하나뿐이다. 채굴기가 왜 이 비트를 바꾸는지는 BIP 320의 설명에 기댄다.</p>
+<figure class="art"><svg viewBox="0 0 400 250" role="img" aria-label="2018년부터 2026년까지 해마다 헤더 버전의 13~28번 비트를 켠 블록의 몫을 막대로 그린 그림"><text x="14" y="20" font-size="12" class="f-mute">해마다 13~28번 비트를 켠 블록의 몫</text><rect x="18.0" y="172.6" width="33.3" height="7.4" class="f-ink"/><text x="34.7" y="167.58" font-size="12" class="f-ink t-strong" text-anchor="middle">5%</text><text x="34.7" y="196" font-size="12" class="f-mute" text-anchor="middle">2018</text><rect x="59.3" y="119.0" width="33.3" height="61.0" class="f-ink"/><text x="76.0" y="113.96000000000001" font-size="12" class="f-ink t-strong" text-anchor="middle">44%</text><text x="76.0" y="196" font-size="12" class="f-mute" text-anchor="middle">2019</text><rect x="100.7" y="85.4" width="33.3" height="94.6" class="f-ink"/><text x="117.3" y="80.36000000000001" font-size="12" class="f-ink t-strong" text-anchor="middle">68%</text><text x="117.3" y="196" font-size="12" class="f-mute" text-anchor="middle">2020</text><rect x="142.0" y="77.5" width="33.3" height="102.5" class="f-ink"/><text x="158.7" y="72.52" font-size="12" class="f-ink t-strong" text-anchor="middle">73%</text><text x="158.7" y="196" font-size="12" class="f-mute" text-anchor="middle">2021</text><rect x="183.3" y="62.0" width="33.3" height="118.0" class="f-ink"/><text x="200.0" y="56.98000000000002" font-size="12" class="f-ink t-strong" text-anchor="middle">84%</text><text x="200.0" y="196" font-size="12" class="f-mute" text-anchor="middle">2022</text><rect x="224.7" y="50.8" width="33.3" height="129.2" class="f-ink"/><text x="241.3" y="45.78" font-size="12" class="f-ink t-strong" text-anchor="middle">92%</text><text x="241.3" y="196" font-size="12" class="f-mute" text-anchor="middle">2023</text><rect x="266.0" y="46.6" width="33.3" height="133.4" class="f-ink"/><text x="282.7" y="41.58000000000001" font-size="12" class="f-ink t-strong" text-anchor="middle">95%</text><text x="282.7" y="196" font-size="12" class="f-mute" text-anchor="middle">2024</text><rect x="307.3" y="44.8" width="33.3" height="135.2" class="f-ink"/><text x="324.0" y="39.76000000000002" font-size="12" class="f-ink t-strong" text-anchor="middle">97%</text><text x="324.0" y="196" font-size="12" class="f-mute" text-anchor="middle">2025</text><rect x="348.7" y="45.9" width="33.3" height="134.1" class="f-acc"/><text x="365.3" y="40.880000000000024" font-size="12" class="f-ink t-strong" text-anchor="middle">96%</text><text x="365.3" y="196" font-size="12" class="f-mute" text-anchor="middle">2026</text><line x1="14" y1="180" x2="386" y2="180" class="s-ink"/><text x="14" y="232" font-size="13" class="f-ink t-strong">마지막 2,016블록의 버전 값</text><text x="386" y="234" font-size="22" class="f-acc t-head" text-anchor="end">1,162가지</text></svg><figcaption>2026년은 12월 17일까지다. 지금은 블록 스무 개 가운데 열아홉 개가 버전 번호를 굴린다.</figcaption></figure>
+<section class="run"><h2>직접 확인하기</h2><p>이 이야기의 블록과 거래 원본을 내려받아, 지금 이 화면에서 해시부터 다시 계산한다.</p><button type="button" id="st-run">이 브라우저에서 직접 계산</button><p class="sum" id="st-sum" role="status"></p><ol class="out" id="st-out"></ol></section>
+<h2>해시로 확인한 것</h2>
+<ul class="facts"><li>블록 513,424 전에 이 자리를 켠 헤더는 버전 0x30000000, 0x30000001, 0x30000007뿐이다. 2016년 2월 14일부터 나온 블록 2,176개로, Bitcoin Classic이 쓴 28번 비트 신호다.</li><li>다른 비트가 켜진 첫 헤더는 블록 513,424(2018-03-14 01:21:10 UTC)의 0x20fff000이다.</li><li>해마다 이 비트를 켠 블록의 몫은 2018년 5.3%, 2019년 43.6%, 2020년 67.6%, 2021년 73.2%, 2022년 84.3%, 2023년 92.3%, 2024년 95.3%, 2025년 96.6%다. 2026년은 12월 17일 블록 980,555까지 95.8%다.</li><li>마지막 2,016블록(978,540~980,555, 2026년 12월 2~17일)에서는 1,921개(95.3%)가 이 비트를 켰고, 버전 값은 1,162가지다.</li></ul>
+<h2>체인 밖 근거</h2>
+<ul class="facts other"><li><span class="kind2">규칙·계산</span>블록 헤더의 맨 앞 4바이트가 버전이다. BIP 9 방식에서는 맨 앞 세 비트를 001로 두고, 나머지 비트 하나하나를 소프트포크 찬성 신호로 쓴다.</li><li><span class="kind2">규칙·계산</span>2018년 3월의 제안 BIP 320은 13번부터 28번까지 16비트(0x1fffe000)를 신호에서 빼고 아무 용도로나 쓰게 하자고 했다. 채굴기는 32비트 논스를 200밀리초도 안 되어 다 쓰는데, 이 비트를 바꾸면 새 일감을 받지 않고 더 시도할 수 있다. 버전을 굴리는 AsicBoost도 이 가운데 두 비트를 쓴다.</li></ul>
+<h2>해석과 귀속</h2>
+<ul class="facts interp"><li>그래서 요즘 헤더로 소프트포크 신호를 세려면 13~28번 비트를 빼고 봐야 한다. 이 사이트의 BIP-110 집계도 4번 비트만 셌다.</li></ul>
+<h2>확인하지 않은 것</h2>
+<ul class="nots"><li>어느 채굴기나 풀이 버전을 바꾸는지. 헤더에는 적히지 않는다.</li></ul>
+<h2>거래와 주소</h2>
+<dl class="keys"><div><dt>블록 513,424 해시</dt><dd>000000000000000000299bafb05053bb4f043b7425848abdd57a6eadbe404393</dd></div></dl>
+<h2>출처</h2>
+<ul class="srcs"><li><a href="https://github.com/bitcoin/bips/blob/master/bip-0320.mediawiki" rel="noopener" target="_blank">BIP 320: nVersion bits for general purpose use</a></li><li><a href="https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki" rel="noopener" target="_blank">BIP 9: Version bits with timeout and delay</a></li><li><a href="https://github.com/bitcoin/bips/blob/master/bip-0109.mediawiki" rel="noopener" target="_blank">BIP 109: Two million byte size limit with sigop and sighash limits</a></li><li><a href="https://mempool.space/block/000000000000000000299bafb05053bb4f043b7425848abdd57a6eadbe404393" rel="noopener" target="_blank">mempool.space: block 513,424</a></li></ul>
+<p class="stamp">고친 날: <time datetime="2026-12-26">2026년 12월 26일</time></p>
+</article>
+<a class="digit" href="../../dig/?f=version-rolling-asicboost-bip320"><b>읽지 말고 파 보자</b><span>이 유물 발굴하기</span></a>
+<div class="share"><button type="button" class="ghost" id="st-share">이 이야기 공유하기</button><output id="st-shout"></output></div>
+<p class="more"><a href="../../?l=ko#vroll">타임라인, 퀴즈, 체험이 있는 처음 화면에서 보기</a></p>
+<h2>같은 주제의 다른 이야기: 채굴과 난이도</h2>
+<ul class="cards"><li><a href="../ghash-io-51-percent-2014/"><i>2014년 6월 12~13일 · 일부 확인</i><b>채굴의 절반을 넘긴 풀</b><span>2014년 6월 채굴 풀 GHash.io가 전체 채굴의 51%를 넘겨, 비트코인을 마음대로 할 수 있게 됐다.</span></a></li><li><a href="../291-btc-transaction-fee-2016/"><i>2016년 4월 26일 · 확인됨</i><b>0.0001 BTC를 보내며 낸 수수료 291 BTC</b><span>2016년 누군가 0.0001 BTC를 보내면서 수수료로 291 BTC를 냈다.</span></a></li><li><a href="../bitcoin-block-time-10-minutes/"><i>2009년~현재 · 확인됨</i><b>블록은 정말 10분마다 나올까</b><span>비트코인 블록은 10분에 하나꼴로 나오지만, 실제 간격은 들쭉날쭉하다.</span></a></li><li><a href="../china-mining-ban-difficulty-drop-2021/"><i>2021년 7월 3일 · 일부 확인</i><b>가장 큰 난이도 하락: 2021년 7월</b><span>2021년 여름 중국이 채굴을 막은 뒤, 비트코인 난이도가 한 번에 28% 가까이 떨어졌다. 역대 가장 큰 하락이다.</span></a></li></ul>
+<nav class="pn" aria-label="시간순으로 읽기"><a class="pv" href="../segwit-activation-2017/"><small>앞선 이야기</small>SegWit 활성화: 서명을 거래 밖으로 떼어 내다</a><a class="nx" href="../quadrigacx-gerald-cotten-cold-wallet/"><small>다음 이야기</small>쿼드리가CX의 비트코인은 대표와 함께 잠겼나</a></nav>
+</main>
+<script type="application/json" id="st-cfg">{"lang":"ko","loc":"ko-KR","tr":{"j001":"블록 ","j002":" 헤더 80바이트의 이중 SHA-256","j003":"작업증명: 해시가 bits ","j004":"의 기준값보다 작다","j005":"작다","n492":"헤더 버전 · 블록 ","n493":"13~28번 비트 (0x1fffe000)","n495":"꺼짐","n494":"켜짐"},"st":["계산","일치","불일치"],"title":"블록 2,016개에 버전 번호가 1,162가지","url":"https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/","data":"data.json?v=b1ae2e2e","ui":{"run_ok":"맞춰 본 {n}개가 모두 일치한다.","run_bad":"{n}개 가운데 {b}개가 어긋난다.","run_wait":"계산하는 중…","run_err":"원본 데이터를 불러오지 못했다. 잠시 뒤 다시 눌러 보자.","copied":"링크를 복사했다.","copyfail":"복사하지 못했다. 주소창의 주소를 복사해 쓰면 된다."}}</script>
+<script src="../story.js?v=982e41f0" defer></script>
+<footer class="foot"><p>비트코인 고고학은 비트코인 이야기를 실제 블록과 거래 원본으로 다시 계산해 확인한다. 투자 조언이 아니다.</p><p><a href="../../story/">이야기 68개 모두 보기</a> · <a href="../../birthday/">생일 블록</a> · <a href="../../news/index.html">체인 뉴스</a></p></footer>
+</body>
+</html>

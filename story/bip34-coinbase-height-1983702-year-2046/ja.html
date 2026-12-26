@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIP 34と高さ1,983,702：2012年のブロックが2046年のブロック番号を書いていた話 | ビットコイン考古学</title>
+<meta name="description" content="事実だ。ブロック164,384の報酬の取引は、高さ1,983,702と読めるバイトで始まる。">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://btc.habitschool.kr/story/bip34-coinbase-height-1983702-year-2046/ja.html">
+<link rel="alternate" hreflang="ko" href="https://btc.habitschool.kr/story/bip34-coinbase-height-1983702-year-2046/">
+<link rel="alternate" hreflang="en" href="https://btc.habitschool.kr/story/bip34-coinbase-height-1983702-year-2046/en.html">
+<link rel="alternate" hreflang="ja" href="https://btc.habitschool.kr/story/bip34-coinbase-height-1983702-year-2046/ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://btc.habitschool.kr/story/bip34-coinbase-height-1983702-year-2046/zh.html">
+<link rel="alternate" hreflang="es" href="https://btc.habitschool.kr/story/bip34-coinbase-height-1983702-year-2046/es.html">
+<link rel="alternate" hreflang="x-default" href="https://btc.habitschool.kr/story/bip34-coinbase-height-1983702-year-2046/en.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ビットコイン考古学">
+<meta property="og:title" content="BIP 34と高さ1,983,702：2012年のブロックが2046年のブロック番号を書いていた話">
+<meta property="og:description" content="事実だ。ブロック164,384の報酬の取引は、高さ1,983,702と読めるバイトで始まる。">
+<meta property="og:url" content="https://btc.habitschool.kr/story/bip34-coinbase-height-1983702-year-2046/ja.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://btc.habitschool.kr/og/bip34-coinbase-height-1983702-year-2046-ja.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2012年のブロックが2046年のブロックの番号を先に書いていた">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-26">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23120d0b'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%23ff4a1c'%3E00%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+JP:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="../../story/story.css?v=10ab2629">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"BIP 34と高さ1,983,702：2012年のブロックが2046年のブロック番号を書いていた話","description":"事実だ。ブロック164,384の報酬の取引は、高さ1,983,702と読めるバイトで始まる。","inLanguage":"ja","url":"https://btc.habitschool.kr/story/bip34-coinbase-height-1983702-year-2046/ja.html","mainEntityOfPage":"https://btc.habitschool.kr/story/bip34-coinbase-height-1983702-year-2046/ja.html","image":"https://btc.habitschool.kr/og/bip34-coinbase-height-1983702-year-2046-ja.jpg","datePublished":"2026-12-26","dateModified":"2026-12-26","author":{"@type":"Organization","name":"ビットコイン考古学","url":"https://btc.habitschool.kr/"},"publisher":{"@type":"Organization","name":"ビットコイン考古学","url":"https://btc.habitschool.kr/"},"articleSection":"バグ、分岐、ルール変更","isAccessibleForFree":true,"about":[{"@type":"Thing","name":"Bitcoin"}],"citation":["https://github.com/bitcoin/bips/blob/master/bip-0034.mediawiki","https://github.com/bitcoin/bitcoin/blob/master/src/validation.cpp","https://github.com/bitcoin/bips/blob/master/bip-0054.md","https://www.bitmex.com/blog/bitcoins-duplicate-transactions","https://mempool.space/block/00000000000000955cce4f5f84f1c45a44af1d04e0786ef22235ba139bd6472d"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://btc.habitschool.kr/ja.html"},{"@type":"ListItem","position":2,"name":"話の一覧","item":"https://btc.habitschool.kr/story/ja.html"},{"@type":"ListItem","position":3,"name":"高さ1,983,702","item":"https://btc.habitschool.kr/story/bip34-coinbase-height-1983702-year-2046/ja.html"}]}]}</script>
+</head>
+<body class="l-ja">
+<header class="top"><a class="brand" href="../../ja.html">ビットコイン考古学</a><nav class="langs" aria-label="言語"><a href="./" hreflang="ko" lang="ko">한국어</a><a href="en.html" hreflang="en" lang="en">English</a><a href="ja.html" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="es.html" hreflang="es" lang="es">Español</a></nav></header>
+<main class="wrap">
+<nav class="crumb" aria-label="現在の位置"><a href="../../ja.html">トップ</a> › <a href="../ja.html">話の一覧</a> › <span aria-current="page">高さ1,983,702</span></nav>
+<article>
+<p class="when">2012年1月29日 · 2046年ごろ · ブロック164,384 · 227,931</p>
+<h1>2012年のブロックが2046年のブロックの番号を先に書いていた</h1>
+<p class="badge b-confirmed">確認済み</p>
+<p class="claim"><b>知られている主張</b>2012年に掘られたブロックの報酬の取引が、2046年ごろに来るブロックの高さを先に書いているため、ビットコインコアはその高さから、止めていたチェックを再び動かす。</p>
+<p class="verdict"><b>一行結論</b>事実だ。ブロック164,384の報酬の取引は、高さ1,983,702と読めるバイトで始まる。2013年3月のブロック227,931からは、どのブロックも報酬の取引の先頭に自分の高さを書くので、コアは同じ報酬の取引がもう現れないとみて重複取引のチェックを省いている。その規則より前に未来の高さを書いたブロックがあるため、コアは1,983,702からチェックを再び行うとコードに書いている。</p>
+<figure class="art"><svg viewBox="0 0 400 222" role="img" aria-label="ブロック164,384の報酬の取引の先頭バイトと、その数が指す高さ1,983,702までをブロックの高さの目盛りの上に描いた図"><text x="14" y="20" font-size="13" class="f-ink t-strong">ブロック164,384（2012年）の報酬の取引の先頭バイト</text><rect x="14" y="30" width="372" height="40" class="f-bg s-acc" stroke-width="2"/><text x="26" y="56" font-size="16" class="f-acc t-mono t-strong">03 d6441e</text><text x="128" y="56" font-size="13" class="f-mute">高さとして読むと</text><text x="374" y="56" font-size="16" class="f-ink t-head" text-anchor="end">1,983,702</text><line x1="14" y1="146" x2="386" y2="146" class="s-ink"/><circle cx="44.6" cy="146" r="5" class="f-acc"/><circle cx="56.4" cy="146" r="5" class="f-ink"/><circle cx="105.3" cy="146" r="5" class="f-mute"/><circle cx="196.4" cy="146" r="5" class="f-ink"/><circle cx="383.0" cy="146" r="5" class="f-acc"/><text x="56.4" y="104" font-size="12" class="f-ink">227,931 · 2013 · 高さを書き始めた</text><line x1="56.4" y1="108" x2="56.4" y2="140" class="s-rule"/><text x="196.4" y="126" font-size="12" class="f-ink t-strong" text-anchor="middle">980,555 · 今日</text><text x="386" y="126" font-size="12" class="f-acc t-strong" text-anchor="end">1,983,702 · 2046</text><text x="386" y="168" font-size="12" class="f-ink" text-anchor="end">チェックを再び動かす高さ</text><text x="14" y="168" font-size="12" class="f-acc t-strong">164,384 · 2012</text><text x="105.3" y="190" font-size="12" class="f-mute">490,897 · 2017 · すでに過ぎた</text><line x1="105.3" y1="152" x2="105.3" y2="178" class="s-rule"/></svg><figcaption>2012年のブロックの報酬の取引が高さ1,983,702を書いている。コアはその高さから重複取引のチェックを再び行う。10分に1ブロックなら2046年の初めだ。</figcaption></figure>
+<section class="run"><h2>自分で確かめる</h2><p>この話のブロックと取引の原本を読み込み、この画面でハッシュから計算し直す。</p><button type="button" id="st-run">このブラウザーで計算する</button><p class="sum" id="st-sum" role="status"></p><ol class="out" id="st-out"></ol></section>
+<h2>ハッシュで確認したこと</h2>
+<ul class="facts"><li>ヘッダーで数えると、直前1,000ブロック中のバージョン2が初めて750個に届くのはブロック224,413（2013-03-05）、950個に届くのはブロック227,931（2013-03-25 07:30:09 UTC）だ。227,931のハッシュはコアのコードにBIP34Hashとして書かれた値と同じで、その後バージョン1のヘッダーはない。</li><li>227,931の報酬の取引は03 5b7a03で始まる。03は続く3バイトを読めという意味で、5b7a03を逆から読んだ数が227,931だ。手元にある227,931以降のブロック800個あまりも、すべて自分の高さで始まる。</li><li>ところがブロック164,384（2012-01-29 13:26:08 UTC）の報酬の取引3aa03753…は03 d6441eで始まる。高さとして読むと1,983,702だ。この取引は出力7個で170.013 BTCを送り、エクスプローラーで見ると7個ともブロック199,149までに使われている。</li><li>490,897はすでに過ぎた。ブロック176,684（2012-04-22）がこの高さを書いていたが、2017年10月21日のブロック490,897は別の報酬の取引で掘られた。</li><li>1,983,702はブロック980,555より1,003,147ブロック後だ。10分に1個なら19.1年後、2046年の初めだ。そのときの報酬は0.09765625 BTCなので、まったく同じ報酬の取引を作るには手数料が169.91534375 BTC必要になる。</li></ul>
+<h2>チェーン外の根拠</h2>
+<ul class="facts other"><li><span class="kind2">ルール・計算</span>BIP 34は、バージョン2のブロックに報酬の取引の入力の先頭へ自分の高さを書かせた。直前1,000ブロックのうち750個がバージョン2ならバージョン2のブロックにこの規則をかけ、950個になるとバージョン1のブロックを受け付けない。</li><li><span class="kind2">ルール・計算</span>同じtxidの取引がもう一度現れると前のものを上書きできるため、BIP 30がそれを禁じている。このチェックをブロックごとに行うと時間がかかるので、コアは高さが入って以降は報酬の取引が重なりえないとみてチェックを省く。</li><li><span class="kind2">ルール・計算</span>コアのvalidation.cppは、規則より前のブロックのうち未来の高さを書いたものは多く、最も低い三つが209,921、490,897、1,983,702だと書いている。そのため1,983,702からはBIP 30のチェックを再び行う。</li><li><span class="kind2">記録・証言</span>BIP 54（Consensus Cleanup）は、報酬の取引のnLockTimeにブロックの高さから1を引いた値を書かせて、このチェックを再び動かさなくて済むようにしようと提案している。</li></ul>
+<h2>確認していないこと</h2>
+<ul class="nots"><li>BIP 54がいつ有効になるか、そもそも有効になるか。</li><li>2046年に誰かが実際に同じ報酬の取引を作るかどうか。</li></ul>
+<h2>取引とアドレス</h2>
+<dl class="keys"><div><dt>ブロック164,384の報酬の取引のtxid</dt><dd>3aa03753fc238b38f4db9e5889362f3a6f0900d602baa8c9a7e789cb13ca1462</dd></div><div><dt>ブロック227,931のハッシュ</dt><dd>000000000000024b89b42a942fe0d9fea3bb44ab7bd1b19115dd6a759c0808b8</dd></div></dl>
+<h2>出典</h2>
+<ul class="srcs"><li><a href="https://github.com/bitcoin/bips/blob/master/bip-0034.mediawiki" rel="noopener" target="_blank">BIP 34: Block v2, Height in Coinbase</a></li><li><a href="https://github.com/bitcoin/bitcoin/blob/master/src/validation.cpp" rel="noopener" target="_blank">Bitcoin Core: validation.cpp (BIP34_IMPLIES_BIP30_LIMIT)</a></li><li><a href="https://github.com/bitcoin/bips/blob/master/bip-0054.md" rel="noopener" target="_blank">BIP 54: Consensus Cleanup</a></li><li><a href="https://www.bitmex.com/blog/bitcoins-duplicate-transactions" rel="noopener" target="_blank">BitMEX Research: Bitcoin’s Duplicate Transactions</a></li><li><a href="https://mempool.space/block/00000000000000955cce4f5f84f1c45a44af1d04e0786ef22235ba139bd6472d" rel="noopener" target="_blank">mempool.space: block 164,384</a></li></ul>
+<p class="stamp">更新日: <time datetime="2026-12-26">2026年12月26日</time></p>
+</article>
+<a class="digit" href="../../dig/ja.html?f=bip34-coinbase-height-1983702-year-2046"><b>読むだけでなく掘ってみよう</b><span>この遺物を掘る</span></a>
+<div class="share"><button type="button" class="ghost" id="st-share">この話を共有</button><output id="st-shout"></output></div>
+<p class="more"><a href="../../ja.html#bip34">年表、クイズ、体験パネルのあるトップページで見る</a></p>
+<h2>同じテーマの話: バグ、分岐、ルール変更</h2>
+<ul class="cards"><li><a href="../p2sh-bip16-exception-block-170060/ja.html"><i>2012年3月7日〜4月1日 · 確認済み</i><b>ルールが見逃すブロック170,060</b><span>ビットコインコアは、P2SHのルールに反した2012年のブロック一つを、今も例外として受け入れている。</span></a></li><li><a href="../march-2013-chain-fork/ja.html"><i>2013年3月11日 · 一部確認</i><b>捨てられたブロック:2013年3月の分岐</b><span>ビットコインのブロックチェーンは一度も巻き戻されたことがない。</span></a></li><li><a href="../july-2015-bip66-fork/ja.html"><i>2015年7月4日 · 一部確認</i><b>検証せずに積んだブロック:2015年7月の分岐</b><span>2015年7月のソフトフォーク直後、大手マイナーがルールに反するブロックの上にブロックを積み、チェーンが6ブロック分かれた。</span></a></li><li><a href="../bitcoin-cash-fork-2017/ja.html"><i>2017年8月1日 · 確認済み</i><b>ビットコインキャッシュの分岐：同じ高さにブロックが二つ</b><span>2017年8月1日、ビットコインは二つに分かれた。そのときビットコインを持っていた人は、同じ量のビットコインキャッシュ（BCH）を受け取った。</span></a></li></ul>
+<nav class="pn" aria-label="時間順に読む"><a class="pv" href="../march-2013-chain-fork/ja.html"><small>前の話</small>捨てられたブロック:2013年3月の分岐</a><a class="nx" href="../bitcoin-whitepaper-in-blockchain/ja.html"><small>次の話</small>ビットコインの白書は、ビットコインの中に入っている</a></nav>
+</main>
+<script type="application/json" id="st-cfg">{"lang":"ja","loc":"ja-JP","tr":{"j001":"ブロック","j002":"のヘッダー80バイトの二重SHA-256","j003":"プルーフ・オブ・ワーク：ハッシュがbits ","j004":"のターゲットより小さい","j005":"小さい","n040":"取引","n041":"件のうち","n042":"番目のマークル証明 = ブロック","n043":"のヘッダー","j037":"コインベース取引の入力欄の最初の値（下位バイトから読む）"},"st":["計算","一致","不一致"],"title":"2012年のブロックが2046年のブロックの番号を先に書いていた","url":"https://btc.habitschool.kr/story/bip34-coinbase-height-1983702-year-2046/ja.html","data":"data.json?v=e493ee0b","ui":{"run_ok":"照合した{n}件がすべて一致した。","run_bad":"{n}件のうち{b}件が一致しない。","run_wait":"計算中…","run_err":"原本データを読み込めなかった。少し待ってからもう一度押してほしい。","copied":"リンクをコピーした。","copyfail":"コピーできなかった。アドレスバーのアドレスを使ってほしい。"}}</script>
+<script src="../story.js?v=982e41f0" defer></script>
+<footer class="foot"><p>ビットコイン考古学は、ビットコインの話を実際のブロックと取引の原本で計算し直して確かめる。 投資助言ではない。</p><p><a href="../../story/ja.html">68本の話をすべて見る</a> · <a href="../../birthday/ja.html">誕生日ブロック</a> · <a href="../../news/ja.html">チェーンニュース</a></p></footer>
+</body>
+</html>

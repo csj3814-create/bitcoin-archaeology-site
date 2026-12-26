@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ブロックのバージョン番号が1,162通りある理由：BIP 320とバージョンローリング | ビットコイン考古学</title>
+<meta name="description" content="事実だ。直近2,016ブロックのヘッダーには異なるバージョン値が1,162通りあり、95.3%が、BIP 320が合図と関係なく使えるよう切り分けた13〜28番ビットを立てている。">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/ja.html">
+<link rel="alternate" hreflang="ko" href="https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/">
+<link rel="alternate" hreflang="en" href="https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/en.html">
+<link rel="alternate" hreflang="ja" href="https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/zh.html">
+<link rel="alternate" hreflang="es" href="https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/es.html">
+<link rel="alternate" hreflang="x-default" href="https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/en.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ビットコイン考古学">
+<meta property="og:title" content="ブロックのバージョン番号が1,162通りある理由：BIP 320とバージョンローリング">
+<meta property="og:description" content="事実だ。直近2,016ブロックのヘッダーには異なるバージョン値が1,162通りあり、95.3%が、BIP 320が合図と関係なく使えるよう切り分けた13〜28番ビットを立てている。">
+<meta property="og:url" content="https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/ja.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://btc.habitschool.kr/og/version-rolling-asicboost-bip320-ja.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2,016ブロックにバージョン番号が1,162通り">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-26">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23120d0b'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%23ff4a1c'%3E00%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+JP:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="../../story/story.css?v=10ab2629">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"ブロックのバージョン番号が1,162通りある理由：BIP 320とバージョンローリング","description":"事実だ。直近2,016ブロックのヘッダーには異なるバージョン値が1,162通りあり、95.3%が、BIP 320が合図と関係なく使えるよう切り分けた13〜28番ビットを立てている。","inLanguage":"ja","url":"https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/ja.html","mainEntityOfPage":"https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/ja.html","image":"https://btc.habitschool.kr/og/version-rolling-asicboost-bip320-ja.jpg","datePublished":"2026-12-26","dateModified":"2026-12-26","author":{"@type":"Organization","name":"ビットコイン考古学","url":"https://btc.habitschool.kr/"},"publisher":{"@type":"Organization","name":"ビットコイン考古学","url":"https://btc.habitschool.kr/"},"articleSection":"マイニングと難易度","isAccessibleForFree":true,"about":[{"@type":"Thing","name":"Bitcoin"}],"citation":["https://github.com/bitcoin/bips/blob/master/bip-0320.mediawiki","https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki","https://github.com/bitcoin/bips/blob/master/bip-0109.mediawiki","https://mempool.space/block/000000000000000000299bafb05053bb4f043b7425848abdd57a6eadbe404393"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://btc.habitschool.kr/ja.html"},{"@type":"ListItem","position":2,"name":"話の一覧","item":"https://btc.habitschool.kr/story/ja.html"},{"@type":"ListItem","position":3,"name":"バージョン1,162通り","item":"https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/ja.html"}]}]}</script>
+</head>
+<body class="l-ja">
+<header class="top"><a class="brand" href="../../ja.html">ビットコイン考古学</a><nav class="langs" aria-label="言語"><a href="./" hreflang="ko" lang="ko">한국어</a><a href="en.html" hreflang="en" lang="en">English</a><a href="ja.html" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="es.html" hreflang="es" lang="es">Español</a></nav></header>
+<main class="wrap">
+<nav class="crumb" aria-label="現在の位置"><a href="../../ja.html">トップ</a> › <a href="../ja.html">話の一覧</a> › <span aria-current="page">バージョン1,162通り</span></nav>
+<article>
+<p class="when">2018年3月〜2026年12月 · ブロック513,424〜980,555</p>
+<h1>2,016ブロックにバージョン番号が1,162通り</h1>
+<p class="badge b-confirmed">確認済み</p>
+<p class="claim"><b>知られている主張</b>いまのブロックヘッダーのバージョン番号は、規則を変えようという合図ではない。マイニング機がより多くのハッシュを試すために変え続ける値だ。</p>
+<p class="verdict"><b>一行結論</b>事実だ。直近2,016ブロックのヘッダーには異なるバージョン値が1,162通りあり、95.3%が、BIP 320が合図と関係なく使えるよう切り分けた13〜28番ビットを立てている。これらのビットを使った最初のブロックは2018年3月14日の513,424だ。それ以前にこの場所を使ったのはBitcoin Classicの合図だけだ。マイニング機がなぜこのビットを変えるのかは、BIP 320の説明による。</p>
+<figure class="art"><svg viewBox="0 0 400 250" role="img" aria-label="2018年から2026年まで年ごとに、ヘッダーのバージョンの13〜28番ビットを立てたブロックの割合を棒で描いた図"><text x="14" y="20" font-size="12" class="f-mute">年ごとの、13〜28番ビットを立てたブロックの割合</text><rect x="18.0" y="172.6" width="33.3" height="7.4" class="f-ink"/><text x="34.7" y="167.58" font-size="12" class="f-ink t-strong" text-anchor="middle">5%</text><text x="34.7" y="196" font-size="12" class="f-mute" text-anchor="middle">2018</text><rect x="59.3" y="119.0" width="33.3" height="61.0" class="f-ink"/><text x="76.0" y="113.96000000000001" font-size="12" class="f-ink t-strong" text-anchor="middle">44%</text><text x="76.0" y="196" font-size="12" class="f-mute" text-anchor="middle">2019</text><rect x="100.7" y="85.4" width="33.3" height="94.6" class="f-ink"/><text x="117.3" y="80.36000000000001" font-size="12" class="f-ink t-strong" text-anchor="middle">68%</text><text x="117.3" y="196" font-size="12" class="f-mute" text-anchor="middle">2020</text><rect x="142.0" y="77.5" width="33.3" height="102.5" class="f-ink"/><text x="158.7" y="72.52" font-size="12" class="f-ink t-strong" text-anchor="middle">73%</text><text x="158.7" y="196" font-size="12" class="f-mute" text-anchor="middle">2021</text><rect x="183.3" y="62.0" width="33.3" height="118.0" class="f-ink"/><text x="200.0" y="56.98000000000002" font-size="12" class="f-ink t-strong" text-anchor="middle">84%</text><text x="200.0" y="196" font-size="12" class="f-mute" text-anchor="middle">2022</text><rect x="224.7" y="50.8" width="33.3" height="129.2" class="f-ink"/><text x="241.3" y="45.78" font-size="12" class="f-ink t-strong" text-anchor="middle">92%</text><text x="241.3" y="196" font-size="12" class="f-mute" text-anchor="middle">2023</text><rect x="266.0" y="46.6" width="33.3" height="133.4" class="f-ink"/><text x="282.7" y="41.58000000000001" font-size="12" class="f-ink t-strong" text-anchor="middle">95%</text><text x="282.7" y="196" font-size="12" class="f-mute" text-anchor="middle">2024</text><rect x="307.3" y="44.8" width="33.3" height="135.2" class="f-ink"/><text x="324.0" y="39.76000000000002" font-size="12" class="f-ink t-strong" text-anchor="middle">97%</text><text x="324.0" y="196" font-size="12" class="f-mute" text-anchor="middle">2025</text><rect x="348.7" y="45.9" width="33.3" height="134.1" class="f-acc"/><text x="365.3" y="40.880000000000024" font-size="12" class="f-ink t-strong" text-anchor="middle">96%</text><text x="365.3" y="196" font-size="12" class="f-mute" text-anchor="middle">2026</text><line x1="14" y1="180" x2="386" y2="180" class="s-ink"/><text x="14" y="232" font-size="13" class="f-ink t-strong">直近2,016ブロックのバージョン値</text><text x="386" y="234" font-size="22" class="f-acc t-head" text-anchor="end">1,162通り</text></svg><figcaption>2026年は12月17日までだ。いまはブロック20個のうち19個がバージョン番号を転がしている。</figcaption></figure>
+<section class="run"><h2>自分で確かめる</h2><p>この話のブロックと取引の原本を読み込み、この画面でハッシュから計算し直す。</p><button type="button" id="st-run">このブラウザーで計算する</button><p class="sum" id="st-sum" role="status"></p><ol class="out" id="st-out"></ol></section>
+<h2>ハッシュで確認したこと</h2>
+<ul class="facts"><li>ブロック513,424より前にこの場所を立てたヘッダーは、バージョン0x30000000、0x30000001、0x30000007だけだ。2016年2月14日からのブロック2,176個で、Bitcoin Classicが使った28番ビットの合図だ。</li><li>ほかのビットが立った最初のヘッダーは、ブロック513,424（2018-03-14 01:21:10 UTC）の0x20fff000だ。</li><li>このビットを立てたブロックの割合は年ごとに、2018年5.3%、2019年43.6%、2020年67.6%、2021年73.2%、2022年84.3%、2023年92.3%、2024年95.3%、2025年96.6%だ。2026年は12月17日のブロック980,555までで95.8%だ。</li><li>直近2,016ブロック（978,540〜980,555、2026年12月2〜17日）では1,921個（95.3%）がこのビットを立て、バージョン値は1,162通りある。</li></ul>
+<h2>チェーン外の根拠</h2>
+<ul class="facts other"><li><span class="kind2">ルール・計算</span>ブロックヘッダーの先頭4バイトがバージョンだ。BIP 9の方式では最上位の3ビットを001にし、残りのビットひとつひとつをソフトフォークへの賛成の合図に使う。</li><li><span class="kind2">ルール・計算</span>2018年3月の提案BIP 320は、13番から28番までの16ビット（0x1fffe000）を合図から外し、どんな用途にも使えるようにしようとした。マイニング機は32ビットのノンスを200ミリ秒もかからず使い切るが、このビットを変えれば新しい仕事を受け取らずに試し続けられる。バージョンを転がすAsicBoostもこのうち2ビットを使う。</li></ul>
+<h2>解釈と帰属</h2>
+<ul class="facts interp"><li>だから、いまのヘッダーでソフトフォークの合図を数えるには13〜28番ビットを除いて見なければならない。このサイトのBIP-110の集計も4番ビットだけを数えた。</li></ul>
+<h2>確認していないこと</h2>
+<ul class="nots"><li>どのマイニング機やプールがバージョンを変えているか。ヘッダーには書かれない。</li></ul>
+<h2>取引とアドレス</h2>
+<dl class="keys"><div><dt>ブロック513,424のハッシュ</dt><dd>000000000000000000299bafb05053bb4f043b7425848abdd57a6eadbe404393</dd></div></dl>
+<h2>出典</h2>
+<ul class="srcs"><li><a href="https://github.com/bitcoin/bips/blob/master/bip-0320.mediawiki" rel="noopener" target="_blank">BIP 320: nVersion bits for general purpose use</a></li><li><a href="https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki" rel="noopener" target="_blank">BIP 9: Version bits with timeout and delay</a></li><li><a href="https://github.com/bitcoin/bips/blob/master/bip-0109.mediawiki" rel="noopener" target="_blank">BIP 109: Two million byte size limit with sigop and sighash limits</a></li><li><a href="https://mempool.space/block/000000000000000000299bafb05053bb4f043b7425848abdd57a6eadbe404393" rel="noopener" target="_blank">mempool.space: block 513,424</a></li></ul>
+<p class="stamp">更新日: <time datetime="2026-12-26">2026年12月26日</time></p>
+</article>
+<a class="digit" href="../../dig/ja.html?f=version-rolling-asicboost-bip320"><b>読むだけでなく掘ってみよう</b><span>この遺物を掘る</span></a>
+<div class="share"><button type="button" class="ghost" id="st-share">この話を共有</button><output id="st-shout"></output></div>
+<p class="more"><a href="../../ja.html#vroll">年表、クイズ、体験パネルのあるトップページで見る</a></p>
+<h2>同じテーマの話: マイニングと難易度</h2>
+<ul class="cards"><li><a href="../ghash-io-51-percent-2014/ja.html"><i>2014年6月12〜13日 · 一部確認</i><b>採掘の半分を超えたプール</b><span>2014年6月、マイニングプールGHash.ioが採掘全体の51%を超え、ビットコインを思いのままにできるようになった。</span></a></li><li><a href="../291-btc-transaction-fee-2016/ja.html"><i>2016年4月26日 · 確認済み</i><b>0.0001 BTCを送るのに払った手数料291 BTC</b><span>2016年、誰かが0.0001 BTCを送る際に、手数料として291 BTCを払った。</span></a></li><li><a href="../bitcoin-block-time-10-minutes/ja.html"><i>2009年〜現在 · 確認済み</i><b>ブロックは本当に10分ごとに出るのか</b><span>ビットコインのブロックはおよそ10分に一つ出るが、実際の間隔はばらばらだ。</span></a></li><li><a href="../china-mining-ban-difficulty-drop-2021/ja.html"><i>2021年7月3日 · 一部確認</i><b>最大の難易度下落:2021年7月</b><span>2021年夏、中国が採掘を止めたあと、ビットコインの難易度は一度に28%近く下がった。史上最大の下落だ。</span></a></li></ul>
+<nav class="pn" aria-label="時間順に読む"><a class="pv" href="../segwit-activation-2017/ja.html"><small>前の話</small>SegWit有効化：署名を取引の外に切り離す</a><a class="nx" href="../quadrigacx-gerald-cotten-cold-wallet/ja.html"><small>次の話</small>QuadrigaCXのビットコインは代表とともに封じられたのか</a></nav>
+</main>
+<script type="application/json" id="st-cfg">{"lang":"ja","loc":"ja-JP","tr":{"j001":"ブロック","j002":"のヘッダー80バイトの二重SHA-256","j003":"プルーフ・オブ・ワーク：ハッシュがbits ","j004":"のターゲットより小さい","j005":"小さい","n492":"ヘッダーのバージョン · ブロック","n493":"13〜28番ビット（0x1fffe000）","n495":"立っていない","n494":"立っている"},"st":["計算","一致","不一致"],"title":"2,016ブロックにバージョン番号が1,162通り","url":"https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/ja.html","data":"data.json?v=b1ae2e2e","ui":{"run_ok":"照合した{n}件がすべて一致した。","run_bad":"{n}件のうち{b}件が一致しない。","run_wait":"計算中…","run_err":"原本データを読み込めなかった。少し待ってからもう一度押してほしい。","copied":"リンクをコピーした。","copyfail":"コピーできなかった。アドレスバーのアドレスを使ってほしい。"}}</script>
+<script src="../story.js?v=982e41f0" defer></script>
+<footer class="foot"><p>ビットコイン考古学は、ビットコインの話を実際のブロックと取引の原本で計算し直して確かめる。 投資助言ではない。</p><p><a href="../../story/ja.html">68本の話をすべて見る</a> · <a href="../../birthday/ja.html">誕生日ブロック</a> · <a href="../../news/ja.html">チェーンニュース</a></p></footer>
+</body>
+</html>
