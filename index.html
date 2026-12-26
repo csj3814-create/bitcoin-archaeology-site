@@ -411,6 +411,7 @@ footer p{margin:0 0 6px}
 .nw-kind{flex:none;font:600 12px/1 var(--body);padding:4px 7px;border-radius:4px;border:1px solid currentColor;white-space:nowrap}
 .nw-confirmed{color:#4cc38a}.nw-partial{color:#e0a83a}.nw-not_chain{color:#a89f97}.nw-disputed{color:#ff7a6b}
 .nw-more{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid #ff5a2e;color:#ff5a2e;font-weight:600;text-decoration:none}
+.nw-q{display:block;margin:0 0 26px;padding:16px 18px;border:2px solid #ff5a2e;border-radius:4px;color:#f2ece6;text-decoration:none}.nw-q small{display:block;color:#ff5a2e;font-weight:600;font-size:13px;margin-bottom:4px}.nw-q b{font:800 clamp(20px,2.6vw,26px)/1.2 var(--head)}.nw-q:hover{background:#2a1a14}
 .nw-more:hover{background:#ff5a2e;color:#120d0b}
 :lang(ja) #news h2,:lang(zh-Hans) #news h2,:lang(ko) #news h2{word-break:keep-all}
 @media(max-width:600px){.nw-l li{flex-direction:column;gap:6px}.nw-more{width:100%;justify-content:center}}
@@ -1672,6 +1673,8 @@ const newsShow=()=>{const go=d=>{const el=$('news');if(!el||!d||!d.ui)return;con
   el.innerHTML='<div class="nw-in"><p class="nw-k">'+esc(u.news)+' · <time datetime="'+esc(d.id)+'">'+esc(fmtDay(d.id))+'</time></p><h2>'+esc(d.title[LANG]||d.title.en)+'</h2><p class="nw-sub">'+esc(u.sub)+'</p><ul class="nw-l">'
    +d.items.slice(0,5).map(it=>'<li><span class="nw-kind nw-'+esc(it.kind)+'">'+esc(u.kind[it.kind]||'')+'</span><a href="'+esc(base+'#'+it.slug)+'">'+esc(it.head[LANG]||it.head.en)+'</a></li>').join('')
    +'</ul><a class="nw-more" href="'+esc(base)+'">'+esc(u.more)+' →</a></div>';el.hidden=false};
+  fetch('data/quantum.json').then(r=>r.ok?r.json():0).then(q=>{const el=$('news');if(!q||!el)return;const x=q[LANG]||q.en,a=document.createElement('a');a.className='nw-q';a.href='quantum/'+x.file;
+   a.innerHTML='<small>'+esc(x.kicker)+'</small><b>'+esc(x.title)+'</b>';const w=()=>{const i=el.querySelector('.nw-in');i?(i.prepend(a),el.hidden=false):setTimeout(w,200)};w()},()=>{});
   if(BT.news)return go(BT.news);fetch('data/news.json').then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{BT.news=d;go(d)},()=>{})};
 digShow();quizDraw();nbDraw();observeRead();opener();newsShow();
 {const h=decodeURIComponent(location.hash.slice(1));if(h&&!LOCS[h]&&Date.now()-BT.t0<5000){const el=document.getElementById(h);if(el)requestAnimationFrame(()=>el.scrollIntoView())}}

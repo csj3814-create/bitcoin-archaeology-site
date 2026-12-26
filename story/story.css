@@ -95,3 +95,5 @@ button:disabled{opacity:.6;cursor:default}button.ghost{background:transparent;co
 @media(max-width:520px){.out li{grid-template-columns:minmax(0,1fr);gap:2px}.pn{grid-template-columns:1fr}.pn .nx{text-align:left}}
 .digit{display:grid;gap:16px;justify-items:start;margin:34px 0 0;padding:clamp(20px,4vw,34px);text-decoration:none;color:#fff0d6;background:linear-gradient(90deg,#1d0f09f2 0 34%,#1d0f0955),url(../img/hero.webp) 40% 74%/cover #1d0f09}
 .digit b{font:800 clamp(27px,5vw,38px)/1.08 var(--head);max-width:11em}.digit span{background:#ff5a2e;color:#1d0f09;font-weight:600;padding:12px 20px}.digit:hover span{background:#ffd27a}
+
+.qrep{display:block;margin:0 0 18px;padding:14px 18px;background:#120d0b;color:#f2ece6;border-left:4px solid #ff5a2e;text-decoration:none}.qrep small{display:block;color:#ff5a2e;font-weight:600;font-size:13px;margin-bottom:2px}.qrep b{font-size:17px;line-height:1.35}.qrep:hover b{text-decoration:underline}
