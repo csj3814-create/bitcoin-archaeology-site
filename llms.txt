@@ -1,0 +1,100 @@
+# Bitcoin Archaeology (비트코인 고고학)
+
+> From Satoshi’s first blocks to the halvings, Mt. Gox, QuadrigaCX, El Salvador and the quantum debate: 72 often-repeated Bitcoin stories, recomputed from actual blocks and transactions to see what holds up.
+
+Each story pairs a claim people repeat with a one-line answer and the evidence: facts recomputed from raw blocks and transactions, other records labelled by kind, and what the evidence does not show. The site covers no prices and gives no investment advice. Pages exist in Korean, English, Japanese, Chinese and Spanish. When you cite a number, please link the story page it comes from.
+
+## Answers and full text
+
+- [Bitcoin: 72 questions answered from the blocks](https://btc.habitschool.kr/answers/en.html): every question with its one-line answer
+- [Full text, English](https://btc.habitschool.kr/llms-full.txt): every story with its evidence and sources
+- [Full text, 한국어](https://btc.habitschool.kr/llms-full-ko.txt)
+- [Full text, 日本語](https://btc.habitschool.kr/llms-full-ja.txt)
+- [Full text, 中文](https://btc.habitschool.kr/llms-full-zh.txt)
+- [Full text, Español](https://btc.habitschool.kr/llms-full-es.txt)
+
+## Special report
+
+- [If quantum computers break Bitcoin's cryptography, will Satoshi's coins be set loose? We counted on the chain](https://btc.habitschool.kr/quantum/en.html): Special investigation · Quantum computers and Bitcoin · We read the blocks ourselves
+
+## Stories
+
+- [The genesis block and The Times headline](https://btc.habitschool.kr/story/genesis-block/en.html): Confirmed. True.
+- [The 21 million cap: even at the very end, it falls short of 21 million](https://btc.habitschool.kr/story/21-million-bitcoin-limit/en.html): Partly confirmed. As an upper limit that can never be passed, 21 million is right.
+- [Block 1 and the six-day gap](https://btc.habitschool.kr/story/block-1-six-day-gap/en.html): Confirmed. True.
+- [The first transfer: 10 BTC from Satoshi to Hal Finney](https://btc.habitschool.kr/story/first-bitcoin-transaction-hal-finney/en.html): Partly confirmed. We confirmed it is the first transfer.
+- [Bitcoin's first fee was 1 BTC](https://btc.habitschool.kr/story/first-bitcoin-transaction-fee-block-2817/en.html): Confirmed. True.
+- [5,050 bitcoins sold for $5.02](https://btc.habitschool.kr/story/martti-malmi-5050-btc-first-sale/en.html): Partly confirmed. The transaction is on the chain.
+- [The first difficulty adjustment](https://btc.habitschool.kr/story/first-difficulty-adjustment/en.html): Confirmed. True.
+- [Two pizzas, 10,000 BTC](https://btc.habitschool.kr/story/bitcoin-pizza-day-10000-btc/en.html): Partly confirmed. We confirmed that 10,000 BTC moved that day.
+- [Difficulty hits the cap: July 2010](https://btc.habitschool.kr/story/difficulty-4x-cap-july-2010/en.html): Partly confirmed. Difficulty did rise exactly fourfold.
+- [The day 184.4 billion BTC appeared and vanished](https://btc.habitschool.kr/story/184-billion-bitcoin-overflow-bug/en.html): Not provable from the chain alone. The block in question is not in today's chain.
+- [The same transaction twice: what led to BIP30](https://btc.habitschool.kr/story/duplicate-coinbase-bip30/en.html): Confirmed. True.
+- [The 79,957 BTC at 1Feex](https://btc.habitschool.kr/story/1feex-mt-gox-79957-btc/en.html): Disputed. Here is what the chain shows.
+- [The WikiLeaks donation address and Satoshi’s exit](https://btc.habitschool.kr/story/satoshi-wikileaks-disappearance/en.html): Partly confirmed. The order does not fit.
+- [The Bitcoin Eater address: 1BitcoinEater…](https://btc.habitschool.kr/story/bitcoin-eater-address/en.html): Partly confirmed. Practically true.
+- [The mining pool that split a block reward 919 ways](https://btc.habitschool.kr/story/eligius-coinbase-919-outputs/en.html): Confirmed. True.
+- [A memorial portrait written into a block](https://btc.habitschool.kr/story/len-sassaman-tribute-blockchain/en.html): Confirmed. True.
+- [2,609 BTC made unspendable: a Mt. Gox mistake](https://btc.habitschool.kr/story/mt-gox-2609-btc-burned/en.html): Confirmed. True.
+- [One transaction that moved 550,000 BTC](https://btc.habitschool.kr/story/largest-bitcoin-transaction-550000-btc/en.html): Partly confirmed. The transaction is real.
+- [A clock that ran backwards: block 156,114](https://btc.habitschool.kr/story/block-timestamps-out-of-order/en.html): Confirmed. Not true.
+- [Block 170,060, the one the rule lets off](https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/en.html): Confirmed. True.
+- [One transaction in two was a dice roll](https://btc.habitschool.kr/story/satoshi-dice-half-of-bitcoin-transactions/en.html): Partly confirmed. True in the sample.
+- [The first halving: from 50 BTC to 25 BTC](https://btc.habitschool.kr/story/first-bitcoin-halving-2012/en.html): Confirmed. True.
+- [Blocks left behind: the March 2013 fork](https://btc.habitschool.kr/story/march-2013-chain-fork/en.html): Partly confirmed. Not true.
+- [A 2012 block wrote down the number of a 2046 block](https://btc.habitschool.kr/story/bip34-coinbase-height-1983702-year-2046/en.html): Confirmed. True.
+- [The Bitcoin whitepaper is inside Bitcoin](https://btc.habitschool.kr/story/bitcoin-whitepaper-in-blockchain/en.html): Confirmed. True.
+- [A token sale through one address: Mastercoin's 4,726 BTC](https://btc.habitschool.kr/story/mastercoin-exodus-address-2013-token-sale/en.html): Confirmed. True.
+- [8,000 BTC buried in a landfill](https://btc.habitschool.kr/story/james-howells-landfill-8000-btc/en.html): Partly confirmed. True, going by the address the press presents as Howells’s.
+- [The “Patoshi” pattern: traces of Satoshi's mining?](https://btc.habitschool.kr/story/patoshi-pattern-satoshi-coins/en.html): Disputed. The pattern is real.
+- [About 2,130 BTC sent to an address nobody can spend](https://btc.habitschool.kr/story/counterparty-proof-of-burn-2129-btc/en.html): Confirmed. True.
+- [The pool that passed half of all mining](https://btc.habitschool.kr/story/ghash-io-51-percent-2014/en.html): Partly confirmed. Only the first part is true.
+- [The Bitcoin puzzle: the day #66 was solved](https://btc.habitschool.kr/story/bitcoin-puzzle-66-solved/en.html): Confirmed. No.
+- [Blocks built without checking: the July 2015 fork](https://btc.habitschool.kr/story/july-2015-bip66-fork/en.html): Partly confirmed. Mostly true.
+- [A 291 BTC fee for sending 0.0001 BTC](https://btc.habitschool.kr/story/291-btc-transaction-fee-2016/en.html): Confirmed. True.
+- [What was Craig Wright’s “Satoshi signature”?](https://btc.habitschool.kr/story/craig-wright-satoshi-signature/en.html): Confirmed. Not true.
+- [The second halving: from 25 BTC to 12.5 BTC](https://btc.habitschool.kr/story/second-bitcoin-halving-2016/en.html): Confirmed. True.
+- [The ransom that came into WannaCry’s three addresses](https://btc.habitschool.kr/story/wannacry-ransom-bitcoin-addresses/en.html): Partly confirmed. True.
+- [The Bitcoin Cash split: two blocks at the same height](https://btc.habitschool.kr/story/bitcoin-cash-fork-2017/en.html): Confirmed. True.
+- [SegWit activation: separating signatures from the transaction](https://btc.habitschool.kr/story/segwit-activation-2017/en.html): Partly confirmed. Activation is confirmed.
+- [1,162 version numbers in 2,016 blocks](https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/en.html): Confirmed. True.
+- [Were QuadrigaCX’s bitcoins locked away with its CEO?](https://btc.habitschool.kr/story/quadrigacx-gerald-cotten-cold-wallet/en.html): Partly confirmed. Not true.
+- [The third halving and a 2020 New York Times headline](https://btc.habitschool.kr/story/third-bitcoin-halving-2020-nyt-headline/en.html): Partly confirmed. The headline is real.
+- [The bitcoin that went to the Twitter hack scam address](https://btc.habitschool.kr/story/twitter-hack-2020-bitcoin-scam/en.html): Partly confirmed. Mostly true.
+- [The Silk Road coins: one lump for eight years](https://btc.habitschool.kr/story/silk-road-69370-btc-seized/en.html): Partly confirmed. The path of the money is on the chain as told.
+- [Who took LuBian’s 120,000 BTC?](https://btc.habitschool.kr/story/lubian-127000-btc-chen-zhi/en.html): Disputed. Disputed.
+- [The Bible verse carved into block 666,666](https://btc.habitschool.kr/story/bitcoin-block-666666-bible-verse/en.html): Partly confirmed. The verse is there.
+- [The Colonial Pipeline ransom the FBI got back](https://btc.habitschool.kr/story/colonial-pipeline-ransom-fbi/en.html): Partly confirmed. Mostly true.
+- [Do blocks really come every 10 minutes?](https://btc.habitschool.kr/story/bitcoin-block-time-10-minutes/en.html): Confirmed. True.
+- [The biggest difficulty drop: July 2021](https://btc.habitschool.kr/story/china-mining-ban-difficulty-drop-2021/en.html): Partly confirmed. The numbers are true.
+- [Taproot activation: on day one, missing from the first three blocks](https://btc.habitschool.kr/story/taproot-activation-2021/en.html): Confirmed. True.
+- [Where are the Bitfinex hack coins?](https://btc.habitschool.kr/story/bitfinex-hack-bitcoin-returned/en.html): Partly confirmed. Half true.
+- [The luckiest hash: block 756,951](https://btc.habitschool.kr/story/lowest-bitcoin-block-hash/en.html): Confirmed. Half right.
+- [Does El Salvador really buy 1 BTC every day?](https://btc.habitschool.kr/story/el-salvador-1-btc-a-day/en.html): Disputed. Disputed.
+- [The first Ordinals inscription: a picture in the signature slot](https://btc.habitschool.kr/story/first-ordinals-inscription/en.html): Partly confirmed. We confirmed that the picture went into the block that day.
+- [The largest block: one picture is 99.6% of it](https://btc.habitschool.kr/story/largest-bitcoin-block-774628/en.html): Partly confirmed. The size and the picture are on the chain as told.
+- [The 83.65 BTC fee: a sweep, not a slip](https://btc.habitschool.kr/story/83-btc-transaction-fee/en.html): Partly confirmed. The 83.65 BTC fee is real.
+- [Someone sent 26.9 BTC to Satoshi’s address](https://btc.habitschool.kr/story/26-btc-sent-to-satoshi-genesis-address/en.html): Partly confirmed. The transfer is real; the interpretation is wrong.
+- [The fourth halving: fees 12 times the reward](https://btc.habitschool.kr/story/fourth-bitcoin-halving-2024/en.html): Partly confirmed. The halving and the large fees are confirmed.
+- [The one transaction that took 4,502.9 BTC](https://btc.habitschool.kr/story/dmm-bitcoin-hack-4502-btc/en.html): Partly confirmed. True.
+- [The 50,000 bitcoins sold by the German state of Saxony](https://btc.habitschool.kr/story/germany-saxony-sold-50000-bitcoin/en.html): Partly confirmed. True, but the seller was not the German federal government.
+- [Did the Mt. Gox trustee give all the bitcoin back?](https://btc.habitschool.kr/story/mt-gox-repayment-bitcoin-left/en.html): Partly confirmed. Half true.
+- [80,000 BTC asleep for 14 years: did a quantum computer wake it?](https://btc.habitschool.kr/story/80000-btc-whale-july-2025/en.html): Partly confirmed. The move is real.
+- [The prosecutors’ 320 BTC that vanished and came back](https://btc.habitschool.kr/story/gwangju-prosecutors-320-btc/en.html): Partly confirmed. True.
+- [The 620,000 BTC Bithumb gave out by mistake](https://btc.habitschool.kr/story/bithumb-620000-btc-error/en.html): Not provable from the chain alone. Those bitcoins were not on the chain.
+- [Where quantum computers would strike first: public keys already exposed](https://btc.habitschool.kr/story/bitcoin-quantum-exposed-public-keys/en.html): Partly confirmed. It is true that public keys are exposed in the early blocks.
+- [The Google paper: what “solved in 9 minutes” really means](https://btc.habitschool.kr/story/google-quantum-bitcoin-9-minutes/en.html): Not provable from the chain alone. It is an estimate for when a computer that does not yet exist is built.
+- [The prize for “a quantum computer broke Bitcoin's cryptography”](https://btc.habitschool.kr/story/quantum-computer-15-bit-key-prize/en.html): Disputed. It is true that the prize was awarded.
+- [It needed 55% and got 2.53%](https://btc.habitschool.kr/story/bip-110-soft-fork-signal-2-53-percent/en.html): Confirmed. True.
+- [Should Satoshi's coins be frozen?](https://btc.habitschool.kr/story/freeze-satoshi-coins-quantum/en.html): Disputed. Nothing is decided.
+- [The 2009 rewards move: 50 BTC coins stir after 17 years](https://btc.habitschool.kr/story/2009-bitcoin-moved-2026/en.html): Partly confirmed. They did move.
+- [3.14 BTC mined alone and kept whole](https://btc.habitschool.kr/story/solo-miner-block-980373/en.html): Partly confirmed. It is true that one address got the whole reward.
+- [Half of 17 years of mining was done in the last two years](https://btc.habitschool.kr/story/bitcoin-total-chainwork-half-since-2025/en.html): Confirmed. True.
+- [The day Bitcoin’s clock runs out](https://btc.habitschool.kr/story/bitcoin-year-2106-problem/en.html): Confirmed. True.
+
+## Optional
+
+- [Korean story list](https://btc.habitschool.kr/story/)
+- [Dig Camp, a game built on the same evidence](https://btc.habitschool.kr/dig/en.html)
+- [Chain news](https://btc.habitschool.kr/news/en.html)
+
