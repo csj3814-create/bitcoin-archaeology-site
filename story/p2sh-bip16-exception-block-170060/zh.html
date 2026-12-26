@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P2SH例外区块170,060：比特币核心跳过检查的区块 | 比特币考古</title>
+<meta name="description" content="属实。区块170,060中的一笔交易没有签名就花掉了一个P2SH输出。按旧规则能通过，按P2SH规则会失败。规则从2012年4月1日0时(UTC)起算，而这个区块早了三周多出现。">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/zh.html">
+<link rel="alternate" hreflang="ko" href="https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/">
+<link rel="alternate" hreflang="en" href="https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/en.html">
+<link rel="alternate" hreflang="ja" href="https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/zh.html">
+<link rel="alternate" hreflang="es" href="https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/es.html">
+<link rel="alternate" hreflang="x-default" href="https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/en.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="比特币考古">
+<meta property="og:title" content="P2SH例外区块170,060：比特币核心跳过检查的区块">
+<meta property="og:description" content="属实。区块170,060中的一笔交易没有签名就花掉了一个P2SH输出。按旧规则能通过，按P2SH规则会失败。规则从2012年4月1日0时(UTC)起算，而这个区块早了三周多出现。">
+<meta property="og:url" content="https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/zh.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://btc.habitschool.kr/og/p2sh-bip16-exception-block-170060-zh.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="规则网开一面的区块170,060">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-26">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23120d0b'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%23ff4a1c'%3E00%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+SC:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="../../story/story.css?v=10ab2629">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"P2SH例外区块170,060：比特币核心跳过检查的区块","description":"属实。区块170,060中的一笔交易没有签名就花掉了一个P2SH输出。按旧规则能通过，按P2SH规则会失败。规则从2012年4月1日0时(UTC)起算，而这个区块早了三周多出现。","inLanguage":"zh-Hans","url":"https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/zh.html","mainEntityOfPage":"https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/zh.html","image":"https://btc.habitschool.kr/og/p2sh-bip16-exception-block-170060-zh.jpg","datePublished":"2026-12-26","dateModified":"2026-12-26","author":{"@type":"Organization","name":"比特币考古","url":"https://btc.habitschool.kr/"},"publisher":{"@type":"Organization","name":"比特币考古","url":"https://btc.habitschool.kr/"},"articleSection":"漏洞、分叉与规则变更","isAccessibleForFree":true,"about":[{"@type":"Thing","name":"Bitcoin"}],"citation":["https://github.com/bitcoin/bips/blob/master/bip-0016.mediawiki","https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp","https://mempool.space/tx/6a26d2ecb67f27d1fa5524763b49029d7106e91e3cc05743073461a719776192"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://btc.habitschool.kr/zh.html"},{"@type":"ListItem","position":2,"name":"故事","item":"https://btc.habitschool.kr/story/zh.html"},{"@type":"ListItem","position":3,"name":"P2SH与例外区块","item":"https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/zh.html"}]}]}</script>
+</head>
+<body class="l-zh">
+<header class="top"><a class="brand" href="../../zh.html">比特币考古</a><nav class="langs" aria-label="语言"><a href="./" hreflang="ko" lang="ko">한국어</a><a href="en.html" hreflang="en" lang="en">English</a><a href="ja.html" hreflang="ja" lang="ja">日本語</a><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">中文</a><a href="es.html" hreflang="es" lang="es">Español</a></nav></header>
+<main class="wrap">
+<nav class="crumb" aria-label="当前位置"><a href="../../zh.html">首页</a> › <a href="../zh.html">故事</a> › <span aria-current="page">P2SH与例外区块</span></nav>
+<article>
+<p class="when">2012年3月7日~4月1日 · 区块 170,060 · 173,805</p>
+<h1>规则网开一面的区块170,060</h1>
+<p class="badge b-confirmed">已证实</p>
+<p class="claim"><b>流传的说法</b>比特币核心至今仍把2012年一个违反P2SH规则的区块作为例外接受。</p>
+<p class="verdict"><b>一句话结论</b>属实。区块170,060中的一笔交易没有签名就花掉了一个P2SH输出。按旧规则能通过，按P2SH规则会失败。规则从2012年4月1日0时(UTC)起算，而这个区块早了三周多出现。比特币核心把这个区块的哈希写进代码，只对这个区块不做P2SH检查。</p>
+<figure class="art"><svg viewBox="0 0 400 240" role="img" aria-label="把无签名的输入分别按旧规则和P2SH规则检查的结果并排画出的图"><text x="14" y="22" font-size="13" class="f-ink t-strong">旧规则</text><rect x="14" y="32" width="178" height="32" class="f-soft"/><text x="22" y="53" font-size="12" class="f-ink t-mono">PUSH &lt;37 bytes&gt;</text><rect x="14" y="72" width="178" height="32" class="f-soft"/><text x="22" y="93" font-size="12" class="f-ink t-mono">HASH160 → 19a7d869…</text><rect x="14" y="112" width="178" height="32" class="f-soft"/><text x="22" y="133" font-size="12" class="f-ink t-mono">EQUAL</text><rect x="14" y="160" width="178" height="40" class="f-acc"/><text x="103" y="186" font-size="16" class="f-bg t-strong" text-anchor="middle">✓ 通过</text><text x="208" y="22" font-size="13" class="f-ink t-strong">P2SH规则</text><rect x="208" y="32" width="178" height="32" class="f-soft"/><text x="216" y="53" font-size="12" class="f-ink t-mono">1 &lt;pubkey&gt; 1</text><rect x="208" y="72" width="178" height="32" class="f-soft"/><text x="216" y="93" font-size="12" class="f-ink t-mono">CHECKMULTISIG</text><rect x="208" y="112" width="178" height="32" class="f-soft"/><text x="216" y="133" font-size="12" class="f-ink t-mono">签名：无</text><rect x="208" y="160" width="178" height="40" class="f-ink"/><text x="297" y="186" font-size="16" class="f-bg t-strong" text-anchor="middle">✗ 失败</text></svg><figcaption>旧规则只检查哈希是否吻合。P2SH规则会执行脚本，因为没有签名而失败。只有区块170,060不受这项检查。</figcaption></figure>
+<section class="run"><h2>亲自核实</h2><p>下载这个故事背后的区块和交易原始数据,在本页从哈希开始重新计算。</p><button type="button" id="st-run">在本浏览器中亲自计算</button><p class="sum" id="st-sum" role="status"></p><ol class="out" id="st-out"></ol></section>
+<h2>用哈希证实的内容</h2>
+<ul class="facts"><li>在区块170,052中，0.004 BTC被放进一个P2SH输出。区块170,060(2012-03-07 16:33:03 UTC)中的交易6a26d2ec…花掉了这个输出。</li><li>这笔交易的输入里只有一个37字节的脚本。这是要求用一把私钥签名的脚本(1-of-1 CHECKMULTISIG)，哈希与输出里写的一致。但没有签名。转出0.0035 BTC，0.0005 BTC成了手续费。</li><li>BIP 16从区块时间1333238400，也就是2012-04-01 00:00 UTC起算。时间首次达到这个值的区块是173,805(00:43:00 UTC)。这个区块的奖励交易里写着&quot;/P2SH/&quot;。</li></ul>
+<h2>链外依据</h2>
+<ul class="facts other"><li><span class="kind2">规则与计算</span>P2SH(BIP 16)在输出里只写脚本的哈希，花钱时要求交出这个脚本。节点先核对哈希是否吻合，再执行脚本检查签名。</li><li><span class="kind2">规则与计算</span>旧规则只检查哈希是否吻合，所以放行这笔交易。P2SH规则会执行这个脚本，因为没有签名而失败。</li><li><span class="kind2">记录与证词</span>比特币核心的chainparams.cpp把区块170,060的哈希记为&quot;BIP16 exception&quot;，对这个区块一条脚本检查规则都不开启。现在的核心不看日期，从第一个区块起就检查P2SH，所以需要这个例外。</li><li><span class="kind2">记录与证词</span>同一处还记着另一个例外：2021年的区块692,261，这个区块只跳过Taproot检查。被免于P2SH检查的区块只有170,060一个。</li></ul>
+<h2>解读与归属</h2>
+<ul class="facts interp"><li>把规则改成从一开始就适用、而不是从某个日期起适用时，一个旧区块被卡住了。人们没有改写链，而是把这一个区块记为例外。是谁这样花掉了0.004 BTC，无从得知。</li></ul>
+<h2>未核验的内容</h2>
+<ul class="nots"><li>是谁创建了这个输出，又在没有签名的情况下花掉了它。</li></ul>
+<h2>交易与地址</h2>
+<dl class="keys"><div><dt>例外区块170,060哈希</dt><dd>00000000000002dc756eebf4f49723ed8d30cc28a5f108eb94b1ba88ac4f9c22</dd></div><div><dt>无签名花费的交易 txid</dt><dd>6a26d2ecb67f27d1fa5524763b49029d7106e91e3cc05743073461a719776192</dd></div></dl>
+<h2>出处</h2>
+<ul class="srcs"><li><a href="https://github.com/bitcoin/bips/blob/master/bip-0016.mediawiki" rel="noopener" target="_blank">BIP 16: Pay to Script Hash</a></li><li><a href="https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp" rel="noopener" target="_blank">Bitcoin Core: src/kernel/chainparams.cpp</a></li><li><a href="https://mempool.space/tx/6a26d2ecb67f27d1fa5524763b49029d7106e91e3cc05743073461a719776192" rel="noopener" target="_blank">mempool.space: tx 6a26d2ec…</a></li></ul>
+<p class="stamp">更新日期: <time datetime="2026-12-26">2026年12月26日</time></p>
+</article>
+<a class="digit" href="../../dig/zh.html?f=p2sh-bip16-exception-block-170060"><b>别光看，动手挖</b><span>发掘这件文物</span></a>
+<div class="share"><button type="button" class="ghost" id="st-share">分享这个故事</button><output id="st-shout"></output></div>
+<p class="more"><a href="../../zh.html#p2sh">在首页查看(含时间线、测验和互动体验)</a></p>
+<h2>同一主题的其他故事: 漏洞、分叉与规则变更</h2>
+<ul class="cards"><li><a href="../184-billion-bitcoin-overflow-bug/zh.html"><i>2010年8月15日 · 仅凭链上数据无法证实</i><b>1,844亿 BTC 凭空出现又消失的那一天</b><span>2010年8月15日，一笔利用漏洞的交易造出了超过1,844亿 BTC，几小时后，修复后的软件和新链将其抹去。</span></a></li><li><a href="../duplicate-coinbase-bip30/zh.html"><i>2010年11月14日 · 已证实</i><b>同一笔交易出现两次：BIP30 的由来</b><span>2010年11月14日，txid 完全相同的 coinbase 交易进入了两个不同的区块（91,812和91,842）。</span></a></li><li><a href="../march-2013-chain-fork/zh.html"><i>2013年3月11日 · 部分证实</i><b>被抛弃的区块:2013年3月的分叉</b><span>比特币区块链从未被回滚过。</span></a></li><li><a href="../july-2015-bip66-fork/zh.html"><i>2015年7月4日 · 部分证实</i><b>未经验证堆起的区块:2015年7月的分叉</b><span>2015年7月软分叉刚生效,大矿工就在违反规则的区块上继续出块,链分叉了6个区块。</span></a></li></ul>
+<nav class="pn" aria-label="按时间顺序阅读"><a class="pv" href="../block-timestamps-out-of-order/zh.html"><small>上一个故事</small>倒走的时钟:区块156,114</a><a class="nx" href="../first-bitcoin-halving-2012/zh.html"><small>下一个故事</small>第一次减半：从50 BTC 到25 BTC</a></nav>
+</main>
+<script type="application/json" id="st-cfg">{"lang":"zh","loc":"zh-CN","tr":{"j001":"区块","j002":"的区块头（80字节）双重 SHA-256","j003":"工作量证明：哈希小于 bits ","j004":" 对应的目标值","j005":"小于","j027":"原始交易（","j028":"字节）的双重 SHA-256","n040":"共","n041":"笔交易中第","n042":"笔的默克尔证明 = 区块","n043":"的区块头","j044":"coinbase 交易输入字段中可读出的文字"},"st":["计算","一致","不一致"],"title":"规则网开一面的区块170,060","url":"https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/zh.html","data":"data.json?v=a418a88c","ui":{"run_ok":"比对的{n}项全部一致。","run_bad":"{n}项中有{b}项不一致。","run_wait":"计算中…","run_err":"未能加载原始数据,请稍后再试。","copied":"链接已复制。","copyfail":"复制失败,请直接复制地址栏中的网址。"}}</script>
+<script src="../story.js?v=bc597755" defer></script>
+<footer class="foot"><p>比特币考古用真实的区块和交易原始数据重新计算比特币故事。 不构成投资建议。</p><p><a href="../../story/zh.html">查看全部63个故事</a> · <a href="../../birthday/zh.html">生日区块</a> · <a href="../../news/zh.html">链上新闻</a></p></footer>
+</body>
+</html>

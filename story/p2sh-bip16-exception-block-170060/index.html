@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P2SH 예외 블록 170,060: 비트코인 코어가 검사를 건너뛰는 블록 | 비트코인 고고학</title>
+<meta name="description" content="사실이다. 블록 170,060의 거래 하나는 P2SH 출력을 서명 없이 썼다. 옛 규칙으로는 통과하지만 P2SH 규칙으로는 실패한다.">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/">
+<link rel="alternate" hreflang="ko" href="https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/">
+<link rel="alternate" hreflang="en" href="https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/en.html">
+<link rel="alternate" hreflang="ja" href="https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/zh.html">
+<link rel="alternate" hreflang="es" href="https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/es.html">
+<link rel="alternate" hreflang="x-default" href="https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/en.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="비트코인 고고학">
+<meta property="og:title" content="P2SH 예외 블록 170,060: 비트코인 코어가 검사를 건너뛰는 블록">
+<meta property="og:description" content="사실이다. 블록 170,060의 거래 하나는 P2SH 출력을 서명 없이 썼다. 옛 규칙으로는 통과하지만 P2SH 규칙으로는 실패한다.">
+<meta property="og:url" content="https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://btc.habitschool.kr/og/p2sh-bip16-exception-block-170060-ko.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="규칙이 봐주는 블록 170,060">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-26">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23120d0b'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%23ff4a1c'%3E00%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+KR:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="../../story/story.css?v=10ab2629">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"P2SH 예외 블록 170,060: 비트코인 코어가 검사를 건너뛰는 블록","description":"사실이다. 블록 170,060의 거래 하나는 P2SH 출력을 서명 없이 썼다. 옛 규칙으로는 통과하지만 P2SH 규칙으로는 실패한다.","inLanguage":"ko","url":"https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/","mainEntityOfPage":"https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/","image":"https://btc.habitschool.kr/og/p2sh-bip16-exception-block-170060-ko.jpg","datePublished":"2026-12-26","dateModified":"2026-12-26","author":{"@type":"Organization","name":"비트코인 고고학","url":"https://btc.habitschool.kr/"},"publisher":{"@type":"Organization","name":"비트코인 고고학","url":"https://btc.habitschool.kr/"},"articleSection":"버그, 분기, 규칙 변경","isAccessibleForFree":true,"about":[{"@type":"Thing","name":"Bitcoin"}],"citation":["https://github.com/bitcoin/bips/blob/master/bip-0016.mediawiki","https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp","https://mempool.space/tx/6a26d2ecb67f27d1fa5524763b49029d7106e91e3cc05743073461a719776192"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"처음 화면","item":"https://btc.habitschool.kr/"},{"@type":"ListItem","position":2,"name":"이야기","item":"https://btc.habitschool.kr/story/"},{"@type":"ListItem","position":3,"name":"P2SH와 예외 블록","item":"https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/"}]}]}</script>
+</head>
+<body class="l-ko">
+<header class="top"><a class="brand" href="../../?l=ko">비트코인 고고학</a><nav class="langs" aria-label="언어"><a href="./" hreflang="ko" lang="ko" aria-current="page">한국어</a><a href="en.html" hreflang="en" lang="en">English</a><a href="ja.html" hreflang="ja" lang="ja">日本語</a><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="es.html" hreflang="es" lang="es">Español</a></nav></header>
+<main class="wrap">
+<nav class="crumb" aria-label="현재 위치"><a href="../../?l=ko">처음 화면</a> › <a href="../">이야기</a> › <span aria-current="page">P2SH와 예외 블록</span></nav>
+<article>
+<p class="when">2012년 3월 7일~4월 1일 · 블록 170,060 · 173,805</p>
+<h1>규칙이 봐주는 블록 170,060</h1>
+<p class="badge b-confirmed">확인됨</p>
+<p class="claim"><b>알려진 주장</b>비트코인 코어는 P2SH 규칙을 어긴 2012년의 블록 하나를 지금도 예외로 받아 준다.</p>
+<p class="verdict"><b>한 줄 결론</b>사실이다. 블록 170,060의 거래 하나는 P2SH 출력을 서명 없이 썼다. 옛 규칙으로는 통과하지만 P2SH 규칙으로는 실패한다. 규칙은 2012년 4월 1일 0시(UTC)부터 셌고, 이 블록은 그보다 3주 넘게 앞서 나왔다. 비트코인 코어는 이 블록의 해시를 코드에 적어 두고 이 블록에서만 P2SH 검사를 하지 않는다.</p>
+<figure class="art"><svg viewBox="0 0 400 240" role="img" aria-label="서명 없는 입력을 옛 규칙과 P2SH 규칙으로 검사한 결과를 나란히 그린 그림"><text x="14" y="22" font-size="13" class="f-ink t-strong">옛 규칙</text><rect x="14" y="32" width="178" height="32" class="f-soft"/><text x="22" y="53" font-size="12" class="f-ink t-mono">PUSH &lt;37 bytes&gt;</text><rect x="14" y="72" width="178" height="32" class="f-soft"/><text x="22" y="93" font-size="12" class="f-ink t-mono">HASH160 → 19a7d869…</text><rect x="14" y="112" width="178" height="32" class="f-soft"/><text x="22" y="133" font-size="12" class="f-ink t-mono">EQUAL</text><rect x="14" y="160" width="178" height="40" class="f-acc"/><text x="103" y="186" font-size="16" class="f-bg t-strong" text-anchor="middle">✓ 통과</text><text x="208" y="22" font-size="13" class="f-ink t-strong">P2SH 규칙</text><rect x="208" y="32" width="178" height="32" class="f-soft"/><text x="216" y="53" font-size="12" class="f-ink t-mono">1 &lt;pubkey&gt; 1</text><rect x="208" y="72" width="178" height="32" class="f-soft"/><text x="216" y="93" font-size="12" class="f-ink t-mono">CHECKMULTISIG</text><rect x="208" y="112" width="178" height="32" class="f-soft"/><text x="216" y="133" font-size="12" class="f-ink t-mono">서명: 없음</text><rect x="208" y="160" width="178" height="40" class="f-ink"/><text x="297" y="186" font-size="16" class="f-bg t-strong" text-anchor="middle">✗ 실패</text></svg><figcaption>옛 규칙은 해시가 맞는지만 본다. P2SH 규칙은 스크립트를 실행하는데, 서명이 없어 실패한다. 블록 170,060만 이 검사를 받지 않는다.</figcaption></figure>
+<section class="run"><h2>직접 확인하기</h2><p>이 이야기의 블록과 거래 원본을 내려받아, 지금 이 화면에서 해시부터 다시 계산한다.</p><button type="button" id="st-run">이 브라우저에서 직접 계산</button><p class="sum" id="st-sum" role="status"></p><ol class="out" id="st-out"></ol></section>
+<h2>해시로 확인한 것</h2>
+<ul class="facts"><li>블록 170,052에서 0.004 BTC가 P2SH 출력으로 만들어졌다. 블록 170,060(2012-03-07 16:33:03 UTC)의 거래 6a26d2ec…가 이 출력을 썼다.</li><li>이 거래의 입력에는 37바이트 스크립트 하나만 들어 있다. 열쇠 하나로 서명하라는 스크립트(1-of-1 CHECKMULTISIG)이고, 해시는 출력에 적힌 것과 맞는다. 하지만 서명이 없다. 0.0035 BTC가 나가고 0.0005 BTC가 수수료가 되었다.</li><li>BIP 16은 블록 시각 1333238400, 곧 2012-04-01 00:00 UTC부터 셌다. 시각이 처음 그 값에 닿은 블록은 173,805(00:43:00 UTC)다. 이 블록의 보상 거래에는 &quot;/P2SH/&quot;가 적혀 있다.</li></ul>
+<h2>체인 밖 근거</h2>
+<ul class="facts other"><li><span class="kind2">규칙·계산</span>P2SH(BIP 16)는 출력에 스크립트의 해시만 적고, 돈을 쓸 때 그 스크립트를 내게 한다. 노드는 해시가 맞는지 본 뒤 그 스크립트를 실행해 서명을 확인한다.</li><li><span class="kind2">규칙·계산</span>옛 규칙은 해시가 맞는지만 본다. 그래서 이 거래를 통과시킨다. P2SH 규칙은 그 스크립트를 실행하는데, 서명이 없으니 실패한다.</li><li><span class="kind2">기록·증언</span>비트코인 코어의 chainparams.cpp는 블록 170,060의 해시를 ‘BIP16 exception’으로 적어 두고, 이 블록에서는 스크립트 검사 규칙을 하나도 켜지 않는다. 지금의 코어는 날짜를 따지지 않고 P2SH를 처음 블록부터 검사하기 때문에 이 예외가 필요하다.</li><li><span class="kind2">기록·증언</span>같은 자리에는 예외가 하나 더 적혀 있다. 2021년 블록 692,261로, 이 블록에서는 Taproot 검사만 하지 않는다. P2SH를 봐주는 블록은 170,060 하나다.</li></ul>
+<h2>해석과 귀속</h2>
+<ul class="facts interp"><li>규칙을 날짜 대신 처음부터 적용하도록 다듬으면서 옛 블록 하나가 걸렸고, 체인을 다시 쓰는 대신 그 블록만 예외로 적었다. 0.004 BTC를 누가 이렇게 썼는지는 알 수 없다.</li></ul>
+<h2>확인하지 않은 것</h2>
+<ul class="nots"><li>누가 이 출력을 만들고 서명 없이 썼는지.</li></ul>
+<h2>거래와 주소</h2>
+<dl class="keys"><div><dt>예외 블록 170,060 해시</dt><dd>00000000000002dc756eebf4f49723ed8d30cc28a5f108eb94b1ba88ac4f9c22</dd></div><div><dt>서명 없이 쓴 거래 txid</dt><dd>6a26d2ecb67f27d1fa5524763b49029d7106e91e3cc05743073461a719776192</dd></div></dl>
+<h2>출처</h2>
+<ul class="srcs"><li><a href="https://github.com/bitcoin/bips/blob/master/bip-0016.mediawiki" rel="noopener" target="_blank">BIP 16: Pay to Script Hash</a></li><li><a href="https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp" rel="noopener" target="_blank">Bitcoin Core: src/kernel/chainparams.cpp</a></li><li><a href="https://mempool.space/tx/6a26d2ecb67f27d1fa5524763b49029d7106e91e3cc05743073461a719776192" rel="noopener" target="_blank">mempool.space: tx 6a26d2ec…</a></li></ul>
+<p class="stamp">고친 날: <time datetime="2026-12-26">2026년 12월 26일</time></p>
+</article>
+<a class="digit" href="../../dig/?f=p2sh-bip16-exception-block-170060"><b>읽지 말고 파 보자</b><span>이 유물 발굴하기</span></a>
+<div class="share"><button type="button" class="ghost" id="st-share">이 이야기 공유하기</button><output id="st-shout"></output></div>
+<p class="more"><a href="../../?l=ko#p2sh">타임라인, 퀴즈, 체험이 있는 처음 화면에서 보기</a></p>
+<h2>같은 주제의 다른 이야기: 버그, 분기, 규칙 변경</h2>
+<ul class="cards"><li><a href="../184-billion-bitcoin-overflow-bug/"><i>2010년 8월 15일 · 체인만으로 확인 불가</i><b>1,844억 BTC가 생겼다 사라진 날</b><span>2010년 8월 15일, 버그를 이용한 거래로 1,844억 BTC가 넘게 만들어졌고, 몇 시간 만에 고친 소프트웨어와 새 체인으로 지워졌다.</span></a></li><li><a href="../duplicate-coinbase-bip30/"><i>2010년 11월 14일 · 확인됨</i><b>같은 거래가 두 번: BIP30의 계기</b><span>2010년 11월 14일, txid가 똑같은 보상 거래가 서로 다른 두 블록(91,812와 91,842)에 들어갔다.</span></a></li><li><a href="../march-2013-chain-fork/"><i>2013년 3월 11일 · 일부 확인</i><b>버려진 블록들: 2013년 3월의 분기</b><span>비트코인 블록체인은 한 번도 되돌려진 적이 없다.</span></a></li><li><a href="../july-2015-bip66-fork/"><i>2015년 7월 4일 · 일부 확인</i><b>검증 없이 쌓은 블록: 2015년 7월의 분기</b><span>2015년 7월 소프트포크 직후, 큰 채굴자들이 규칙에 어긋난 블록 위에 블록을 쌓아 체인이 6블록 갈라졌다.</span></a></li></ul>
+<nav class="pn" aria-label="시간순으로 읽기"><a class="pv" href="../block-timestamps-out-of-order/"><small>앞선 이야기</small>거꾸로 간 시계: 블록 156,114</a><a class="nx" href="../first-bitcoin-halving-2012/"><small>다음 이야기</small>첫 반감기: 50 BTC에서 25 BTC로</a></nav>
+</main>
+<script type="application/json" id="st-cfg">{"lang":"ko","loc":"ko-KR","tr":{"j001":"블록 ","j002":" 헤더 80바이트의 이중 SHA-256","j003":"작업증명: 해시가 bits ","j004":"의 기준값보다 작다","j005":"작다","j027":"거래 원본(","j028":"바이트)의 이중 SHA-256","n040":"거래 ","n041":"개 가운데 ","n042":"번째라는 머클 증명 = 블록 ","n043":" 헤더","j044":"보상 거래 입력 칸에서 읽을 수 있는 글자"},"st":["계산","일치","불일치"],"title":"규칙이 봐주는 블록 170,060","url":"https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/","data":"data.json?v=a418a88c","ui":{"run_ok":"맞춰 본 {n}개가 모두 일치한다.","run_bad":"{n}개 가운데 {b}개가 어긋난다.","run_wait":"계산하는 중…","run_err":"원본 데이터를 불러오지 못했다. 잠시 뒤 다시 눌러 보자.","copied":"링크를 복사했다.","copyfail":"복사하지 못했다. 주소창의 주소를 복사해 쓰면 된다."}}</script>
+<script src="../story.js?v=bc597755" defer></script>
+<footer class="foot"><p>비트코인 고고학은 비트코인 이야기를 실제 블록과 거래 원본으로 다시 계산해 확인한다. 투자 조언이 아니다.</p><p><a href="../../story/">이야기 63개 모두 보기</a> · <a href="../../birthday/">생일 블록</a> · <a href="../../news/index.html">체인 뉴스</a></p></footer>
+</body>
+</html>
