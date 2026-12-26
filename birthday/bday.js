@@ -158,6 +158,7 @@ function runStep(s,D){
     case 'fid':{const e=s.g*Math.log10(.995);return[{label:TR.n052+s.g.toLocaleString('en-US')+TR.n053,value:'10^'+Math.round(e),ok:null}]}
     case 'vmask':return s.hs.flatMap(h=>{const v=fields(H[h].hex).version>>>0,m=(v&0x1fffe000)>>>0;return[{label:TR.n492+Number(h).toLocaleString('en-US'),value:'0x'+v.toString(16).padStart(8,'0'),ok:null},{label:TR.n493,value:m?TR.n494+' · 0x'+m.toString(16).padStart(8,'0'):TR.n495,ok:null}]});
     case 'nouts':{const o=outputs(R[s.raw]),t=o.reduce((a,x)=>a+x.sats,0n);return[{label:TR.n496,value:o.length.toLocaleString('en-US'),ok:o.length===s.n},{label:TR.n497,value:fmtBTC(t)+' BTC',ok:fmtBTC(t)===s.sum}]}
+    case 'work':return s.hs.map(h=>{const w=(1n<<256n)/(target(fields(H[h].hex).bits)+1n);return{label:TR.n498+Number(h).toLocaleString('en-US'),value:w.toLocaleString('en-US')+' '+TR.n499,ok:w.toString()===s.w[h]}});
     case 'lsb':{const inR=x=>x<=9||(x>=19&&x<=58);return s.hs.map(k=>{const f=fields(H[k].hex);return{label:TR.j061+Number(k).toLocaleString('en-US')+TR.j062,value:f.lsb+(inR(f.lsb)?TR.j063:TR.j064),ok:null}})}
   }
   return[{label:TR.j065,value:s.t,ok:false}];
