@@ -1671,7 +1671,7 @@ const newsShow=()=>{const go=d=>{const el=$('news');if(!el||!d||!d.ui)return;con
   el.innerHTML='<div class="nw-in"><p class="nw-k">'+esc(u.news)+' · <time datetime="'+esc(d.id)+'">'+esc(fmtDay(d.id))+'</time></p><h2>'+esc(d.title[LANG]||d.title.en)+'</h2><p class="nw-sub">'+esc(u.sub)+'</p><ul class="nw-l">'
    +d.items.slice(0,5).map(it=>'<li><span class="nw-kind nw-'+esc(it.kind)+'">'+esc(u.kind[it.kind]||'')+'</span><a href="'+esc(base+'#'+it.slug)+'">'+esc(it.head[LANG]||it.head.en)+'</a></li>').join('')
    +'</ul><a class="nw-more" href="'+esc(base)+'">'+esc(u.more)+' →</a></div>';el.hidden=false};
-  fetch('data/quantum.json').then(r=>r.ok?r.json():0).then(q=>{const el=$('news');if(!q||!el)return;const x=q[LANG]||q.en,a=document.createElement('a');a.className='nw-q';a.href='quantum/'+x.file;
+  fetch('data/quantum.json').then(r=>r.ok?r.json():0).then(q=>{const el=$('news');if(!q||!el)return;const x=q[LANG]||q.en,a=document.createElement('a');a.className='nw-q';a.href=(location.host===new URL(SITE).host||/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?'':SITE)+'quantum/'+x.file;
    a.innerHTML='<small>'+esc(x.kicker)+'</small><b>'+esc(x.title)+'</b>';const w=()=>{const i=el.querySelector('.nw-in');i?(i.prepend(a),el.hidden=false):setTimeout(w,200)};w()},()=>{});
   if(BT.news)return go(BT.news);fetch('data/news.json').then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{BT.news=d;go(d)},()=>{})};
 digShow();quizDraw();nbDraw();observeRead();opener();newsShow();
