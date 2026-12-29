@@ -2,13 +2,13 @@
 
 > 사토시는 비트코인을 몇 개 가졌나, 2,100만 개는 정말 지켜지나, 양자 컴퓨터가 비트코인을 깰 수 있나. 자주 묻는 질문 72개에 실제 블록과 거래로 다시 계산한 답을 한 줄씩 단다.
 
-https://btc.habitschool.kr/answers/
+https://btc.habitnara.com/answers/
 
 비트코인 고고학은 비트코인 이야기를 실제 블록과 거래 원본으로 다시 계산해 확인한다. 투자 조언이 아니다.
 
 ## 비트코인 제네시스 블록과 더타임스 헤드라인, 원본 바이트로 확인
 
-- URL: https://btc.habitschool.kr/story/genesis-block/
+- URL: https://btc.habitnara.com/story/genesis-block/
 - 확인됨 · 2009년 1월 3일 · 블록 0
 - 알려진 주장: 비트코인의 첫 블록은 2009년 1월 3일에 만들어졌고, 그 안에 영국 더타임스 1면 제목이 새겨져 있다.
 - 한 줄 결론: 사실이다. 문장도 날짜도 블록 안에 있다. 왜 그 문장인지는 적혀 있지 않다.
@@ -44,7 +44,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인은 정말 2,100만 개일까: 정확한 최대 발행량
 
-- URL: https://btc.habitschool.kr/story/21-million-bitcoin-limit/
+- URL: https://btc.habitnara.com/story/21-million-bitcoin-limit/
 - 일부 확인 · 2009년 1월 8일 · 블록 0~6,929,999
 - 알려진 주장: 비트코인은 딱 2,100만 개까지만 나온다. 마지막 비트코인은 2140년에 채굴된다.
 - 한 줄 결론: 2,100만 개는 넘을 수 없는 위쪽 한도로는 맞다. 하지만 규칙대로 끝까지 더해도 20,999,999.9769 BTC로 2,100만 개에 0.0231 BTC 모자란다. 채굴자가 받지 않은 보상과 쓸 수 없게 된 보상 때문에 실제로 쓸 수 있는 양은 더 적다. 2140년은 블록이 평균 10분마다 나온다고 보고 셈한 추정이다.
@@ -88,7 +88,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 블록 1은 왜 엿새 가까이 늦게 나왔나
 
-- URL: https://btc.habitschool.kr/story/block-1-six-day-gap/
+- URL: https://btc.habitnara.com/story/block-1-six-day-gap/
 - 확인됨 · 2009년 1월 9일 · 블록 1
 - 알려진 주장: 제네시스 블록 다음 블록은 엿새 가까이 지난 2009년 1월 9일에야 나왔다.
 - 한 줄 결론: 사실이다. 헤더 시각으로 5일 8시간 39분 비어 있다. 이유는 아무도 확정하지 못했다.
@@ -121,7 +121,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 첫 송금: 사토시가 할 피니에게 보낸 10 BTC
 
-- URL: https://btc.habitschool.kr/story/first-bitcoin-transaction-hal-finney/
+- URL: https://btc.habitnara.com/story/first-bitcoin-transaction-hal-finney/
 - 일부 확인 · 2009년 1월 12일 · 블록 170
 - 알려진 주장: 사람 사이의 첫 비트코인 거래는 사토시 나카모토가 할 피니에게 10 BTC를 보낸 것이다.
 - 한 줄 결론: 첫 송금이라는 것은 확인했다. 보낸 이와 받은 이의 이름은 증언에 기댄다.
@@ -158,7 +158,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 첫 수수료: 2009년 블록 2,817의 1 BTC
 
-- URL: https://btc.habitschool.kr/story/first-bitcoin-transaction-fee-block-2817/
+- URL: https://btc.habitnara.com/story/first-bitcoin-transaction-fee-block-2817/
 - 확인됨 · 2009년 2월 3일 · 블록 2,817
 - 알려진 주장: 비트코인에서 처음으로 수수료를 낸 거래는 2009년 2월 블록 2,817에 들어 있고, 낸 수수료는 1 BTC였다.
 - 한 줄 결론: 사실이다. 블록 1부터 2,816까지의 거래 44개는 모두 수수료가 0이다. 블록 2,817에서 거래 세 개가 처음으로 1 BTC, 1 BTC, 0.01 BTC를 수수료로 냈고, 그 블록의 보상 거래는 50 BTC에 이 2.01 BTC를 더해 받았다. 2009년 한 해 동안 수수료를 낸 거래는 모두 10개뿐이다.
@@ -198,7 +198,7 @@ https://btc.habitschool.kr/answers/
 
 ## 마르티 말미의 5,050 BTC: 비트코인이 처음 달러로 팔린 거래
 
-- URL: https://btc.habitschool.kr/story/martti-malmi-5050-btc-first-sale/
+- URL: https://btc.habitnara.com/story/martti-malmi-5050-btc-first-sale/
 - 일부 확인 · 2009년 10월 12일 · 블록 24,835
 - 알려진 주장: 2009년 10월 마르티 말미가 비트코인 5,050개를 5.02달러에 팔았다. 비트코인이 처음으로 달러와 바뀐 거래다.
 - 한 줄 결론: 거래는 체인에 있다. 2009년 10월 12일 5,050 BTC가 한 번에 한 주소로 갔고, 그 앞뒤 사흘 동안 보상이 아닌 거래는 이것 하나뿐이다. 하지만 체인에는 달러가 적히지 않는다. 산 사람이 NewLibertyStandard였고 값이 5.02달러였다는 것은 말미의 이야기에 기댄다.
@@ -240,7 +240,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 첫 난이도 조정: 블록 32,256 확인
 
-- URL: https://btc.habitschool.kr/story/first-difficulty-adjustment/
+- URL: https://btc.habitnara.com/story/first-difficulty-adjustment/
 - 확인됨 · 2009년 12월 30일 · 블록 32,256
 - 알려진 주장: 비트코인 난이도는 2009년 12월 30일 블록 32,256에서 처음으로 바뀌었다.
 - 한 줄 결론: 사실이다. 그 앞 블록 32,256개의 난이도 값이 모두 같다는 것까지 확인했다.
@@ -269,7 +269,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 피자데이: 피자 두 판에 10,000 BTC, 진짜일까
 
-- URL: https://btc.habitschool.kr/story/bitcoin-pizza-day-10000-btc/
+- URL: https://btc.habitnara.com/story/bitcoin-pizza-day-10000-btc/
 - 일부 확인 · 2010년 5월 22일 · 블록 57,043
 - 알려진 주장: 라슬로 해녜츠(Laszlo Hanyecz)가 2010년 5월 22일 10,000 BTC를 주고 피자 두 판을 샀다. ‘비트코인 피자 데이’의 유래다.
 - 한 줄 결론: 1만 BTC가 그날 움직인 것은 확인했다. 그것이 피자값이라는 것은 포럼 글이 말해 준다.
@@ -308,7 +308,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 난이도가 한 번에 4배: 한도에 걸린 단 한 번
 
-- URL: https://btc.habitschool.kr/story/difficulty-4x-cap-july-2010/
+- URL: https://btc.habitnara.com/story/difficulty-4x-cap-july-2010/
 - 일부 확인 · 2010년 7월 16일 · 블록 68,544
 - 알려진 주장: 2010년 7월, 슬래시닷에 비트코인이 소개된 뒤 채굴자가 몰려 난이도가 한 번에 4배로 뛰었다.
 - 한 줄 결론: 난이도가 정확히 4배가 된 것은 사실이다. 그런데 계산대로라면 4.18배여야 했다. 앞 블록 2,016개가 3.35일 만에 나와서다. 규칙은 한 번에 4배까지만 올리는데, 이 한도에 걸린 것은 역사상 이때 한 번뿐이다. 슬래시닷 기사가 계기였다는 것은 체인 밖 기록이다.
@@ -347,7 +347,7 @@ https://btc.habitschool.kr/answers/
 
 ## 1,844억 비트코인 버그: 2010년 값 넘침 사건
 
-- URL: https://btc.habitschool.kr/story/184-billion-bitcoin-overflow-bug/
+- URL: https://btc.habitnara.com/story/184-billion-bitcoin-overflow-bug/
 - 체인만으로 확인 불가 · 2010년 8월 15일 · 블록 74,638
 - 알려진 주장: 2010년 8월 15일, 버그를 이용한 거래로 1,844억 BTC가 넘게 만들어졌고, 몇 시간 만에 고친 소프트웨어와 새 체인으로 지워졌다.
 - 한 줄 결론: 문제의 블록은 지금 체인에 없다. 남은 것은 당시 기록과, 그날 체인에 생긴 7시간 가까운 빈틈이다.
@@ -387,7 +387,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인에 똑같은 거래가 두 번: 중복 txid와 BIP30
 
-- URL: https://btc.habitschool.kr/story/duplicate-coinbase-bip30/
+- URL: https://btc.habitnara.com/story/duplicate-coinbase-bip30/
 - 확인됨 · 2010년 11월 14일 · 블록 91,812 · 91,842
 - 알려진 주장: 2010년 11월 14일, txid가 똑같은 보상 거래가 서로 다른 두 블록(91,812와 91,842)에 들어갔다.
 - 한 줄 결론: 사실이다. 게다가 한 번이 아니라 두 쌍이 있다.
@@ -421,7 +421,7 @@ https://btc.habitschool.kr/answers/
 
 ## 1Feex 주소의 8만 비트코인은 누구 것인가: 마운트곡스 도난 의혹
 
-- URL: https://btc.habitschool.kr/story/1feex-mt-gox-79957-btc/
+- URL: https://btc.habitnara.com/story/1feex-mt-gox-79957-btc/
 - 논쟁 중 · 2011년 3월 1일 · 블록 111,194
 - 알려진 주장: 1Feex로 시작하는 주소에 15년째 그대로 있는 약 8만 BTC는 2011년 마운트곡스 거래소에서 도난당한 코인이다.
 - 한 줄 결론: 체인이 보여 주는 것은 이것이다. 2011년 3월 1일 거래 하나가 주소 27개의 돈 79,956.55 BTC를 모아 79,956 BTC를 이 주소로 보냈고, 그 뒤로 한 푼도 나가지 않았다. 서명 27개가 모두 맞으니 보낸 쪽은 키 27개를 다 가졌다. 그 돈이 마운트곡스의 것이었고 도난이었다는 것은 보안 연구자와 당시 거래소 대표의 말이다. 크레이그 라이트 측은 샀다고 주장하며 소송을 냈다가 2024년에 취하했다. 주인이 누구인지는 체인이 말하지 않는다.
@@ -465,7 +465,7 @@ https://btc.habitschool.kr/answers/
 
 ## 사토시는 위키리크스 때문에 사라졌나: 날짜로 따져 보기
 
-- URL: https://btc.habitschool.kr/story/satoshi-wikileaks-disappearance/
+- URL: https://btc.habitnara.com/story/satoshi-wikileaks-disappearance/
 - 일부 확인 · 2011년 6월 14일 · 블록 130,863
 - 알려진 주장: 위키리크스가 비트코인 기부를 받기 시작하자, 사토시는 그것을 걱정하며 사라졌다.
 - 한 줄 결론: 순서가 맞지 않는다. 사토시가 위키리크스를 걱정하는 글을 쓴 것은 2010년 12월이고, 마지막 포럼 글은 12월 12일이다. 위키리크스 기부 주소에 첫 돈이 들어온 것은 블록 130,863, 2011년 6월 14일로 그 184일 뒤다. 그사이 2011년 4월에 사토시는 다른 일로 옮겼다는 메일을 보냈다. 위키리크스 소식이 사토시의 걱정을 키웠을 수는 있지만, 기부가 시작돼서 떠났다는 말은 날짜와 어긋난다.
@@ -506,7 +506,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 먹는 주소: 1BitcoinEater로 보낸 코인은 왜 못 찾나
 
-- URL: https://btc.habitschool.kr/story/bitcoin-eater-address/
+- URL: https://btc.habitnara.com/story/bitcoin-eater-address/
 - 일부 확인 · 2011년 6월 21일 · 블록 132,184
 - 알려진 주장: 1BitcoinEaterAddressDontSend…로 보낸 비트코인은 누구도 꺼낼 수 없다. 영원히 사라진다.
 - 한 줄 결론: 사실상 맞다. 이 주소는 키에서 만든 것이 아니라, 읽히는 글자를 고른 뒤 끝 여섯 글자로 체크섬만 맞춘 것이다. 이 주소의 hash160에 맞는 공개키를 찾으려면 약 2¹⁶⁰번을 시도해야 한다. 2011년 6월부터 5,929번에 걸쳐 13.42 BTC가 들어왔고 나간 적은 없다. 다만 키를 가진 사람이 없다는 것은 해시를 거꾸로 풀 수 없다는 전제에 기댄 것이고, 들어오고 나간 총액은 탐색기 기록이다.
@@ -547,7 +547,7 @@ https://btc.habitschool.kr/answers/
 
 ## Eligius가 블록 보상을 919개로 나눈 보상 거래: 블록 133,471 확인
 
-- URL: https://btc.habitschool.kr/story/eligius-coinbase-919-outputs/
+- URL: https://btc.habitnara.com/story/eligius-coinbase-919-outputs/
 - 확인됨 · 2011년 6월 27일 · 블록 133,471
 - 알려진 주장: 2011년 채굴 풀 Eligius는 블록을 캐면 보상 거래에서 곧바로 채굴자들에게 몫을 나눠 줬다. 보상 거래 하나가 출력 수백 개로 쪼개졌다.
 - 한 줄 결론: 사실이다. 블록 133,471의 보상 거래에는 Eligius라고 적혀 있고 출력이 919개다. 합은 보상 50 BTC에 이 블록의 수수료를 더한 값과 1사토시도 다르지 않다. 같은 주의 블록 1,200개를 모두 열었더니, Eligius가 아닌 블록의 보상 거래는 하나같이 출력이 하나였다. 출력 하나하나가 채굴자의 몫이라는 것은 풀의 설명에 기댄다.
@@ -587,7 +587,7 @@ https://btc.habitschool.kr/answers/
 
 ## 블록체인에 새긴 추모: 렌 새서먼과 비트코인 속 초상화
 
-- URL: https://btc.habitschool.kr/story/len-sassaman-tribute-blockchain/
+- URL: https://btc.habitnara.com/story/len-sassaman-tribute-blockchain/
 - 확인됨 · 2011년 7월 30일 · 블록 138,725
 - 알려진 주장: 2011년 비트코인 거래의 주소 칸에 세상을 떠난 암호학자를 기리는 글과 초상화가 새겨졌다.
 - 한 줄 결론: 사실이다. 거래 하나의 출력 78개 가운데 76개는 주소 해시 자리에 글자 20개씩을 담고 있다. 순서대로 읽으면 암호학자 렌 새서먼을 기리는 글과 글자로 그린 초상화가 나온다. 이 자리에 묶인 0.76 BTC는 쓸 수 없다.
@@ -626,7 +626,7 @@ https://btc.habitschool.kr/answers/
 
 ## 마운트곡스가 실수로 날린 2,609 BTC: 영원히 못 쓰는 비트코인
 
-- URL: https://btc.habitschool.kr/story/mt-gox-2609-btc-burned/
+- URL: https://btc.habitnara.com/story/mt-gox-2609-btc-burned/
 - 확인됨 · 2011년 10월 28일 · 블록 150,951
 - 알려진 주장: 2011년 마운트곡스는 프로그램 실수로 2,609 BTC를 누구도 쓸 수 없는 곳에 보냈다.
 - 한 줄 결론: 맞다. 블록 150,951의 거래 23개가 출력 하나씩을 스크립트 76a90088ac로 잠갔고, 그 합이 2,609.36304319 BTC다. 이 스크립트는 공개키 해시(언제나 20바이트)를 빈 값과 비교하므로 어떤 키로도 통과할 수 없다. 이 돈은 규칙상 영원히 움직일 수 없다. 이 거래들을 마운트곡스가 만들었고 대표가 실수를 인정했다는 것은 체인 밖 기록이다.
@@ -666,7 +666,7 @@ https://btc.habitschool.kr/answers/
 
 ## 가장 큰 비트코인 거래일까? 55만 BTC를 옮긴 2011년 거래
 
-- URL: https://btc.habitschool.kr/story/largest-bitcoin-transaction-550000-btc/
+- URL: https://btc.habitnara.com/story/largest-bitcoin-transaction-550000-btc/
 - 일부 확인 · 2011년 11월 16일 · 블록 153,509
 - 알려진 주장: 2011년 11월 16일 거래 하나로 50만 BTC가 옮겨졌다. 비트코인 역사상 수량으로 가장 큰 거래다.
 - 한 줄 결론: 거래는 실제로 있다. 블록 153,509의 거래 29a3efd3…는 정확히 50,000 BTC짜리 입력 11개, 모두 550,000 BTC를 모아 500,000 BTC와 50,000 BTC로 나눴다. 보도가 50만과 55만으로 갈린 것은 가장 큰 출력을 셌느냐 합계를 셌느냐의 차이다. 다만 역대 최대라는 말은 모든 거래를 세어 봐야 하는데, 이번에는 그렇게 하지 않았다. 같은 해 6월 마운트곡스의 442,000 BTC 거래가 그다음으로 크다.
@@ -708,7 +708,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 블록 시각이 거꾸로 갈 수 있는 이유
 
-- URL: https://btc.habitschool.kr/story/block-timestamps-out-of-order/
+- URL: https://btc.habitnara.com/story/block-timestamps-out-of-order/
 - 확인됨 · 2011년 12월 5일 · 블록 156,113~156,114
 - 알려진 주장: 블록체인은 시간 순서대로 쌓인다. 그러니 블록에 적힌 시각은 언제나 앞 블록보다 늦다.
 - 한 줄 결론: 사실이 아니다. 블록 156,114의 시각은 바로 앞 블록 156,113보다 1시간 58분 45초 이르다. 지금까지 블록 16,451개(1.68%)가 앞 블록보다 이른 시각을 달고 있다. 규칙은 블록 시각이 앞 블록 11개 시각의 중앙값보다 늦고, 받는 노드의 시계보다 2시간 넘게 앞서지만 않으면 받아들인다. 블록의 순서는 시각이 아니라 앞 블록의 해시가 정한다.
@@ -746,7 +746,7 @@ https://btc.habitschool.kr/answers/
 
 ## P2SH 예외 블록 170,060: 비트코인 코어가 검사를 건너뛰는 블록
 
-- URL: https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/
+- URL: https://btc.habitnara.com/story/p2sh-bip16-exception-block-170060/
 - 확인됨 · 2012년 3월 7일~4월 1일 · 블록 170,060 · 173,805
 - 알려진 주장: 비트코인 코어는 P2SH 규칙을 어긴 2012년의 블록 하나를 지금도 예외로 받아 준다.
 - 한 줄 결론: 사실이다. 블록 170,060의 거래 하나는 P2SH 출력을 서명 없이 썼다. 옛 규칙으로는 통과하지만 P2SH 규칙으로는 실패한다. 규칙은 2012년 4월 1일 0시(UTC)부터 셌고, 이 블록은 그보다 3주 넘게 앞서 나왔다. 비트코인 코어는 이 블록의 해시를 코드에 적어 두고 이 블록에서만 P2SH 검사를 하지 않는다.
@@ -787,7 +787,7 @@ https://btc.habitschool.kr/answers/
 
 ## 사토시 다이스는 비트코인 거래의 절반이었나: 표본 블록 211개로 센 몫
 
-- URL: https://btc.habitschool.kr/story/satoshi-dice-half-of-bitcoin-transactions/
+- URL: https://btc.habitnara.com/story/satoshi-dice-half-of-bitcoin-transactions/
 - 일부 확인 · 2012년 4월~2014년 1월 · 블록 175,000~280,000 (500개마다)
 - 알려진 주장: 2012년과 2013년, 비트코인 거래의 절반 이상이 주사위 도박 사이트 사토시 다이스를 오갔다.
 - 한 줄 결론: 표본에서는 맞다. 블록 175,000부터 280,000까지 500번째 블록마다 211개를 열어, 1dice로 시작하는 주소로 돈을 보내거나 그 주소에서 돈이 나간 거래를 셌다. 2012년 5월~2013년 6월의 블록 124개에서는 거래 32,327개 가운데 18,745개, 58.0%였다. 다만 모든 블록을 센 것은 아니고, 1dice 주소가 사이트의 것이라는 것은 사이트와 보도에 기댄다.
@@ -831,7 +831,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 첫 반감기: 2012년 11월 28일, 블록 210,000
 
-- URL: https://btc.habitschool.kr/story/first-bitcoin-halving-2012/
+- URL: https://btc.habitnara.com/story/first-bitcoin-halving-2012/
 - 확인됨 · 2012년 11월 28일 · 블록 210,000
 - 알려진 주장: 2012년 11월 28일 블록 210,000에서 채굴 보상이 50 BTC에서 25 BTC로 처음 줄었다.
 - 한 줄 결론: 사실이다. 바로 앞 블록은 50 BTC 넘게, 이 블록은 38.56 BTC를 받았다.
@@ -865,7 +865,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인은 되돌려진 적이 없을까: 2013년 3월 체인 분기
 
-- URL: https://btc.habitschool.kr/story/march-2013-chain-fork/
+- URL: https://btc.habitnara.com/story/march-2013-chain-fork/
 - 일부 확인 · 2013년 3월 11일 · 블록 225,430~225,454
 - 알려진 주장: 비트코인 블록체인은 한 번도 되돌려진 적이 없다.
 - 한 줄 결론: 사실이 아니다. 2013년 3월 11~12일, 0.8 버전이 받아들인 큰 블록을 옛 버전 노드가 거부해 체인이 둘로 갈렸다. 개발자와 채굴 풀은 옛 버전 쪽에 힘을 모았고, 0.8 쪽 24~25블록은 버려졌다. 버려진 블록은 지금 체인에 없어서 직접 읽을 수 없다. 체인에서 확인되는 것은 살아남은 쪽 블록이 평소보다 느리게 쌓인 흔적이다. 2010년 8월의 값 넘침 사건도 체인을 되돌린 경우다.
@@ -905,7 +905,7 @@ https://btc.habitschool.kr/answers/
 
 ## BIP 34와 높이 1,983,702: 2012년 블록이 2046년 블록 번호를 적은 이야기
 
-- URL: https://btc.habitschool.kr/story/bip34-coinbase-height-1983702-year-2046/
+- URL: https://btc.habitnara.com/story/bip34-coinbase-height-1983702-year-2046/
 - 확인됨 · 2012년 1월 29일 · 2046년쯤 · 블록 164,384 · 227,931
 - 알려진 주장: 2012년에 캔 블록 하나의 보상 거래가 2046년쯤 올 블록의 높이를 미리 적고 있어서, 비트코인 코어는 그 높이부터 꺼 두었던 검사를 다시 켠다.
 - 한 줄 결론: 사실이다. 블록 164,384의 보상 거래는 높이 1,983,702로 읽히는 바이트로 시작한다. 2013년 3월 블록 227,931부터는 모든 블록이 보상 거래 맨 앞에 자기 높이를 적고, 코어는 그래서 같은 보상 거래가 다시 나올 수 없다고 보고 중복 거래 검사를 건너뛴다. 그 규칙 전에 미래의 높이를 적은 블록이 있어서, 코어는 1,983,702부터 검사를 다시 한다고 코드에 적어 두었다.
@@ -947,7 +947,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 백서 PDF가 블록체인 안에 있다: 직접 꺼내 비교
 
-- URL: https://btc.habitschool.kr/story/bitcoin-whitepaper-in-blockchain/
+- URL: https://btc.habitnara.com/story/bitcoin-whitepaper-in-blockchain/
 - 확인됨 · 2013년 4월 6일 · 블록 230,009
 - 알려진 주장: 사토시의 비트코인 백서 PDF 파일이 통째로 블록체인 안에 저장돼 있다.
 - 한 줄 결론: 사실이다. 거래 하나에서 꺼낸 파일이 bitcoin.org의 백서와 한 바이트도 다르지 않다.
@@ -977,7 +977,7 @@ https://btc.habitschool.kr/answers/
 
 ## 마스터코인 Exodus 주소 판매: 2013년 거래 526개, 4,726 BTC
 
-- URL: https://btc.habitschool.kr/story/mastercoin-exodus-address-2013-token-sale/
+- URL: https://btc.habitnara.com/story/mastercoin-exodus-address-2013-token-sale/
 - 확인됨 · 2013년 7월 31일~9월 1일 · 블록 249,498~255,365
 - 알려진 주장: 2013년 여름 한 달 동안 마스터코인은 비트코인 주소 하나로 약 4,700 BTC를 받고, 그 대가로 새 토큰 MSC를 나눠 줬다.
 - 한 줄 결론: 사실이다. 판매 기간인 블록 249,498~255,365 5,868개를 모두 열었더니, 주소 1EXoDus…로 돈을 보낸 거래는 526개, 합은 4,726.88317033 BTC였다. Omni Core 코드의 규칙대로 거래마다 MSC를 계산해 더하면 563,162.35762218 MSC이고, 코드에 적힌 개발자 몫이 정확히 그 10분의 1이다.
@@ -1021,7 +1021,7 @@ https://btc.habitschool.kr/answers/
 
 ## 매립지에 묻힌 8,000 BTC: 하웰스의 비트코인은 지금 어디에
 
-- URL: https://btc.habitschool.kr/story/james-howells-landfill-8000-btc/
+- URL: https://btc.habitnara.com/story/james-howells-landfill-8000-btc/
 - 일부 확인 · 2009년 2월 22일~4월 26일 · 블록 5,219~12,304
 - 알려진 주장: 2013년 영국의 제임스 하웰스가 버린 하드디스크에 8,000 BTC의 열쇠가 있었다. 그 돈은 지금도 그대로다.
 - 한 줄 결론: 언론이 하웰스의 것으로 소개하는 주소로 보면 맞다. 이 주소에는 2009년 2월 22일부터 4월 26일까지 거래 19개로 꼭 8,000 BTC가 들어왔고, 지금까지 한 번도 나간 적이 없다. 다만 이 주소가 하웰스의 것이고 열쇠가 그 하드디스크에 있었다는 것은 체인이 아니라 보도에 기댄다.
@@ -1064,7 +1064,7 @@ https://btc.habitschool.kr/answers/
 
 ## 파토시 패턴: 사토시는 비트코인을 몇 개나 갖고 있나
 
-- URL: https://btc.habitschool.kr/story/patoshi-pattern-satoshi-coins/
+- URL: https://btc.habitnara.com/story/patoshi-pattern-satoshi-coins/
 - 논쟁 중 · 2009~2010년 · 초기 블록
 - 알려진 주장: 초기 블록 상당수를 한 채굴자가 캤고, 그가 사토시이며 약 110만 BTC를 갖고 있다. 블록 nonce 값의 무늬로 그 블록들을 가려낼 수 있다.
 - 한 줄 결론: 무늬는 진짜다. 직접 세어 보니 우연으로 보기 어렵다. 그 채굴자가 사토시인지는 여전히 모른다.
@@ -1100,7 +1100,7 @@ https://btc.habitschool.kr/answers/
 
 ## 카운터파티 프루프 오브 번: 쓸 수 없는 주소로 보낸 약 2,130 BTC
 
-- URL: https://btc.habitschool.kr/story/counterparty-proof-of-burn-2129-btc/
+- URL: https://btc.habitnara.com/story/counterparty-proof-of-burn-2129-btc/
 - 확인됨 · 2014년 1월 2일~2월 2일 · 블록 278,310~283,810
 - 알려진 주장: 2014년 1월 카운터파티는 비트코인을 아무도 쓸 수 없는 주소로 보내 태우게 하고, 그 대가로 새 토큰 XCP를 만들어 줬다. 그렇게 사라진 비트코인은 2,000개가 넘는다.
 - 한 줄 결론: 사실이다. 태우기 기간인 블록 278,310~283,810에 주소 1CounterpartyXXXXXXXXXXXXXXXUWLpVr로 간 거래는 2,582개, 합은 2,129.83722537 BTC다. 이 주소에서는 지금까지 1사토시도 나간 적이 없다. 거래 목록은 mempool.space에서 받았고, 그 가운데 23개는 블록 원본으로 직접 맞춰 봤다.
@@ -1142,7 +1142,7 @@ https://btc.habitschool.kr/answers/
 
 ## GHash.io는 정말 51%를 넘겼나: 블록 144개를 세어 보니
 
-- URL: https://btc.habitschool.kr/story/ghash-io-51-percent-2014/
+- URL: https://btc.habitnara.com/story/ghash-io-51-percent-2014/
 - 일부 확인 · 2014년 6월 12~13일 · 블록 305,402~305,545
 - 알려진 주장: 2014년 6월 채굴 풀 GHash.io가 전체 채굴의 51%를 넘겨, 비트코인을 마음대로 할 수 있게 됐다.
 - 한 줄 결론: 앞부분만 맞다. 6월 12~13일 스무 시간 동안 나온 블록 144개 가운데 76개의 보상이 이 풀의 주소로 갔다. 하지만 6월 전체로는 37%쯤이다. 그리고 절반을 넘겨도 남의 돈을 가져가거나 새 비트코인을 지어낼 수는 없다.
@@ -1183,7 +1183,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 퍼즐 66번이 풀렸다: 개인키가 뚫린 걸까
 
-- URL: https://btc.habitschool.kr/story/bitcoin-puzzle-66-solved/
+- URL: https://btc.habitnara.com/story/bitcoin-puzzle-66-solved/
 - 확인됨 · 2015년 1월 15일 · 블록 339,085
 - 알려진 주장: 2024년 비트코인 퍼즐 66번이 풀렸다. 비트코인의 개인키가 뚫리기 시작했다는 신호다.
 - 한 줄 결론: 아니다. 퍼즐 66번의 개인키는 처음부터 66비트짜리였다. 공개된 키 0x2832ed74f2b5e35ee에 생성점을 곱하면, 2024년 9월 12일 돈을 꺼낸 거래가 드러낸 공개키가 정확히 나온다. 보통 지갑의 개인키는 256비트라서 찾아야 할 범위가 2¹⁹⁰배 넓다. 퍼즐이 재는 것은 작은 범위를 훑는 힘이지, 비트코인 암호가 약해졌다는 증거가 아니다.
@@ -1226,7 +1226,7 @@ https://btc.habitschool.kr/answers/
 
 ## 2015년 7월 비트코인 BIP66 분기: 버려진 6블록
 
-- URL: https://btc.habitschool.kr/story/july-2015-bip66-fork/
+- URL: https://btc.habitnara.com/story/july-2015-bip66-fork/
 - 일부 확인 · 2015년 7월 4일 · 블록 363,725~363,736
 - 알려진 주장: 2015년 7월 소프트포크 직후, 큰 채굴자들이 규칙에 어긋난 블록 위에 블록을 쌓아 체인이 6블록 갈라졌다.
 - 한 줄 결론: 대체로 맞다. 블록 버전을 세어 보면 새 규칙(BIP66)은 블록 363,725(2015-07-04 01:54 UTC)부터 강제됐다. 그 직후 작은 채굴자가 옛 규칙의 블록을 냈고, 블록을 검증하지 않고 이어 쌓던 큰 풀들이 그 위에 블록을 더했다. 버려진 6블록은 지금 체인에 없어 읽을 수 없다. 지금 체인에서는 그 시간대에 블록이 평소보다 느리게 쌓인 흔적만 보인다.
@@ -1267,7 +1267,7 @@ https://btc.habitschool.kr/answers/
 
 ## 수수료로 291 BTC를 낸 거래: 0.0001 BTC를 보낸 값
 
-- URL: https://btc.habitschool.kr/story/291-btc-transaction-fee-2016/
+- URL: https://btc.habitnara.com/story/291-btc-transaction-fee-2016/
 - 확인됨 · 2016년 4월 26일 · 블록 409,008
 - 알려진 주장: 2016년 누군가 0.0001 BTC를 보내면서 수수료로 291 BTC를 냈다.
 - 한 줄 결론: 사실이다. 입력 13개를 더하면 291.241 BTC인데 출력은 0.0001 BTC 하나뿐이다. 나머지 291.2409 BTC, 그때 값으로 약 13만 6천 달러가 모두 수수료가 됐다. 채굴 풀은 주인이 나서면 돌려주겠다고 했다. 돌려줬다는 기록은 찾지 못했다.
@@ -1308,7 +1308,7 @@ https://btc.habitschool.kr/answers/
 
 ## 크레이그 라이트는 사토시인가: 2016년 ‘사토시 서명’ 검증
 
-- URL: https://btc.habitschool.kr/story/craig-wright-satoshi-signature/
+- URL: https://btc.habitnara.com/story/craig-wright-satoshi-signature/
 - 확인됨 · 2016년 5월 2일 · 블록 248
 - 알려진 주장: 2016년 5월 2일 크레이그 라이트는 사토시의 키로 만든 서명을 블로그에 공개해, 자신이 사토시 나카모토임을 증명했다.
 - 한 줄 결론: 사실이 아니다. 글에 실린 서명은 새로 만든 것이 아니라, 2009년 1월 12일 블록 248의 거래에 이미 들어 있던 서명과 한 바이트도 다르지 않다. 그 서명이 증명하는 것은 2009년의 그 거래뿐이고, 누구나 체인에서 복사할 수 있다. 영국 고등법원도 2024년 이 서명이 공개 블록체인에서 그대로 가져온 것이라고 판단했다.
@@ -1354,7 +1354,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 두 번째 반감기: 2016년 7월 9일, 블록 420,000
 
-- URL: https://btc.habitschool.kr/story/second-bitcoin-halving-2016/
+- URL: https://btc.habitnara.com/story/second-bitcoin-halving-2016/
 - 확인됨 · 2016년 7월 9일 · 블록 420,000
 - 알려진 주장: 2016년 7월 9일 블록 420,000에서 채굴 보상이 25 BTC에서 12.5 BTC로 줄었다.
 - 한 줄 결론: 사실이다. 바로 앞 블록과 나란히 놓으면 줄어든 것이 그대로 보인다.
@@ -1382,7 +1382,7 @@ https://btc.habitschool.kr/answers/
 
 ## 워너크라이 몸값은 얼마였나: 비트코인 주소 세 개의 기록
 
-- URL: https://btc.habitschool.kr/story/wannacry-ransom-bitcoin-addresses/
+- URL: https://btc.habitnara.com/story/wannacry-ransom-bitcoin-addresses/
 - 일부 확인 · 2017년 5월 12일~8월 3일 · 블록 466,030~478,796
 - 알려진 주장: 전 세계 컴퓨터를 잠근 워너크라이는 주소 세 개로 비트코인 몸값을 받았고, 그 돈은 석 달 뒤 한꺼번에 빠져나갔다.
 - 한 줄 결론: 맞다. 체인에는 주소 세 개로 들어온 거래 333건, 51.92690943 BTC가 남아 있고, 2017년 8월 3일 한 시간 남짓 사이에 거래 여섯 건으로 모두 나갔다. 그때 값으로 14만 달러쯤이다. 누가 가져갔는지는 체인에 없다. 이 공격을 누가 벌였다고 보는지는 미국 법무부의 고발장에 있다.
@@ -1426,7 +1426,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 캐시(BCH) 하드포크: 블록 478,558에서 갈라진 증거
 
-- URL: https://btc.habitschool.kr/story/bitcoin-cash-fork-2017/
+- URL: https://btc.habitnara.com/story/bitcoin-cash-fork-2017/
 - 확인됨 · 2017년 8월 1일 · 블록 478,559
 - 알려진 주장: 2017년 8월 1일 비트코인이 둘로 갈라졌다. 그때 비트코인을 가진 사람은 같은 양의 비트코인 캐시(BCH)를 받았다.
 - 한 줄 결론: 사실이다. 블록 478,558 다음 높이에 블록이 둘 있고, 둘 다 같은 과거를 물려받았다. 어느 쪽이 ‘진짜 비트코인’인지는 체인이 답하지 않는다.
@@ -1470,7 +1470,7 @@ https://btc.habitschool.kr/answers/
 
 ## SegWit 활성화는 언제였나: 블록 481,824와 뉴욕 합의
 
-- URL: https://btc.habitschool.kr/story/segwit-activation-2017/
+- URL: https://btc.habitnara.com/story/segwit-activation-2017/
 - 일부 확인 · 2017년 8월 24일 · 블록 481,824
 - 알려진 주장: 2017년 8월 24일 블록 481,824부터 SegWit(분리 증인) 규칙이 적용되기 시작했다. 이 블록을 캔 BTCC는 ‘뉴욕 합의’를 지지한다는 글자를 남겼다.
 - 한 줄 결론: 활성화는 확인했다. 확정 구간의 2,016블록이 하나도 빠짐없이 찬성했다. BTCC가 캤다는 것은 글자에 기댄 귀속이다.
@@ -1512,7 +1512,7 @@ https://btc.habitschool.kr/answers/
 
 ## 블록 버전 번호가 1,162가지인 이유: BIP 320과 버전 롤링
 
-- URL: https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/
+- URL: https://btc.habitnara.com/story/version-rolling-asicboost-bip320/
 - 확인됨 · 2018년 3월~2026년 12월 · 블록 513,424~980,555
 - 알려진 주장: 요즘 블록 헤더의 버전 번호는 규칙을 바꾸자는 신호가 아니다. 채굴기가 해시를 더 많이 시도하려고 바꿔 대는 값이다.
 - 한 줄 결론: 사실이다. 최근 2,016블록의 헤더에는 서로 다른 버전 값이 1,162가지 있고, 95.3%가 BIP 320이 신호와 상관없이 쓰라고 떼어 둔 13~28번 비트를 켰다. 이 비트를 쓴 첫 블록은 2018년 3월 14일의 513,424다. 그 전에 이 자리를 쓴 것은 Bitcoin Classic의 신호 하나뿐이다. 채굴기가 왜 이 비트를 바꾸는지는 BIP 320의 설명에 기댄다.
@@ -1552,7 +1552,7 @@ https://btc.habitschool.kr/answers/
 
 ## 쿼드리가CX 콜드월렛의 진실: 제럴드 코튼과 사라진 비트코인
 
-- URL: https://btc.habitschool.kr/story/quadrigacx-gerald-cotten-cold-wallet/
+- URL: https://btc.habitnara.com/story/quadrigacx-gerald-cotten-cold-wallet/
 - 일부 확인 · 2019년 2월 6일 · 2022년 12월 16일 · 블록 561,843~561,847 · 767,720~767,723
 - 알려진 주장: 쿼드리가CX 대표 제럴드 코튼이 2018년 12월 갑자기 죽으면서, 그만 열 수 있던 콜드월렛에 고객의 비트코인이 영원히 잠겼다.
 - 한 줄 결론: 사실이 아니다. 감사인이 콜드월렛이라고 지목한 주소들은 2018년 4월 이후 거의 비어 있었다. 코튼이 죽은 뒤인 2019년 2월 6일 거래소가 이 주소들에 104.335 BTC를 보냈는데, 그 돈은 2022년 12월 16~17일 거래 다섯 개로 모두 빠져나갔다. 직접 검증한 서명 52개가 모두 맞다. 열쇠는 누군가 갖고 있었다. 온타리오 증권위원회는 부족분 대부분이 잃어버린 열쇠가 아니라 코튼의 사기와 거래 손실 때문이라고 결론 냈다.
@@ -1598,7 +1598,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 세 번째 반감기(2020)와 뉴욕타임스 헤드라인의 진실
 
-- URL: https://btc.habitschool.kr/story/third-bitcoin-halving-2020-nyt-headline/
+- URL: https://btc.habitnara.com/story/third-bitcoin-halving-2020-nyt-headline/
 - 일부 확인 · 2020년 5월 11일 · 블록 629,999 · 630,000
 - 알려진 주장: 2020년 5월 세 번째 반감기 블록에 연준의 2조 3천억 달러 구제책을 다룬 뉴욕타임스 제목이 새겨졌다. 제네시스 블록의 더타임스 헤드라인을 따라 한 것이다.
 - 한 줄 결론: 헤드라인은 진짜다. 다만 반감기 블록이 아니라 그 바로 앞 블록에 있다.
@@ -1638,7 +1638,7 @@ https://btc.habitschool.kr/answers/
 
 ## 2020년 트위터 해킹 비트코인 사기: 얼마를 벌고 어디로 갔나
 
-- URL: https://btc.habitschool.kr/story/twitter-hack-2020-bitcoin-scam/
+- URL: https://btc.habitnara.com/story/twitter-hack-2020-bitcoin-scam/
 - 일부 확인 · 2020년 7월 15일 · 블록 639,402~639,559
 - 알려진 주장: 2020년 7월 15일 유명인들의 트위터 계정을 해킹한 사기꾼들은 ‘보내면 두 배로 돌려준다’는 글로 비트코인을 모았고, 모은 돈을 곧바로 빼냈다.
 - 한 줄 결론: 대체로 맞다. 글에 실린 주소 bc1qxy2k…는 2020년 7월 15일 19:04 UTC에 처음 돈을 받았고, 다음 날 19:11까지 거래 366개로 12.86465629 BTC를 받았다. 첫 출금은 첫 입금 1시간 58분 뒤였고, 7월 16일 밤까지 그중 12.86014652 BTC가 빠져나갔다. 처음 다섯 번은 1, 1, 2, 1, 0.8 BTC처럼 딱 떨어지는 금액을 한 주소로 보냈다. 그 글이 해킹으로 올라왔다는 것과 누가 했는지는 체인 밖 기록이다.
@@ -1683,7 +1683,7 @@ https://btc.habitschool.kr/answers/
 
 ## 실크로드 비트코인 69,370개 압수: 8년간의 이동 경로
 
-- URL: https://btc.habitschool.kr/story/silk-road-69370-btc-seized/
+- URL: https://btc.habitnara.com/story/silk-road-69370-btc-seized/
 - 일부 확인 · 2020년 11월 3일 · 블록 655,283
 - 알려진 주장: 2020년 11월 미국 정부가 해커 ‘개인 X’에게서 비트코인 69,370개를 압수했다. 이 해커는 2012년 마약 장터 실크로드를 해킹해 7만 개 넘게 빼돌렸다.
 - 한 줄 결론: 돈의 길은 체인 그대로다. 2012년 5월 6일 거래 54건이 주소 두 곳에 70,411.46 BTC를 보냈고, 그 대부분이 2013년 한 주소로 모였다가 2020년 11월 3일 69,370.22491543 BTC가 새 주소로 옮겨졌다. 다만 그 돈이 실크로드의 것이었고, 해킹으로 빼돌렸고, 새 주소가 정부 것이라는 말은 법원 기록에 기댄다.
@@ -1730,7 +1730,7 @@ https://btc.habitschool.kr/answers/
 
 ## 루비안 12만 7천 BTC 사건과 천즈: 코인은 누가 가져갔나
 
-- URL: https://btc.habitschool.kr/story/lubian-127000-btc-chen-zhi/
+- URL: https://btc.habitnara.com/story/lubian-127000-btc-chen-zhi/
 - 논쟁 중 · 2020년 12월 28일 · 2024년 7월 · 블록 663,400~663,411 · 850,818 · 853,908
 - 알려진 주장: 2020년 12월 중국 채굴풀 루비안의 비트코인 12만 7천여 개는 해커가 훔쳐 갔다.
 - 한 줄 결론: 논쟁 중이다. 체인은 2020년 12월 28일 19:40~21:26 UTC 두 시간이 안 되는 동안 거래 376개가 주소 25개에서 127,270.07 BTC를 빼 새 주소 374개로 옮긴 것을 보여 준다. 이 25개는 미국 법무부 몰수 소장에 적힌 주소 그대로다. 그런데 ‘LB’라고 밝힌 쪽도 2024년 7월 같은 주소들의 키로 ‘자산을 구해 주고 있는 화이트해커’에게 연락을 청하는 글을 370번 보냈다. 누가 가져갔는지는 체인 밖 이야기다. 미국은 천즈의 범죄 수익이라며 정부가 보관하고 있다고 하고, 중국 기관은 미국이 해킹했다고 주장한다.
@@ -1777,7 +1777,7 @@ https://btc.habitschool.kr/answers/
 
 ## 블록 666,666의 성경 구절: 누가 로마서 12장 21절을 새겼나
 
-- URL: https://btc.habitschool.kr/story/bitcoin-block-666666-bible-verse/
+- URL: https://btc.habitnara.com/story/bitcoin-block-666666-bible-verse/
 - 일부 확인 · 2021년 1월 18일 · 블록 666,666
 - 알려진 주장: 비트코인 블록 666,666에 로마서 12장 21절이 새겨져 있다. 누군가 이 블록을 노리고 수수료를 몇 배나 냈다.
 - 한 줄 결론: 구절은 있다. 블록 666,666의 세 번째 거래가 OP_RETURN 출력에 70바이트로 적었다. 이 거래는 1 vB에 597사토시를 냈다. 이 블록 거래들의 가운데 값인 42의 14배쯤이다. 하지만 누가 보냈는지, 정말 이 높이를 노렸는지는 체인에 없다.
@@ -1819,7 +1819,7 @@ https://btc.habitschool.kr/answers/
 
 ## FBI는 콜로니얼 파이프라인 몸값을 어떻게 되찾았나
 
-- URL: https://btc.habitschool.kr/story/colonial-pipeline-ransom-fbi/
+- URL: https://btc.habitnara.com/story/colonial-pipeline-ransom-fbi/
 - 일부 확인 · 2021년 5월 8일~6월 7일 · 블록 682,603~686,684
 - 알려진 주장: 미국 송유관을 멈춘 해커들에게 간 비트코인 몸값을 FBI가 한 달 만에 되찾았다.
 - 한 줄 결론: 대부분 맞다. 75 BTC쯤 되는 몸값 가운데 63.7 BTC가 2021년 6월 7일 압수됐다. 체인에 남은 것은 해킹이 아니라 맞는 열쇠로 한 평범한 서명이다. FBI가 그 열쇠를 어떻게 얻었는지는 공개되지 않았다.
@@ -1860,7 +1860,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 블록은 정말 10분마다 나올까: 간격 77만 개
 
-- URL: https://btc.habitschool.kr/story/bitcoin-block-time-10-minutes/
+- URL: https://btc.habitnara.com/story/bitcoin-block-time-10-minutes/
 - 확인됨 · 2009년~현재 · 블록 0~980,555
 - 알려진 주장: 비트코인 블록은 10분에 하나꼴로 나오지만, 실제 간격은 들쭉날쭉하다.
 - 한 줄 결론: 사실이다. 블록 210,000 뒤의 간격 77만여 개를 재면 평균은 9분 35초다. 하지만 9~11분 사이에 든 간격은 7.5%뿐이다. 10%는 1분도 안 돼 나왔고, 35%는 10분을 넘겼다.
@@ -1898,7 +1898,7 @@ https://btc.habitschool.kr/answers/
 
 ## 중국 채굴 금지와 비트코인 난이도 역대 최대 하락(2021)
 
-- URL: https://btc.habitschool.kr/story/china-mining-ban-difficulty-drop-2021/
+- URL: https://btc.habitnara.com/story/china-mining-ban-difficulty-drop-2021/
 - 일부 확인 · 2021년 7월 3일 · 블록 689,472
 - 알려진 주장: 2021년 여름 중국이 채굴을 막은 뒤, 비트코인 난이도가 한 번에 28% 가까이 떨어졌다. 역대 가장 큰 하락이다.
 - 한 줄 결론: 숫자는 사실이다. 블록 689,472에서 난이도가 27.94% 내려갔고, 지금까지 조정 486번 가운데 가장 크게 떨어졌다. 바로 앞 블록 2,016개가 14일이 아니라 19.43일 걸렸기 때문이다. 채굴자가 빠져나간 까닭이 중국의 단속이라는 것은 체인 밖 기록이다.
@@ -1937,7 +1937,7 @@ https://btc.habitschool.kr/answers/
 
 ## 탭루트 활성화: 블록 709,632와 채굴자 98.4% 찬성
 
-- URL: https://btc.habitschool.kr/story/taproot-activation-2021/
+- URL: https://btc.habitnara.com/story/taproot-activation-2021/
 - 확인됨 · 2021년 11월 14일 · 블록 709,632
 - 알려진 주장: 2021년 11월 14일 블록 709,632부터 탭루트(Taproot) 규칙이 적용됐다. 채굴자 90% 이상이 찬성 신호를 보낸 결과다.
 - 한 줄 결론: 사실이다. 투표 2,016블록을 직접 세니 1,983블록(98.4%)이 찬성했다. 나중에 양자 논란에서 다시 등장하는 규칙이다.
@@ -1971,7 +1971,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트파이넥스 해킹 비트코인 9만 4천 개, 정말 돌려줬나
 
-- URL: https://btc.habitschool.kr/story/bitfinex-hack-bitcoin-returned/
+- URL: https://btc.habitnara.com/story/bitfinex-hack-bitcoin-returned/
 - 일부 확인 · 2022년 2월 1일 · 블록 721,283~721,296
 - 알려진 주장: 2016년 비트파이넥스에서 털린 비트코인은 2022년 미국 정부가 되찾아 비트파이넥스에 돌려줬다.
 - 한 줄 결론: 절반만 맞다. 2022년 2월 1일 거래 23개가 94,643.29837084 BTC를 한 주소로 옮겼고, 이 금액은 미국 법무부가 법원에 낸 압수액과 소수점 여덟째 자리까지 같다. 그 주소에서는 지금까지 한 푼도 나가지 않았다. 보도에 따르면 법원은 2025년 비트파이넥스에 대한 배상액을 0달러로 정하고 권리 다툼은 별도 절차로 넘겼다. 돌려줬다는 것은 아직 사실이 아니다.
@@ -2013,7 +2013,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 역사상 가장 작은 블록 해시: 블록 756,951
 
-- URL: https://btc.habitschool.kr/story/lowest-bitcoin-block-hash/
+- URL: https://btc.habitnara.com/story/lowest-bitcoin-block-hash/
 - 확인됨 · 2022년 10월 4일 · 블록 756,951
 - 알려진 주장: 2022년 10월에 나온 블록 756,951은 해시가 역사상 가장 작다. 그러니 비트코인에서 가장 어렵게 캔 블록이다.
 - 한 줄 결론: 반만 맞다. 해시는 지금까지 나온 블록 980,556개 가운데 가장 작고, 앞에 0이 97비트 붙어 있다. 하지만 그때 규칙이 요구한 것은 76비트였고, 앞뒤 블록과 난이도가 같았다. 나머지 21비트는 운이다. 비트코인은 해시가 얼마나 작은지가 아니라 목표값만큼의 일로 블록의 무게를 센다. 가장 어려운 목표값은 블록 921,312의 것으로, 756,951보다 4.97배 어렵다.
@@ -2050,7 +2050,7 @@ https://btc.habitschool.kr/answers/
 
 ## 엘살바도르는 정말 매일 1 비트코인을 사나: 체인과 IMF 비교
 
-- URL: https://btc.habitschool.kr/story/el-salvador-1-btc-a-day/
+- URL: https://btc.habitnara.com/story/el-salvador-1-btc-a-day/
 - 논쟁 중 · 2022년 11월~ · 블록 912,321 · 980,053~980,468
 - 알려진 주장: 엘살바도르 정부는 2022년 11월부터 매일 비트코인 1개씩을 사서 모으고 있다.
 - 한 줄 결론: 논쟁 중이다. 정부 주소에 매일 정확히 1 BTC가 들어오는 것은 체인에 그대로 보인다. 2026년 12월 13~16일에도 하루 한 번씩 들어왔다. 하지만 체인은 그 돈이 새로 산 것인지, 정부의 다른 지갑이나 기부자에게서 온 것인지 말하지 않는다. IMF는 2025년 보고서에서 늘어난 보유량이 정부 지갑을 모은 결과라고 했고, 2026년에는 2025년 6월 이후 늘어난 몫이 공공 자금이 아닌 기부에서 왔다고 했다. 대통령은 매일 산다고 말해 왔다.
@@ -2095,7 +2095,7 @@ https://btc.habitschool.kr/answers/
 
 ## 첫 오디널스 인스크립션: 인스크립션 0번 그림을 블록에서 꺼내기
 
-- URL: https://btc.habitschool.kr/story/first-ordinals-inscription/
+- URL: https://btc.habitnara.com/story/first-ordinals-inscription/
 - 일부 확인 · 2022년 12월 14일 · 블록 767,430
 - 알려진 주장: 2022년 12월 14일 케이시 로다머(Casey Rodarmor)가 첫 ‘인스크립션’을 새겼다. 비트코인 위 이미지 열풍의 시작이다.
 - 한 줄 결론: 그림이 그날 블록에 들어간 것은 확인했다. ‘첫 번째’와 ‘누가’는 본인 기록에 기댄다.
@@ -2132,7 +2132,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인에서 가장 큰 블록: 블록 774,628과 4MB 그림
 
-- URL: https://btc.habitschool.kr/story/largest-bitcoin-block-774628/
+- URL: https://btc.habitnara.com/story/largest-bitcoin-block-774628/
 - 일부 확인 · 2023년 2월 1일 · 블록 774,628
 - 알려진 주장: 2023년 2월 1일 블록 774,628은 약 4MB로 비트코인 역사상 가장 큰 블록이다. 그 안의 그림 한 장이 블록을 거의 다 채웠다.
 - 한 줄 결론: 크기와 그림은 체인 그대로다. 3,955,272바이트 가운데 거래 하나가 99.57%를 차지하고, 그 속에 JPEG 그림이 들어 있다. ‘역대 가장 큰’은 모든 블록을 재 본 기록에 기댄다. 다만 규칙상 이보다 45KB 넘게 큰 블록은 나올 수 없다.
@@ -2175,7 +2175,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 수수료 83 BTC 사건: 정말 실수였을까
 
-- URL: https://btc.habitschool.kr/story/83-btc-transaction-fee/
+- URL: https://btc.habitnara.com/story/83-btc-transaction-fee/
 - 일부 확인 · 2023년 11월 23일 · 블록 818,087
 - 알려진 주장: 2023년 11월 23일 누군가 실수로 83.65 BTC(약 310만 달러)를 수수료로 냈다. 역사상 가장 큰 수수료다.
 - 한 줄 결론: 83.65 BTC를 수수료로 낸 것은 사실이다. 다만 체인에 남은 모습은 손가락 실수가 아니다. 받은 주소는 한 달여 동안 동전을 47번 쓸어 담았고, 매번 25%, 40%, 60%처럼 딱 떨어지는 비율을 수수료로 냈다. BTC 개수로는 2016년의 291 BTC가 더 크다.
@@ -2222,7 +2222,7 @@ https://btc.habitschool.kr/answers/
 
 ## 사토시 주소로 26.9 BTC를 보낸 사람은 누구인가
 
-- URL: https://btc.habitschool.kr/story/26-btc-sent-to-satoshi-genesis-address/
+- URL: https://btc.habitnara.com/story/26-btc-sent-to-satoshi-genesis-address/
 - 일부 확인 · 2024년 1월 5일 · 블록 824,513
 - 알려진 주장: 2024년 1월 누군가 비트코인 첫 블록의 주소로 26.9 BTC를 보냈다. 사토시가 돌아왔다는 신호다.
 - 한 줄 결론: 송금은 사실이고 해석은 틀렸다. 거래 하나가 2024년 1월 5일 26.91679286 BTC를 첫 블록의 주소로 보냈다. 하지만 돈을 받는 데에는 열쇠가 필요 없다. 이 주소가 서명한 적은 한 번도 없다.
@@ -2264,7 +2264,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 네 번째 반감기(2024): 보상보다 12배 큰 수수료
 
-- URL: https://btc.habitschool.kr/story/fourth-bitcoin-halving-2024/
+- URL: https://btc.habitnara.com/story/fourth-bitcoin-halving-2024/
 - 일부 확인 · 2024년 4월 20일 · 블록 840,000
 - 알려진 주장: 2024년 4월 20일 블록 840,000에서 보상이 3.125 BTC로 줄었다. 같은 블록에서 룬(Runes)이 시작돼, 이 블록의 수수료는 보상의 12배가 넘었다.
 - 한 줄 결론: 반감과 큰 수수료는 확인했다. 이 블록 거래 셋 가운데 둘이 룬이었다.
@@ -2306,7 +2306,7 @@ https://btc.habitschool.kr/answers/
 
 ## DMM 비트코인 해킹: 4,502.9 BTC는 어떻게 빠져나갔나
 
-- URL: https://btc.habitschool.kr/story/dmm-bitcoin-hack-4502-btc/
+- URL: https://btc.habitnara.com/story/dmm-bitcoin-hack-4502-btc/
 - 일부 확인 · 2024년 5월 31일 · 블록 845,859
 - 알려진 주장: 2024년 5월 31일 일본 거래소 DMM 비트코인에서 4,502.9 BTC가 도난당했다.
 - 한 줄 결론: 맞다. 블록 845,859의 거래 하나가 4,502.9 BTC를 낯선 주소로 보냈다. 서명은 위조가 아니라, 열쇠 세 개 가운데 두 개로 한 맞는 서명이다. 돈이 간 주소는 이 지갑이 이틀 전 돈을 보냈던 다른 주소와 앞 다섯 글자, 뒤 두 글자가 같다. 누가 어떻게 했는지는 경찰의 발표에 있다.
@@ -2350,7 +2350,7 @@ https://btc.habitschool.kr/answers/
 
 ## 독일이 판 비트코인 5만 개: 작센주와 movie2k
 
-- URL: https://btc.habitschool.kr/story/germany-saxony-sold-50000-bitcoin/
+- URL: https://btc.habitnara.com/story/germany-saxony-sold-50000-bitcoin/
 - 일부 확인 · 2024년 1월 16일~7월 12일 · 블록 826,029~851,868
 - 알려진 주장: 2024년 여름 독일이 압수한 비트코인 약 5만 개를 몇 주 만에 모두 팔았다.
 - 한 줄 결론: 맞다. 다만 판 곳은 독일 연방정부가 아니라 작센주 검찰이다. 1월 16일 모인 49,858.88 BTC가 6월 19일부터 나가기 시작해 7월 12일 0이 됐다. 팔아서 번 돈이 약 26억 4천만 유로라는 것은 검찰의 발표다.
@@ -2391,7 +2391,7 @@ https://btc.habitschool.kr/answers/
 
 ## 마운트곡스 상환, 어디까지 왔나: 남은 비트코인 확인
 
-- URL: https://btc.habitschool.kr/story/mt-gox-repayment-bitcoin-left/
+- URL: https://btc.habitnara.com/story/mt-gox-repayment-bitcoin-left/
 - 일부 확인 · 2024년 5월~2026년 6월 · 블록 845,446~952,072
 - 알려진 주장: 마운트곡스 관재인은 2024년, 남아 있던 비트코인 14만여 개를 채권자들에게 모두 돌려줬다.
 - 한 줄 결론: 절반만 맞다. 2024년 5월 28일 141,686.19845863 BTC가 한 주소로 모였고, 7월 16일 그중 48,641.24 BTC가 한 번에 다른 주소로 갔다. 그 뒤로도 여러 번 나갔다. 하지만 2024년 12월과 2026년 6월에 따로 떼어 둔 24,051.76 BTC와 10,306.35 BTC는 2026년 12월 18일까지 움직이지 않았다. 관재인은 2026년 10월 상환 기한을 2027년 10월 31일로 또 미뤘다. 받은 주소가 어느 거래소 것인지도 체인 밖 정보다.
@@ -2437,7 +2437,7 @@ https://btc.habitschool.kr/answers/
 
 ## 14년 잠자던 8만 BTC 고래 이동: 양자 컴퓨터 때문일까
 
-- URL: https://btc.habitschool.kr/story/80000-btc-whale-july-2025/
+- URL: https://btc.habitnara.com/story/80000-btc-whale-july-2025/
 - 일부 확인 · 2025년 7월 4일 · 블록 903,916~903,985
 - 알려진 주장: 2025년 7월 4일, 2011년부터 움직이지 않던 8만 BTC가 하루에 옮겨졌다. 양자 컴퓨터가 옛 지갑의 암호를 푼 것이라는 말이 돌았다.
 - 한 줄 결론: 이동은 사실이다. 그러나 이 지갑들은 옮기기 전까지 공개키를 드러낸 적이 없어, 양자 컴퓨터가 풀 재료가 없었다.
@@ -2479,7 +2479,7 @@ https://btc.habitschool.kr/answers/
 
 ## 광주지검 비트코인 320개는 어디로 갔다가 돌아왔나
 
-- URL: https://btc.habitschool.kr/story/gwangju-prosecutors-320-btc/
+- URL: https://btc.habitnara.com/story/gwangju-prosecutors-320-btc/
 - 일부 확인 · 2025년 8월 21일~2026년 2월 17일 · 블록 910,991~937,069
 - 알려진 주장: 광주지검이 압수해 둔 비트코인 320개가 피싱으로 사라졌다가, 반년 뒤 전부 돌아왔다.
 - 한 줄 결론: 맞다. 320.88 BTC가 2025년 8월 21일 한 번에 빠져나갔고, 2026년 2월 17일 밤 전부 돌아왔다. 그사이 180일 동안 돈은 한 주소에 그대로 있었다. 누가 훔쳤고 왜 돌려줬는지는 체인에 없다. 기사에는 주소가 나오지 않는다. 그래서 금액과 날짜, 시각을 맞춰 이 거래들을 찾았다.
@@ -2522,7 +2522,7 @@ https://btc.habitschool.kr/answers/
 
 ## 빗썸 비트코인 62만 개 오지급: 체인에는 무엇이 남았나
 
-- URL: https://btc.habitschool.kr/story/bithumb-620000-btc-error/
+- URL: https://btc.habitnara.com/story/bithumb-620000-btc-error/
 - 체인만으로 확인 불가 · 2026년 2월 6일 · 체인 밖 사건
 - 알려진 주장: 2026년 2월 6일 거래소 빗썸이 이용자 249명에게 비트코인 62만 개를 보냈다.
 - 한 줄 결론: 그 비트코인은 체인에 없었다. 직원이 단위를 ‘원’ 대신 ‘BTC’로 넣어, 회사 장부의 숫자만 62만 개 늘었다. 그날 저녁 7시부터 40분 동안 전 세계의 비트코인 거래를 다 더해도 87,100 BTC다. 다만 그 숫자를 본 이용자들이 1,788개를 팔았고, 그 손해는 진짜였다.
@@ -2562,7 +2562,7 @@ https://btc.habitschool.kr/answers/
 
 ## 양자 컴퓨터가 비트코인을 뚫으면: 어떤 주소가 먼저 위험한가
 
-- URL: https://btc.habitschool.kr/story/bitcoin-quantum-exposed-public-keys/
+- URL: https://btc.habitnara.com/story/bitcoin-quantum-exposed-public-keys/
 - 일부 확인 · 2009년~현재 · 블록 0~60,000과 전체
 - 알려진 주장: 사토시 시대 코인은 공개키가 체인에 그대로 적혀 있어, 강력한 양자 컴퓨터가 나오면 가장 먼저 위험하다.
 - 한 줄 결론: 초기 블록의 공개키가 드러나 있다는 것은 사실이다. 전체 규모는 세는 방법에 따라 달라지는 추정이다.
@@ -2602,7 +2602,7 @@ https://btc.habitschool.kr/answers/
 
 ## 구글 양자 컴퓨터가 비트코인을 9분 만에 푼다? 논문의 뜻
 
-- URL: https://btc.habitschool.kr/story/google-quantum-bitcoin-9-minutes/
+- URL: https://btc.habitnara.com/story/google-quantum-bitcoin-9-minutes/
 - 체인만으로 확인 불가 · 2026년 3월 30일 · 체인 밖 사건
 - 알려진 주장: 구글이 양자 컴퓨터로 비트코인 암호를 9분 만에 풀 수 있다고 밝혔다.
 - 한 줄 결론: ‘아직 없는 컴퓨터’가 만들어졌을 때의 추정이다. 논문도 그런 컴퓨터는 오늘 존재하지 않는다고 적는다.
@@ -2636,7 +2636,7 @@ https://btc.habitschool.kr/answers/
 
 ## 양자 컴퓨터가 15비트 암호를 풀었다? 1 BTC 상의 진짜 의미
 
-- URL: https://btc.habitschool.kr/story/quantum-computer-15-bit-key-prize/
+- URL: https://btc.habitnara.com/story/quantum-computer-15-bit-key-prize/
 - 논쟁 중 · 2026년 4월 24일 · 체인 밖 사건
 - 알려진 주장: 한 연구자가 공개된 양자 컴퓨터로 비트코인과 같은 종류의 15비트 암호를 풀어 1 BTC를 받았다.
 - 한 줄 결론: 상을 받은 것은 사실이다. 그러나 난수로도 거의 반은 성공하는 크기라, 양자 컴퓨터가 풀었다는 증거로는 약하다.
@@ -2674,7 +2674,7 @@ https://btc.habitschool.kr/answers/
 
 ## BIP-110 소프트포크 신호 집계: 55%가 필요했고 2.53%가 나왔다
 
-- URL: https://btc.habitschool.kr/story/bip-110-soft-fork-signal-2-53-percent/
+- URL: https://btc.habitnara.com/story/bip-110-soft-fork-signal-2-53-percent/
 - 확인됨 · 2025년 12월~2026년 8월 · 블록 927,360~963,647
 - 알려진 주장: 데이터를 줄이자는 소프트포크 BIP-110은 블록의 55%가 신호를 보내야 켜질 수 있었지만, 가장 많을 때도 2.53%에 그쳤고 체인은 그것 없이 이어졌다.
 - 한 줄 결론: 사실이다. 비트 4로 신호를 보낸 블록을 2,016블록 구간마다 직접 셌다. 가장 많은 구간이 51개, 2.53%였고, 기준은 1,109개(55%)다. 신호를 꼭 보내야 하는 구간이 시작된 블록 961,632부터 2,016블록 동안 신호를 보낸 블록은 하나도 없었다. 이 규칙을 지키는 노드들이 따로 갈라졌다가 멈췄다는 것은 보도에 기댄다.
@@ -2718,7 +2718,7 @@ https://btc.habitschool.kr/answers/
 
 ## 사토시 코인 동결 논쟁: 비트코인은 정말 얼리기로 했나
 
-- URL: https://btc.habitschool.kr/story/freeze-satoshi-coins-quantum/
+- URL: https://btc.habitnara.com/story/freeze-satoshi-coins-quantum/
 - 논쟁 중 · 2025년~현재 · 블록 978,540~980,555
 - 알려진 주장: 비트코인이 양자 컴퓨터에 대비해 사토시의 코인을 동결하기로 했다.
 - 한 줄 결론: 정해진 것은 없다. 제안은 모두 초안이고, 최근 2,016블록에서 업그레이드 찬성 투표도 보이지 않는다.
@@ -2758,7 +2758,7 @@ https://btc.habitschool.kr/answers/
 
 ## 2009년 비트코인이 17년 만에 움직였다: 사토시일까
 
-- URL: https://btc.habitschool.kr/story/2009-bitcoin-moved-2026/
+- URL: https://btc.habitnara.com/story/2009-bitcoin-moved-2026/
 - 일부 확인 · 2026년 12월 3일 · 블록 978,592
 - 알려진 주장: 2026년 12월, 2009년에 채굴된 블록 보상 수백 개가 17년 만에 처음 움직였다. 사토시의 코인이 깨어났다는 신호다.
 - 한 줄 결론: 움직인 것은 사실이다. 직접 읽은 세 거래는 2009~2010년 블록의 50 BTC 보상을 2026년 12월에 새 주소로 옮겼고, 서명 13개가 모두 맞다. 그 보상의 키를 가진 누군가가 서명했다는 뜻이다. 하지만 397개라는 수는 분석 회사가 센 것이고, 그 주인이 사토시인지는 체인이 말하지 않는다. 세 블록 가운데 둘은 사토시의 채굴 패턴 범위 밖이다.
@@ -2802,7 +2802,7 @@ https://btc.habitschool.kr/answers/
 
 ## 혼자 캔 비트코인 블록 980,373: 작은 채굴기가 3.14 BTC를 받기까지
 
-- URL: https://btc.habitschool.kr/story/solo-miner-block-980373/
+- URL: https://btc.habitnara.com/story/solo-miner-block-980373/
 - 일부 확인 · 2026년 12월 16일 · 블록 980,373
 - 알려진 주장: 2026년 12월 집에서 혼자 돌리던 작은 채굴기가 블록 하나를 캐서 보상 3.14 BTC를 다 받았다.
 - 한 줄 결론: 보상을 한 주소가 다 받은 것은 맞다. 블록 980,373의 3.13790601 BTC는 출력 하나로 갔고, 보상 거래에는 혼자 캐는 사람들이 쓰는 Public-Pool의 표시가 있다. 하지만 그 기계가 집에 있는 2.4 TH/s짜리 작은 채굴기였다는 것은 판매업체의 추정이다. 그런 기계 한 대라면 평균 7,600년쯤에 한 번 있을 일이다.
@@ -2842,7 +2842,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인 채굴 계산의 총량: 절반은 2025년 뒤에 쌓였다
 
-- URL: https://btc.habitschool.kr/story/bitcoin-total-chainwork-half-since-2025/
+- URL: https://btc.habitnara.com/story/bitcoin-total-chainwork-half-since-2025/
 - 확인됨 · 2009년 1월~2026년 12월 · 블록 0~980,555
 - 알려진 주장: 비트코인이 생긴 뒤 채굴자들이 한 계산 전체의 절반은 최근 2년도 안 되는 사이에 이뤄졌다.
 - 한 줄 결론: 사실이다. 블록 헤더 980,556개마다 그 블록을 찾는 데 드는 해시 수를 목표값으로 계산해 모두 더했다. 합은 약 1.09×10^29번이고, 그 절반은 2025년 2월 26일 블록 885,354 뒤에 쌓였다. 블록 966,143까지의 합은 비트코인 코어 코드에 적힌 값과 한 자리도 다르지 않다.
@@ -2883,7 +2883,7 @@ https://btc.habitschool.kr/answers/
 
 ## 비트코인은 2106년에 멈출까: 4바이트 시계의 끝
 
-- URL: https://btc.habitschool.kr/story/bitcoin-year-2106-problem/
+- URL: https://btc.habitnara.com/story/bitcoin-year-2106-problem/
 - 확인됨 · 2106년 2월 7일 · 블록 헤더의 시각 4바이트
 - 알려진 주장: 비트코인 블록의 시각 칸은 4바이트라서, 2106년 2월 7일이 지나면 더 적을 수 없다.
 - 한 줄 결론: 사실이다. 이 칸에 적을 수 있는 가장 늦은 때는 2106년 2월 7일 06:28:15 UTC다. 규칙을 바꾸지 않으면 그 무렵 체인은 새 블록을 만들지 못하고 멈춘다. 흔히 말하는 ‘2038년 문제’는 부호가 있는 4바이트의 한계라 여기에는 해당하지 않는다. 아직 79년이 남았다.

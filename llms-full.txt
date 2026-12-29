@@ -2,13 +2,13 @@
 
 > How many bitcoin does Satoshi have? Is the 21 million cap really kept? Can a quantum computer break Bitcoin? 72 common questions, each answered in a line from real blocks and transactions we recomputed.
 
-https://btc.habitschool.kr/answers/en.html
+https://btc.habitnara.com/answers/en.html
 
 Bitcoin Archaeology re-computes Bitcoin stories from the actual blocks and transactions. Not investment advice.
 
 ## Bitcoin genesis block: the Times headline, read from the raw bytes
 
-- URL: https://btc.habitschool.kr/story/genesis-block/en.html
+- URL: https://btc.habitnara.com/story/genesis-block/en.html
 - Confirmed · January 3, 2009 · Block 0
 - The claim: Bitcoin's first block was created on January 3, 2009, and it carries a front-page headline from the British newspaper The Times.
 - One-line conclusion: True. Both the sentence and the date are in the block. Why that sentence was chosen is not recorded.
@@ -44,7 +44,7 @@ Updated: 2026-12-18
 
 ## Is Bitcoin’s limit really 21 million? The exact maximum supply
 
-- URL: https://btc.habitschool.kr/story/21-million-bitcoin-limit/en.html
+- URL: https://btc.habitnara.com/story/21-million-bitcoin-limit/en.html
 - Partly confirmed · January 8, 2009 · Blocks 0-6,929,999
 - The claim: Exactly 21 million bitcoin will ever exist. The last bitcoin will be mined in 2140.
 - One-line conclusion: As an upper limit that can never be passed, 21 million is right. But adding the schedule all the way to the end gives 20,999,999.9769 BTC, 0.0231 BTC short of 21 million. Rewards that miners did not claim, and rewards that can no longer be spent, make the usable amount smaller still. 2140 is an estimate that assumes one block every 10 minutes on average.
@@ -88,7 +88,7 @@ Updated: 2026-12-25
 
 ## Bitcoin block 1: the nearly six-day gap after the genesis block
 
-- URL: https://btc.habitschool.kr/story/block-1-six-day-gap/en.html
+- URL: https://btc.habitnara.com/story/block-1-six-day-gap/en.html
 - Confirmed · January 9, 2009 · Block 1
 - The claim: The block after the genesis block did not appear until January 9, 2009, nearly six days later.
 - One-line conclusion: True. By header times, there is a gap of 5 days, 8 hours and 39 minutes. No one has established the reason.
@@ -121,7 +121,7 @@ Updated: 2026-12-18
 
 ## First Bitcoin transaction: Satoshi’s 10 BTC to Hal Finney, checked
 
-- URL: https://btc.habitschool.kr/story/first-bitcoin-transaction-hal-finney/en.html
+- URL: https://btc.habitnara.com/story/first-bitcoin-transaction-hal-finney/en.html
 - Partly confirmed · January 12, 2009 · Block 170
 - The claim: The first Bitcoin transaction between people was Satoshi Nakamoto sending 10 BTC to Hal Finney.
 - One-line conclusion: We confirmed it is the first transfer. The names of the sender and receiver rest on testimony.
@@ -158,7 +158,7 @@ Updated: 2026-12-18
 
 ## Bitcoin's first fee: 1 BTC in block 2,817 of 2009
 
-- URL: https://btc.habitschool.kr/story/first-bitcoin-transaction-fee-block-2817/en.html
+- URL: https://btc.habitnara.com/story/first-bitcoin-transaction-fee-block-2817/en.html
 - Confirmed · February 3, 2009 · Block 2,817
 - The claim: The first bitcoin transaction to pay a fee is in block 2,817 of February 2009, and the fee was 1 BTC.
 - One-line conclusion: True. All 44 transactions in blocks 1 to 2,816 pay no fee. In block 2,817 three transactions are the first to pay fees, of 1 BTC, 1 BTC and 0.01 BTC, and the coinbase of that block takes 50 BTC plus these 2.01 BTC. In all of 2009 only 10 transactions pay a fee.
@@ -198,7 +198,7 @@ Updated: 2026-12-26
 
 ## Martti Malmi’s 5,050 BTC: the first sale of bitcoin for dollars
 
-- URL: https://btc.habitschool.kr/story/martti-malmi-5050-btc-first-sale/en.html
+- URL: https://btc.habitnara.com/story/martti-malmi-5050-btc-first-sale/en.html
 - Partly confirmed · October 12, 2009 · Block 24,835
 - The claim: In October 2009 Martti Malmi sold 5,050 bitcoins for $5.02. It was the first time bitcoin was exchanged for dollars.
 - One-line conclusion: The transaction is on the chain. On October 12, 2009, 5,050 BTC went to one address in one go, and in the three days around it this is the only transaction that is not a reward. But dollars are not written on the chain. That the buyer was NewLibertyStandard and the price was $5.02 rests on Malmi’s account.
@@ -240,7 +240,7 @@ Updated: 2026-12-26
 
 ## First Bitcoin difficulty adjustment: block 32,256, checked
 
-- URL: https://btc.habitschool.kr/story/first-difficulty-adjustment/en.html
+- URL: https://btc.habitnara.com/story/first-difficulty-adjustment/en.html
 - Confirmed · December 30, 2009 · Block 32,256
 - The claim: Bitcoin's difficulty changed for the first time on December 30, 2009, at block 32,256.
 - One-line conclusion: True. We also confirmed that the difficulty values of all 32,256 blocks before it are identical.
@@ -269,7 +269,7 @@ Updated: 2026-12-18
 
 ## Bitcoin Pizza Day: were 10,000 BTC really paid for two pizzas?
 
-- URL: https://btc.habitschool.kr/story/bitcoin-pizza-day-10000-btc/en.html
+- URL: https://btc.habitnara.com/story/bitcoin-pizza-day-10000-btc/en.html
 - Partly confirmed · May 22, 2010 · Block 57,043
 - The claim: Laszlo Hanyecz paid 10,000 BTC for two pizzas on May 22, 2010. This is the origin of “Bitcoin Pizza Day”.
 - One-line conclusion: We confirmed that 10,000 BTC moved that day. That it was the price of pizza comes from a forum post.
@@ -308,7 +308,7 @@ Updated: 2026-12-18
 
 ## The only time Bitcoin difficulty hit the 4x cap: July 2010
 
-- URL: https://btc.habitschool.kr/story/difficulty-4x-cap-july-2010/en.html
+- URL: https://btc.habitnara.com/story/difficulty-4x-cap-july-2010/en.html
 - Partly confirmed · July 16, 2010 · Block 68,544
 - The claim: In July 2010, after Slashdot covered Bitcoin, miners rushed in and difficulty jumped fourfold in one step.
 - One-line conclusion: Difficulty did rise exactly fourfold. But by the formula it should have risen 4.18 times, because the previous 2,016 blocks came in just 3.35 days. The rule lets difficulty rise at most fourfold in one step, and this is the only time in history the cap was hit. That the Slashdot story set it off is an off-chain record.
@@ -347,7 +347,7 @@ Updated: 2026-12-18
 
 ## The 184 billion bitcoin bug: the 2010 value overflow incident
 
-- URL: https://btc.habitschool.kr/story/184-billion-bitcoin-overflow-bug/en.html
+- URL: https://btc.habitnara.com/story/184-billion-bitcoin-overflow-bug/en.html
 - Not provable from the chain alone · August 15, 2010 · Block 74,638
 - The claim: On August 15, 2010, a transaction exploiting a bug created more than 184.4 billion BTC. Within hours, patched software and a new chain wiped it out.
 - One-line conclusion: The block in question is not in today's chain. What remains are records from the time and a gap of nearly 7 hours that opened in the chain that day.
@@ -387,7 +387,7 @@ Updated: 2026-12-18
 
 ## Bitcoin’s duplicate transactions: identical txids and BIP30
 
-- URL: https://btc.habitschool.kr/story/duplicate-coinbase-bip30/en.html
+- URL: https://btc.habitnara.com/story/duplicate-coinbase-bip30/en.html
 - Confirmed · November 14, 2010 · Blocks 91,812 · 91,842
 - The claim: On November 14, 2010, coinbase transactions with the very same txid went into two different blocks (91,812 and 91,842).
 - One-line conclusion: True. And it was not once but two pairs.
@@ -421,7 +421,7 @@ Updated: 2026-12-18
 
 ## Who owns the 80,000 BTC at 1Feex? The Mt. Gox theft claim
 
-- URL: https://btc.habitschool.kr/story/1feex-mt-gox-79957-btc/en.html
+- URL: https://btc.habitnara.com/story/1feex-mt-gox-79957-btc/en.html
 - Disputed · March 1, 2011 · Block 111,194
 - The claim: The roughly 80,000 BTC that has sat untouched for 15 years at the address starting 1Feex was stolen from the Mt. Gox exchange in 2011.
 - One-line conclusion: Here is what the chain shows. On March 1, 2011 one transaction gathered 79,956.55 BTC from 27 addresses and sent 79,956 BTC to this address, and not one coin has left since. All 27 signatures are valid, so the sender held all 27 keys. That the money was Mt. Gox’s and that it was stolen is the word of a security researcher and the exchange’s former head. Craig Wright’s side said it bought the coins and sued, then withdrew in 2024. Who owns them, the chain does not say.
@@ -465,7 +465,7 @@ Updated: 2026-12-25
 
 ## Did Satoshi leave because of WikiLeaks? Checking the dates
 
-- URL: https://btc.habitschool.kr/story/satoshi-wikileaks-disappearance/en.html
+- URL: https://btc.habitnara.com/story/satoshi-wikileaks-disappearance/en.html
 - Partly confirmed · June 14, 2011 · Block 130,863
 - The claim: When WikiLeaks began taking Bitcoin donations, Satoshi grew worried and disappeared.
 - One-line conclusion: The order does not fit. Satoshi’s posts worrying about WikiLeaks date from December 2010, and Satoshi’s last forum post was on December 12. The first money reached the WikiLeaks donation address in block 130,863 on June 14, 2011, 184 days later. In between, in April 2011, Satoshi sent an email about having moved on to other work. The WikiLeaks news may have added to Satoshi’s worries, but the claim that Satoshi left because donations began does not match the dates.
@@ -506,7 +506,7 @@ Updated: 2026-12-18
 
 ## Bitcoin Eater address: why coins sent there are gone
 
-- URL: https://btc.habitschool.kr/story/bitcoin-eater-address/en.html
+- URL: https://btc.habitnara.com/story/bitcoin-eater-address/en.html
 - Partly confirmed · June 21, 2011 · Block 132,184
 - The claim: Bitcoin sent to 1BitcoinEaterAddressDontSend… can never be taken out by anyone. It is gone forever.
 - One-line conclusion: Practically true. The address was not made from a key: someone chose readable text and only fixed the checksum in the last six characters. Finding a public key that matches its hash160 takes about 2¹⁶⁰ tries. Since June 2011, 13.42 BTC has come in over 5,929 payments, and none has gone out. But “nobody has the key” rests on hashes being impossible to reverse, and the totals in and out come from explorer records.
@@ -547,7 +547,7 @@ Updated: 2026-12-26
 
 ## Eligius split a block reward 919 ways in one coinbase: block 133,471 checked
 
-- URL: https://btc.habitschool.kr/story/eligius-coinbase-919-outputs/en.html
+- URL: https://btc.habitnara.com/story/eligius-coinbase-919-outputs/en.html
 - Confirmed · June 27, 2011 · Block 133,471
 - The claim: In 2011 the mining pool Eligius paid its miners their shares straight from the coinbase transaction when it found a block. One coinbase split into hundreds of outputs.
 - One-line conclusion: True. The coinbase of block 133,471 says Eligius and has 919 outputs. Their sum matches the 50 BTC reward plus the fees of the block to the last satoshi. We opened all 1,200 blocks of that week, and every coinbase not marked Eligius had exactly one output. That each output is one miner’s share rests on the pool’s own description.
@@ -587,7 +587,7 @@ Updated: 2026-12-26
 
 ## Tribute in the blockchain: Len Sassaman’s portrait in Bitcoin
 
-- URL: https://btc.habitschool.kr/story/len-sassaman-tribute-blockchain/en.html
+- URL: https://btc.habitnara.com/story/len-sassaman-tribute-blockchain/en.html
 - Confirmed · July 30, 2011 · Block 138,725
 - The claim: In 2011, a text and a portrait in memory of a cryptographer who had died were written into the address fields of a Bitcoin transaction.
 - One-line conclusion: True. Of the 78 outputs of one transaction, 76 hold 20 characters each where an address hash should go. Read in order, they give a text in memory of the cryptographer Len Sassaman and a portrait drawn in characters. The 0.76 BTC locked in these places cannot be spent.
@@ -626,7 +626,7 @@ Updated: 2026-12-25
 
 ## Mt. Gox’s 2,609 BTC mistake: bitcoin nobody can ever spend
 
-- URL: https://btc.habitschool.kr/story/mt-gox-2609-btc-burned/en.html
+- URL: https://btc.habitnara.com/story/mt-gox-2609-btc-burned/en.html
 - Confirmed · October 28, 2011 · Block 150,951
 - The claim: In 2011, a software mistake at Mt. Gox sent 2,609 BTC somewhere nobody can ever spend it.
 - One-line conclusion: True. In block 150,951, 23 transactions each locked one output with the script 76a90088ac, 2,609.36304319 BTC in total. The script compares a public key hash (always 20 bytes) with an empty value, so no key can ever pass it. By the rules, these coins can never move. That Mt. Gox made these transactions and that its head admitted the mistake are records from outside the chain.
@@ -666,7 +666,7 @@ Updated: 2026-12-18
 
 ## The largest bitcoin transaction? 550,000 BTC moved in 2011
 
-- URL: https://btc.habitschool.kr/story/largest-bitcoin-transaction-550000-btc/en.html
+- URL: https://btc.habitnara.com/story/largest-bitcoin-transaction-550000-btc/en.html
 - Partly confirmed · November 16, 2011 · Block 153,509
 - The claim: On November 16, 2011, a single transaction moved 500,000 BTC. It is the largest transaction by amount in Bitcoin’s history.
 - One-line conclusion: The transaction is real. Transaction 29a3efd3… in block 153,509 gathered 11 inputs of exactly 50,000 BTC each, 550,000 BTC in all, and split them into 500,000 BTC and 50,000 BTC. Reports say 500,000 or 550,000 depending on whether they counted the largest output or the total. But calling it the largest ever would mean counting every transaction, and we did not do that this time. Mt. Gox’s 442,000 BTC transaction of June that year comes next in size.
@@ -708,7 +708,7 @@ Updated: 2026-12-18
 
 ## Why Bitcoin block timestamps can go backwards
 
-- URL: https://btc.habitschool.kr/story/block-timestamps-out-of-order/en.html
+- URL: https://btc.habitnara.com/story/block-timestamps-out-of-order/en.html
 - Confirmed · December 5, 2011 · Blocks 156,113-156,114
 - The claim: A blockchain is stacked in time order. So the time written in a block is always later than the block before it.
 - One-line conclusion: Not true. Block 156,114 is stamped 1 hour 58 minutes 45 seconds earlier than the block right before it, 156,113. So far 16,451 blocks (1.68%) carry an earlier time than their predecessor. The rule accepts a block time as long as it is later than the median of the previous 11 blocks and not more than 2 hours ahead of the receiving node’s clock. The order of blocks is set by the previous block’s hash, not by time.
@@ -746,7 +746,7 @@ Updated: 2026-12-18
 
 ## P2SH exception block 170,060: the block Bitcoin Core does not check
 
-- URL: https://btc.habitschool.kr/story/p2sh-bip16-exception-block-170060/en.html
+- URL: https://btc.habitnara.com/story/p2sh-bip16-exception-block-170060/en.html
 - Confirmed · March 7 - April 1, 2012 · Blocks 170,060 · 173,805
 - The claim: Bitcoin Core still accepts, as an exception, one block from 2012 that broke the P2SH rule.
 - One-line conclusion: True. One transaction in block 170,060 spent a P2SH output without a signature. It passes under the old rules but fails under the P2SH rule. The rule counted from 00:00 UTC on April 1, 2012, and this block came out more than three weeks earlier. Bitcoin Core writes this block’s hash into its code and skips the P2SH check for this block alone.
@@ -787,7 +787,7 @@ Updated: 2026-12-26
 
 ## Was Satoshi Dice half of all bitcoin transactions? The share counted in 211 sampled blocks
 
-- URL: https://btc.habitschool.kr/story/satoshi-dice-half-of-bitcoin-transactions/en.html
+- URL: https://btc.habitnara.com/story/satoshi-dice-half-of-bitcoin-transactions/en.html
 - Partly confirmed · April 2012 to January 2014 · Blocks 175,000-280,000 (every 500th)
 - The claim: In 2012 and 2013, more than half of all bitcoin transactions went to or from the dice gambling site Satoshi Dice.
 - One-line conclusion: True in the sample. We opened every 500th block from 175,000 to 280,000, 211 blocks, and counted the transactions that pay to an address starting with 1dice or spend from one. In the 124 blocks from May 2012 to June 2013 it was 18,745 of 32,327 transactions, 58.0%. But we did not count every block, and that the 1dice addresses belong to the site rests on the site and the press.
@@ -831,7 +831,7 @@ Updated: 2026-12-26
 
 ## First Bitcoin halving: November 28, 2012, block 210,000
 
-- URL: https://btc.habitschool.kr/story/first-bitcoin-halving-2012/en.html
+- URL: https://btc.habitnara.com/story/first-bitcoin-halving-2012/en.html
 - Confirmed · November 28, 2012 · Block 210,000
 - The claim: On November 28, 2012, at block 210,000, the mining reward dropped for the first time, from 50 BTC to 25 BTC.
 - One-line conclusion: True. The block just before received over 50 BTC; this block received 38.56 BTC.
@@ -865,7 +865,7 @@ Updated: 2026-12-18
 
 ## Has Bitcoin ever been rolled back? The March 2013 chain fork
 
-- URL: https://btc.habitschool.kr/story/march-2013-chain-fork/en.html
+- URL: https://btc.habitnara.com/story/march-2013-chain-fork/en.html
 - Partly confirmed · March 11, 2013 · Blocks 225,430-225,454
 - The claim: The Bitcoin blockchain has never been rolled back.
 - One-line conclusion: Not true. On March 11-12, 2013, old-version nodes rejected a large block that version 0.8 accepted, and the chain split in two. Developers and mining pools put their weight behind the old-version side, and 24-25 blocks on the 0.8 side were abandoned. Those blocks are not in today’s chain, so we cannot read them. What the chain does show is that blocks on the surviving side came in slower than usual. The August 2010 value overflow incident also rolled the chain back.
@@ -905,7 +905,7 @@ Updated: 2026-12-18
 
 ## BIP 34 and height 1,983,702: the 2012 block that wrote down a 2046 block number
 
-- URL: https://btc.habitschool.kr/story/bip34-coinbase-height-1983702-year-2046/en.html
+- URL: https://btc.habitnara.com/story/bip34-coinbase-height-1983702-year-2046/en.html
 - Confirmed · January 29, 2012 · around 2046 · Blocks 164,384 · 227,931
 - The claim: The coinbase of a block mined in 2012 already names the height of a block due around 2046, so Bitcoin Core turns a check it had switched off back on from that height.
 - One-line conclusion: True. The coinbase of block 164,384 starts with bytes that read as height 1,983,702. Since block 227,931 in March 2013 every block writes its own height at the very start of its coinbase, so Core skips the check for duplicate transactions on the grounds that the same coinbase cannot appear again. Because a block from before that rule wrote a future height, Core says in its code that it runs the check again from 1,983,702.
@@ -947,7 +947,7 @@ Updated: 2026-12-26
 
 ## The Bitcoin whitepaper PDF hidden in the blockchain, extracted
 
-- URL: https://btc.habitschool.kr/story/bitcoin-whitepaper-in-blockchain/en.html
+- URL: https://btc.habitnara.com/story/bitcoin-whitepaper-in-blockchain/en.html
 - Confirmed · April 6, 2013 · Block 230,009
 - The claim: The entire PDF of Satoshi's Bitcoin whitepaper is stored in the blockchain.
 - One-line conclusion: True. The file extracted from one transaction differs by not a single byte from the whitepaper at bitcoin.org.
@@ -977,7 +977,7 @@ Updated: 2026-12-18
 
 ## Mastercoin's Exodus address sale: 526 transactions, 4,726 BTC in 2013
 
-- URL: https://btc.habitschool.kr/story/mastercoin-exodus-address-2013-token-sale/en.html
+- URL: https://btc.habitnara.com/story/mastercoin-exodus-address-2013-token-sale/en.html
 - Confirmed · July 31 to September 1, 2013 · Blocks 249,498 to 255,365
 - The claim: Over one month in the summer of 2013, Mastercoin took in about 4,700 BTC through a single bitcoin address and gave out a new token, MSC, in return.
 - One-line conclusion: True. We opened all 5,868 blocks of the sale, 249,498 to 255,365: 526 transactions sent money to the address 1EXoDus…, 4,726.88317033 BTC in all. Working out the MSC for each transaction by the rule in Omni Core's code gives 563,162.35762218 MSC, and the developer share written in the code is exactly a tenth of that.
@@ -1021,7 +1021,7 @@ Updated: 2026-12-26
 
 ## 8,000 BTC in a landfill: where James Howells’s bitcoin is now
 
-- URL: https://btc.habitschool.kr/story/james-howells-landfill-8000-btc/en.html
+- URL: https://btc.habitnara.com/story/james-howells-landfill-8000-btc/en.html
 - Partly confirmed · February 22 - April 26, 2009 · Blocks 5,219-12,304
 - The claim: In 2013, a hard drive that James Howells of Britain threw away held the key to 8,000 BTC. The money is still where it was.
 - One-line conclusion: True, going by the address the press presents as Howells’s. From February 22 to April 26, 2009, exactly 8,000 BTC came into this address in 19 transactions, and nothing has ever left it. But that the address is Howells’s and that its key was on that hard drive rests on reports, not on the chain.
@@ -1064,7 +1064,7 @@ Updated: 2026-12-26
 
 ## Patoshi pattern: how many bitcoins does Satoshi have?
 
-- URL: https://btc.habitschool.kr/story/patoshi-pattern-satoshi-coins/en.html
+- URL: https://btc.habitnara.com/story/patoshi-pattern-satoshi-coins/en.html
 - Disputed · 2009–2010 · Early blocks
 - The claim: A single miner mined a large share of the early blocks. That miner was Satoshi and holds about 1.1 million BTC. A pattern in the blocks' nonce values can pick those blocks out.
 - One-line conclusion: The pattern is real. Counted directly, it is hard to put down to chance. Whether that miner is Satoshi is still unknown.
@@ -1100,7 +1100,7 @@ Updated: 2026-12-26
 
 ## Counterparty's proof of burn: about 2,130 BTC sent to an unspendable address
 
-- URL: https://btc.habitschool.kr/story/counterparty-proof-of-burn-2129-btc/en.html
+- URL: https://btc.habitnara.com/story/counterparty-proof-of-burn-2129-btc/en.html
 - Confirmed · January 2 to February 2, 2014 · Blocks 278,310 to 283,810
 - The claim: In January 2014 Counterparty had people burn bitcoin by sending it to an address nobody can spend, and created a new token, XCP, in return. More than 2,000 bitcoin disappeared that way.
 - One-line conclusion: True. In the burn period, blocks 278,310 to 283,810, 2,582 transactions went to the address 1CounterpartyXXXXXXXXXXXXXXXUWLpVr, 2,129.83722537 BTC in all. Not a single satoshi has ever left this address. We took the list of transactions from mempool.space and checked 23 of them against raw blocks ourselves.
@@ -1142,7 +1142,7 @@ Updated: 2026-12-26
 
 ## Did GHash.io really pass 51%? We counted 144 blocks
 
-- URL: https://btc.habitschool.kr/story/ghash-io-51-percent-2014/en.html
+- URL: https://btc.habitnara.com/story/ghash-io-51-percent-2014/en.html
 - Partly confirmed · June 12-13, 2014 · Blocks 305,402-305,545
 - The claim: In June 2014, the mining pool GHash.io passed 51% of all mining and could do whatever it liked with Bitcoin.
 - One-line conclusion: Only the first part is true. Of the 144 blocks that came out over twenty hours on June 12-13, the rewards of 76 went to this pool’s address. But over the whole of June its share was about 37%. And even with more than half, a pool cannot take other people’s money or make up new bitcoins.
@@ -1183,7 +1183,7 @@ Updated: 2026-12-25
 
 ## Bitcoin puzzle #66 solved: are private keys being cracked?
 
-- URL: https://btc.habitschool.kr/story/bitcoin-puzzle-66-solved/en.html
+- URL: https://btc.habitnara.com/story/bitcoin-puzzle-66-solved/en.html
 - Confirmed · January 15, 2015 · Block 339,085
 - The claim: Bitcoin puzzle #66 was solved in 2024. It is a sign that Bitcoin private keys are starting to be cracked.
 - One-line conclusion: No. The private key of puzzle #66 was a 66-bit key from the start. Multiplying the published key 0x2832ed74f2b5e35ee by the generator point gives exactly the public key revealed by the transaction that took the money out on September 12, 2024. An ordinary wallet’s private key is 256 bits, so the range to search is 2¹⁹⁰ times wider. What the puzzle measures is the power to sweep a small range, not evidence that Bitcoin’s cryptography has weakened.
@@ -1226,7 +1226,7 @@ Updated: 2026-12-25
 
 ## The July 2015 BIP66 fork: six blocks abandoned
 
-- URL: https://btc.habitschool.kr/story/july-2015-bip66-fork/en.html
+- URL: https://btc.habitnara.com/story/july-2015-bip66-fork/en.html
 - Partly confirmed · July 4, 2015 · Blocks 363,725-363,736
 - The claim: Right after a soft fork in July 2015, large miners built blocks on top of a block that broke the rules, and the chain split for 6 blocks.
 - One-line conclusion: Mostly true. Counting block versions shows the new rule (BIP66) was enforced from block 363,725 (2015-07-04 01:54 UTC). Soon after, a small miner produced a block under the old rules, and large pools that built on blocks without validating them added blocks on top of it. The 6 abandoned blocks are not in today’s chain, so we cannot read them. In today’s chain, all we see is a trace: blocks came in slower than usual around that time.
@@ -1267,7 +1267,7 @@ Updated: 2026-12-18
 
 ## The 291 BTC transaction fee paid to send 0.0001 BTC
 
-- URL: https://btc.habitschool.kr/story/291-btc-transaction-fee-2016/en.html
+- URL: https://btc.habitnara.com/story/291-btc-transaction-fee-2016/en.html
 - Confirmed · April 26, 2016 · Block 409,008
 - The claim: In 2016, someone paid a fee of 291 BTC to send 0.0001 BTC.
 - One-line conclusion: True. The 13 inputs add up to 291.241 BTC, but there is only one output, of 0.0001 BTC. The remaining 291.2409 BTC, about $136,000 at the price of the time, all became the fee. The mining pool said it would give the money back if the owner came forward. We found no record that it was returned.
@@ -1308,7 +1308,7 @@ Updated: 2026-12-25
 
 ## Is Craig Wright Satoshi? The 2016 “Satoshi signature”, checked
 
-- URL: https://btc.habitschool.kr/story/craig-wright-satoshi-signature/en.html
+- URL: https://btc.habitnara.com/story/craig-wright-satoshi-signature/en.html
 - Confirmed · May 2, 2016 · Block 248
 - The claim: On May 2, 2016, Craig Wright published on a blog a signature made with Satoshi’s key, proving that Wright is Satoshi Nakamoto.
 - One-line conclusion: Not true. The signature in the post was not newly made. It does not differ by a single byte from a signature already in a transaction in block 248 on January 12, 2009. That signature proves only that 2009 transaction, and anyone can copy it from the chain. In 2024 the UK High Court also found that this signature was taken as is from the public blockchain.
@@ -1354,7 +1354,7 @@ Updated: 2026-12-18
 
 ## Second Bitcoin halving: July 9, 2016, block 420,000
 
-- URL: https://btc.habitschool.kr/story/second-bitcoin-halving-2016/en.html
+- URL: https://btc.habitnara.com/story/second-bitcoin-halving-2016/en.html
 - Confirmed · July 9, 2016 · Block 420,000
 - The claim: On July 9, 2016, at block 420,000, the mining reward fell from 25 BTC to 12.5 BTC.
 - One-line conclusion: True. Placed side by side with the block just before it, the cut is plainly visible.
@@ -1382,7 +1382,7 @@ Updated: 2026-12-18
 
 ## How much was the WannaCry ransom? Three Bitcoin addresses
 
-- URL: https://btc.habitschool.kr/story/wannacry-ransom-bitcoin-addresses/en.html
+- URL: https://btc.habitnara.com/story/wannacry-ransom-bitcoin-addresses/en.html
 - Partly confirmed · May 12 - August 3, 2017 · Blocks 466,030-478,796
 - The claim: WannaCry, which locked computers around the world, took bitcoin ransom at three addresses, and the money all left at once three months later.
 - One-line conclusion: True. The chain holds 333 transactions, 51.92690943 BTC, that came into the three addresses, and on August 3, 2017 all of it left in six transactions in a little over an hour. At the price of the time that was about $140,000. Who took it is not on the chain. The US Justice Department’s complaint says who it believes was behind the attack.
@@ -1426,7 +1426,7 @@ Updated: 2026-12-25
 
 ## The Bitcoin Cash hard fork: where the chain split after block 478,558
 
-- URL: https://btc.habitschool.kr/story/bitcoin-cash-fork-2017/en.html
+- URL: https://btc.habitnara.com/story/bitcoin-cash-fork-2017/en.html
 - Confirmed · August 1, 2017 · Block 478,559
 - The claim: On August 1, 2017, Bitcoin split in two. Everyone who held bitcoin at that moment received the same amount of Bitcoin Cash (BCH).
 - One-line conclusion: True. There are two blocks at the height after block 478,558, and both inherit the same past. The chain does not say which one is the “real Bitcoin”.
@@ -1470,7 +1470,7 @@ Updated: 2026-12-18
 
 ## When did SegWit activate? Block 481,824 and the New York Agreement
 
-- URL: https://btc.habitschool.kr/story/segwit-activation-2017/en.html
+- URL: https://btc.habitnara.com/story/segwit-activation-2017/en.html
 - Partly confirmed · August 24, 2017 · Block 481,824
 - The claim: The SegWit (Segregated Witness) rules took effect starting with block 481,824 on August 24, 2017. BTCC, which mined this block, left text supporting the “New York Agreement”.
 - One-line conclusion: Activation is confirmed. Every one of the 2,016 blocks in the lock-in period signaled in favor. That BTCC mined it is an attribution that rests on the text.
@@ -1512,7 +1512,7 @@ Updated: 2026-12-18
 
 ## Why block version numbers come in 1,162 kinds: BIP 320 and version rolling
 
-- URL: https://btc.habitschool.kr/story/version-rolling-asicboost-bip320/en.html
+- URL: https://btc.habitnara.com/story/version-rolling-asicboost-bip320/en.html
 - Confirmed · March 2018 to December 2026 · Blocks 513,424-980,555
 - The claim: The version number in today’s block headers is not a signal to change the rules. It is a value miners keep changing so they can try more hashes.
 - One-line conclusion: True. The headers of the last 2,016 blocks hold 1,162 different version values, and 95.3% set bits 13 to 28, which BIP 320 set aside for use unrelated to signalling. The first block to use those bits is 513,424 of March 14, 2018. Before that, the only thing in that space was a signal of Bitcoin Classic. Why miners change these bits rests on the explanation in BIP 320.
@@ -1552,7 +1552,7 @@ Updated: 2026-12-26
 
 ## QuadrigaCX cold wallets: Gerald Cotten and the missing bitcoin
 
-- URL: https://btc.habitschool.kr/story/quadrigacx-gerald-cotten-cold-wallet/en.html
+- URL: https://btc.habitnara.com/story/quadrigacx-gerald-cotten-cold-wallet/en.html
 - Partly confirmed · February 6, 2019 · December 16, 2022 · Blocks 561,843-561,847 · 767,720-767,723
 - The claim: When QuadrigaCX CEO Gerald Cotten died suddenly in December 2018, customers’ bitcoins were locked forever in a cold wallet that only Cotten could open.
 - One-line conclusion: Not true. The addresses the auditor identified as the cold wallet had been nearly empty since April 2018. On February 6, 2019, after Cotten’s death, the exchange sent 104.335 BTC to these addresses, and all of it left in five transactions on December 16-17, 2022. All 52 signatures we verified ourselves are valid. Someone had the keys. The Ontario Securities Commission concluded that most of the shortfall came not from lost keys but from Cotten’s fraud and trading losses.
@@ -1598,7 +1598,7 @@ Updated: 2026-12-18
 
 ## Third Bitcoin halving (2020) and the New York Times headline
 
-- URL: https://btc.habitschool.kr/story/third-bitcoin-halving-2020-nyt-headline/en.html
+- URL: https://btc.habitnara.com/story/third-bitcoin-halving-2020-nyt-headline/en.html
 - Partly confirmed · May 11, 2020 · Blocks 629,999 · 630,000
 - The claim: In May 2020, a New York Times headline about the Fed's $2.3 trillion rescue was inscribed in the third halving block. It echoed The Times headline in the genesis block.
 - One-line conclusion: The headline is real. But it is in the block just before the halving block, not in the halving block itself.
@@ -1638,7 +1638,7 @@ Updated: 2026-12-18
 
 ## 2020 Twitter hack bitcoin scam: how much came in, and where it went
 
-- URL: https://btc.habitschool.kr/story/twitter-hack-2020-bitcoin-scam/en.html
+- URL: https://btc.habitnara.com/story/twitter-hack-2020-bitcoin-scam/en.html
 - Partly confirmed · July 15, 2020 · Blocks 639,402-639,559
 - The claim: On July 15, 2020, scammers who hacked famous people’s Twitter accounts gathered bitcoin with posts saying “send it and we’ll send back double,” and quickly took the money out.
 - One-line conclusion: Mostly true. The address in the posts, bc1qxy2k…, first received money at 19:04 UTC on July 15, 2020, and by 19:11 the next day had received 12.86465629 BTC in 366 transactions. The first withdrawal came 1 hour 58 minutes after the first deposit, and by the night of July 16, 12.86014652 BTC of it had left. The first five sent round amounts, 1, 1, 2, 1 and 0.8 BTC, to one address. That the posts went up through a hack, and who did it, is an off-chain record.
@@ -1683,7 +1683,7 @@ Updated: 2026-12-18
 
 ## Silk Road’s 69,370 BTC seizure: eight years of coins, traced
 
-- URL: https://btc.habitschool.kr/story/silk-road-69370-btc-seized/en.html
+- URL: https://btc.habitnara.com/story/silk-road-69370-btc-seized/en.html
 - Partly confirmed · November 3, 2020 · Block 655,283
 - The claim: In November 2020 the US government seized 69,370 bitcoin from a hacker called “Individual X”. In 2012 this hacker broke into the drug market Silk Road and took more than 70,000 coins.
 - One-line conclusion: The path of the money is on the chain as told. On May 6, 2012, 54 transactions sent 70,411.46 BTC to two addresses; most of it was gathered into one address in 2013, and on November 3, 2020, 69,370.22491543 BTC moved to a new address. But that the money was Silk Road’s, that it was taken by hacking, and that the new address belongs to the government rests on court records.
@@ -1730,7 +1730,7 @@ Updated: 2026-12-18
 
 ## LuBian’s 127,000 BTC and Chen Zhi: who took the coins?
 
-- URL: https://btc.habitschool.kr/story/lubian-127000-btc-chen-zhi/en.html
+- URL: https://btc.habitnara.com/story/lubian-127000-btc-chen-zhi/en.html
 - Disputed · December 28, 2020 · July 2024 · Blocks 663,400-663,411 · 850,818 · 853,908
 - The claim: In December 2020, hackers stole some 127,000 bitcoins from the Chinese mining pool LuBian.
 - One-line conclusion: Disputed. The chain shows that on December 28, 2020, between 19:40 and 21:26 UTC, in under two hours, 376 transactions took 127,270.07 BTC out of 25 addresses and moved it to 374 new addresses. These 25 are exactly the addresses listed in the US Justice Department’s forfeiture complaint. Yet in July 2024, a party calling itself “LB” used the keys of the same addresses to send 370 messages asking “the whitehat who is saving our asset” to get in touch. Who took the coins is an off-chain story. The US says they are proceeds of Chen Zhi’s crimes and are held by the government; a Chinese agency claims the US hacked them.
@@ -1777,7 +1777,7 @@ Updated: 2026-12-18
 
 ## The Bible verse in block 666,666: who carved Romans 12:21
 
-- URL: https://btc.habitschool.kr/story/bitcoin-block-666666-bible-verse/en.html
+- URL: https://btc.habitnara.com/story/bitcoin-block-666666-bible-verse/en.html
 - Partly confirmed · January 18, 2021 · Block 666,666
 - The claim: Romans 12:21 is carved into Bitcoin block 666,666. Someone aimed at this block and paid many times the usual fee.
 - One-line conclusion: The verse is there. The third transaction of block 666,666 wrote it in 70 bytes in an OP_RETURN output. This transaction paid 597 satoshis per vB, about 14 times the median of 42 for the transactions in this block. But who sent it, and whether it really aimed at this height, is not on the chain.
@@ -1819,7 +1819,7 @@ Updated: 2026-12-26
 
 ## How did the FBI get the Colonial Pipeline ransom back?
 
-- URL: https://btc.habitschool.kr/story/colonial-pipeline-ransom-fbi/en.html
+- URL: https://btc.habitnara.com/story/colonial-pipeline-ransom-fbi/en.html
 - Partly confirmed · May 8 - June 7, 2021 · Blocks 682,603-686,684
 - The claim: Within a month, the FBI got back the bitcoin ransom paid to the hackers who had shut down a US fuel pipeline.
 - One-line conclusion: Mostly true. Of a ransom of about 75 BTC, 63.7 BTC was seized on June 7, 2021. What the chain holds is not a hack but an ordinary signature made with the right key. How the FBI got that key has not been made public.
@@ -1860,7 +1860,7 @@ Updated: 2026-12-25
 
 ## Do Bitcoin blocks really come every 10 minutes? 770,000 gaps
 
-- URL: https://btc.habitschool.kr/story/bitcoin-block-time-10-minutes/en.html
+- URL: https://btc.habitnara.com/story/bitcoin-block-time-10-minutes/en.html
 - Confirmed · 2009 - present · Blocks 0-980,555
 - The claim: Bitcoin blocks come at a rate of about one every 10 minutes, but the actual gaps are very uneven.
 - One-line conclusion: True. Measured over the 770,000-odd gaps since block 210,000, the average is 9 minutes 35 seconds. But only 7.5% of the gaps fall between 9 and 11 minutes. 10% were under 1 minute, and 35% were over 10 minutes.
@@ -1898,7 +1898,7 @@ Updated: 2026-12-25
 
 ## China’s mining ban and Bitcoin’s biggest difficulty drop (2021)
 
-- URL: https://btc.habitschool.kr/story/china-mining-ban-difficulty-drop-2021/en.html
+- URL: https://btc.habitnara.com/story/china-mining-ban-difficulty-drop-2021/en.html
 - Partly confirmed · July 3, 2021 · Block 689,472
 - The claim: In summer 2021, after China shut down mining, Bitcoin’s difficulty fell by nearly 28% in one step, the largest drop ever.
 - One-line conclusion: The numbers are true. At block 689,472 difficulty fell 27.94%, the largest drop among all 486 adjustments so far. It happened because the 2,016 blocks before it took 19.43 days instead of 14. That miners left because of China’s crackdown is an off-chain record.
@@ -1937,7 +1937,7 @@ Updated: 2026-12-18
 
 ## Taproot activation: block 709,632 and 98.4% miner support
 
-- URL: https://btc.habitschool.kr/story/taproot-activation-2021/en.html
+- URL: https://btc.habitnara.com/story/taproot-activation-2021/en.html
 - Confirmed · November 14, 2021 · Block 709,632
 - The claim: Taproot rules applied from block 709,632 on November 14, 2021. It was the result of more than 90% of miners signaling support.
 - One-line conclusion: True. Counting the 2,016 voting blocks ourselves, 1,983 blocks (98.4%) were in favor. This is a rule that comes up again later in the quantum debate.
@@ -1971,7 +1971,7 @@ Updated: 2026-12-18
 
 ## Bitfinex hack: were the 94,643 BTC really returned?
 
-- URL: https://btc.habitschool.kr/story/bitfinex-hack-bitcoin-returned/en.html
+- URL: https://btc.habitnara.com/story/bitfinex-hack-bitcoin-returned/en.html
 - Partly confirmed · February 1, 2022 · Blocks 721,283-721,296
 - The claim: The bitcoin stolen from Bitfinex in 2016 was recovered by the US government in 2022 and returned to Bitfinex.
 - One-line conclusion: Half true. On February 1, 2022, 23 transactions moved 94,643.29837084 BTC to one address, and the amount matches the seizure the US Justice Department reported to the court down to the eighth decimal place. Not a single coin has left that address since. According to reports, in 2025 the court set restitution to Bitfinex at $0 and sent the ownership dispute to a separate proceeding. That the coins were returned is not yet true.
@@ -2013,7 +2013,7 @@ Updated: 2026-12-18
 
 ## The lowest Bitcoin block hash ever: block 756,951
 
-- URL: https://btc.habitschool.kr/story/lowest-bitcoin-block-hash/en.html
+- URL: https://btc.habitnara.com/story/lowest-bitcoin-block-hash/en.html
 - Confirmed · October 4, 2022 · Block 756,951
 - The claim: Block 756,951, mined in October 2022, has the smallest hash in history. So it is the hardest block ever mined in Bitcoin.
 - One-line conclusion: Half right. Its hash is the smallest of all 980,556 blocks so far, with 97 leading zero bits. But the rule at the time asked for 76, and its difficulty was the same as the blocks around it. The other 21 bits were luck. Bitcoin weighs a block by the work its target required, not by how small its hash turned out. The hardest target so far belongs to block 921,312, which is 4.97 times harder than 756,951.
@@ -2050,7 +2050,7 @@ Updated: 2026-12-18
 
 ## Does El Salvador really buy 1 bitcoin a day? Chain vs. IMF
 
-- URL: https://btc.habitschool.kr/story/el-salvador-1-btc-a-day/en.html
+- URL: https://btc.habitnara.com/story/el-salvador-1-btc-a-day/en.html
 - Disputed · Since November 2022 · Blocks 912,321 · 980,053-980,468
 - The claim: Since November 2022, the government of El Salvador has been buying and accumulating one bitcoin every day.
 - One-line conclusion: Disputed. That exactly 1 BTC comes into a government address every day is plainly visible on the chain. On December 13-16, 2026, too, it came in once a day. But the chain does not say whether that money was newly bought or came from another government wallet or from donors. In a 2025 report, the IMF said the growth in holdings was the result of consolidating government wallets, and in 2026 it said the part added since June 2025 came from donations, not public funds. The president has kept saying that bitcoin is bought every day.
@@ -2095,7 +2095,7 @@ Updated: 2026-12-18
 
 ## The first Ordinals inscription: inscription 0, read from the block
 
-- URL: https://btc.habitschool.kr/story/first-ordinals-inscription/en.html
+- URL: https://btc.habitnara.com/story/first-ordinals-inscription/en.html
 - Partly confirmed · December 14, 2022 · Block 767,430
 - The claim: On December 14, 2022, Casey Rodarmor made the first “inscription.” It was the start of the craze for images on Bitcoin.
 - One-line conclusion: We confirmed that the picture went into the block that day. “First” and “who” rest on his own account.
@@ -2132,7 +2132,7 @@ Updated: 2026-12-25
 
 ## The largest Bitcoin block: block 774,628 and its 4 MB picture
 
-- URL: https://btc.habitschool.kr/story/largest-bitcoin-block-774628/en.html
+- URL: https://btc.habitnara.com/story/largest-bitcoin-block-774628/en.html
 - Partly confirmed · February 1, 2023 · Block 774,628
 - The claim: On February 1, 2023, block 774,628, at about 4 MB, became the largest block in Bitcoin’s history. A single picture inside it filled almost the whole block.
 - One-line conclusion: The size and the picture are on the chain as told. Of 3,955,272 bytes, one transaction takes 99.57%, and a JPEG picture sits inside it. “Largest ever” rests on records that measured every block. Still, the rules do not allow any block more than 45 KB bigger than this one.
@@ -2175,7 +2175,7 @@ Updated: 2026-12-18
 
 ## The 83 BTC transaction fee of 2023: was it really a mistake?
 
-- URL: https://btc.habitschool.kr/story/83-btc-transaction-fee/en.html
+- URL: https://btc.habitnara.com/story/83-btc-transaction-fee/en.html
 - Partly confirmed · November 23, 2023 · Block 818,087
 - The claim: On November 23, 2023, someone paid 83.65 BTC (about $3.1 million) as a fee by mistake. It is the largest fee in history.
 - One-line conclusion: The 83.65 BTC fee is real. But what the chain shows does not look like a slip of the finger. The receiving address swept coins 47 times in about a month, each time paying a round share such as 25%, 40% or 60% as the fee. Counted in BTC, the 291 BTC fee of 2016 is larger.
@@ -2222,7 +2222,7 @@ Updated: 2026-12-18
 
 ## Who sent 26.9 BTC to Satoshi’s address?
 
-- URL: https://btc.habitschool.kr/story/26-btc-sent-to-satoshi-genesis-address/en.html
+- URL: https://btc.habitnara.com/story/26-btc-sent-to-satoshi-genesis-address/en.html
 - Partly confirmed · January 5, 2024 · Block 824,513
 - The claim: In January 2024, someone sent 26.9 BTC to the address of Bitcoin’s first block. It is a signal that Satoshi is back.
 - One-line conclusion: The transfer is real; the interpretation is wrong. On January 5, 2024, one transaction sent 26.91679286 BTC to the address of the first block. But receiving money takes no key. This address has never once signed anything.
@@ -2264,7 +2264,7 @@ Updated: 2026-12-25
 
 ## Fourth Bitcoin halving (2024): fees 12 times the block reward
 
-- URL: https://btc.habitschool.kr/story/fourth-bitcoin-halving-2024/en.html
+- URL: https://btc.habitnara.com/story/fourth-bitcoin-halving-2024/en.html
 - Partly confirmed · April 20, 2024 · Block 840,000
 - The claim: On April 20, 2024, at block 840,000, the reward dropped to 3.125 BTC. Runes launched in the same block, and the block's fees came to more than 12 times the reward.
 - One-line conclusion: The halving and the large fees are confirmed. Two out of every three transactions in this block were Runes.
@@ -2306,7 +2306,7 @@ Updated: 2026-12-18
 
 ## DMM Bitcoin hack: how 4,502.9 BTC was taken
 
-- URL: https://btc.habitschool.kr/story/dmm-bitcoin-hack-4502-btc/en.html
+- URL: https://btc.habitnara.com/story/dmm-bitcoin-hack-4502-btc/en.html
 - Partly confirmed · May 31, 2024 · Block 845,859
 - The claim: On May 31, 2024, 4,502.9 BTC was stolen from the Japanese exchange DMM Bitcoin.
 - One-line conclusion: True. One transaction in block 845,859 sent 4,502.9 BTC to an unfamiliar address. The signatures are not forged; they are valid signatures made with two of the three keys. The receiving address has the same first five and last two characters as an address the wallet had sent money to two days earlier. Who did it, and how, comes from the police announcement.
@@ -2350,7 +2350,7 @@ Updated: 2026-12-25
 
 ## Germany’s 50,000 bitcoin sale: Saxony and movie2k
 
-- URL: https://btc.habitschool.kr/story/germany-saxony-sold-50000-bitcoin/en.html
+- URL: https://btc.habitnara.com/story/germany-saxony-sold-50000-bitcoin/en.html
 - Partly confirmed · January 16 - July 12, 2024 · Blocks 826,029-851,868
 - The claim: In summer 2024, Germany took just a few weeks to sell all of the roughly 50,000 bitcoins it had seized.
 - One-line conclusion: True, but the seller was not the German federal government. It was the prosecutors of the state of Saxony. The 49,858.88 BTC gathered on January 16 began to leave on June 19 and reached 0 on July 12. That the sale brought in about €2.64 billion is the prosecutors’ own statement.
@@ -2391,7 +2391,7 @@ Updated: 2026-12-25
 
 ## Mt. Gox repayments: how much bitcoin is still left?
 
-- URL: https://btc.habitschool.kr/story/mt-gox-repayment-bitcoin-left/en.html
+- URL: https://btc.habitnara.com/story/mt-gox-repayment-bitcoin-left/en.html
 - Partly confirmed · May 2024 - June 2026 · Blocks 845,446-952,072
 - The claim: In 2024, the Mt. Gox trustee returned all of the 140,000-odd remaining bitcoins to creditors.
 - One-line conclusion: Half true. On May 28, 2024, 141,686.19845863 BTC was gathered into one address, and on July 16, 48,641.24 BTC of it went to another address in one go. More left several times after that. But the 24,051.76 BTC and 10,306.35 BTC set aside in December 2024 and June 2026 had not moved as of December 18, 2026. In October 2026 the trustee pushed the repayment deadline back again, to October 31, 2027. Which exchange the receiving addresses belong to is also off-chain information.
@@ -2437,7 +2437,7 @@ Updated: 2026-12-18
 
 ## The 80,000 BTC whale of July 2025: was it a quantum computer?
 
-- URL: https://btc.habitschool.kr/story/80000-btc-whale-july-2025/en.html
+- URL: https://btc.habitnara.com/story/80000-btc-whale-july-2025/en.html
 - Partly confirmed · July 4, 2025 · Blocks 903,916 to 903,985
 - The claim: On July 4, 2025, 80,000 BTC that had not moved since 2011 was moved in a single day. Talk spread that a quantum computer had broken the cryptography of the old wallets.
 - One-line conclusion: The move is real. But these wallets had never exposed a public key before the move, so a quantum computer had nothing to work with.
@@ -2479,7 +2479,7 @@ Updated: 2026-12-18
 
 ## Gwangju prosecutors’ 320 bitcoins: how they left and returned
 
-- URL: https://btc.habitschool.kr/story/gwangju-prosecutors-320-btc/en.html
+- URL: https://btc.habitnara.com/story/gwangju-prosecutors-320-btc/en.html
 - Partly confirmed · August 21, 2025 - February 17, 2026 · Blocks 910,991-937,069
 - The claim: 320 bitcoins seized and held by the Gwangju District Prosecutors’ Office in South Korea vanished through phishing, and half a year later all of it came back.
 - One-line conclusion: True. 320.88 BTC left all at once on August 21, 2025, and all of it came back on the night of February 17, 2026. For the 180 days in between, the money stayed at one address. Who stole it and why they returned it is not on the chain. The news reports do not give the addresses, so we found these transactions by matching the amounts, dates and times.
@@ -2522,7 +2522,7 @@ Updated: 2026-12-25
 
 ## Bithumb’s 620,000 BTC error: what is on the chain?
 
-- URL: https://btc.habitschool.kr/story/bithumb-620000-btc-error/en.html
+- URL: https://btc.habitnara.com/story/bithumb-620000-btc-error/en.html
 - Not provable from the chain alone · February 6, 2026 · Off-chain event
 - The claim: On February 6, 2026, the exchange Bithumb sent 620,000 bitcoins to 249 users.
 - One-line conclusion: Those bitcoins were not on the chain. An employee entered the unit as “BTC” instead of “won”, and only the numbers in the company’s ledger went up by 620,000. Adding up every Bitcoin transaction in the world in the 40 minutes from 7 p.m. that evening gives just 87,100 BTC. But users who saw the numbers sold 1,788 of them, and that loss was real.
@@ -2562,7 +2562,7 @@ Updated: 2026-12-25
 
 ## Bitcoin and quantum computers: which addresses are at risk first?
 
-- URL: https://btc.habitschool.kr/story/bitcoin-quantum-exposed-public-keys/en.html
+- URL: https://btc.habitnara.com/story/bitcoin-quantum-exposed-public-keys/en.html
 - Partly confirmed · 2009 to present · Blocks 0 to 60,000 and overall
 - The claim: Coins from Satoshi's era have their public keys written on the chain as is, so they are the first at risk once a powerful quantum computer exists.
 - One-line conclusion: It is true that public keys are exposed in the early blocks. The overall scale is an estimate that varies with how you count.
@@ -2602,7 +2602,7 @@ Updated: 2026-12-18
 
 ## Can Google’s quantum computer break Bitcoin in 9 minutes?
 
-- URL: https://btc.habitschool.kr/story/google-quantum-bitcoin-9-minutes/en.html
+- URL: https://btc.habitnara.com/story/google-quantum-bitcoin-9-minutes/en.html
 - Not provable from the chain alone · March 30, 2026 · Event outside the chain
 - The claim: Google said a quantum computer could break Bitcoin's cryptography in 9 minutes.
 - One-line conclusion: It is an estimate for when a computer that does not yet exist is built. The paper itself says such a computer does not exist today.
@@ -2636,7 +2636,7 @@ Updated: 2026-12-18
 
 ## A quantum computer broke a 15-bit key? What the 1 BTC prize shows
 
-- URL: https://btc.habitschool.kr/story/quantum-computer-15-bit-key-prize/en.html
+- URL: https://btc.habitnara.com/story/quantum-computer-15-bit-key-prize/en.html
 - Disputed · April 24, 2026 · Event outside the chain
 - The claim: A researcher used a publicly available quantum computer to solve a 15-bit key of the same kind of cryptography Bitcoin uses, and received 1 BTC.
 - One-line conclusion: It is true that the prize was awarded. But the size is one where even random guessing succeeds almost half the time, so it is weak evidence that a quantum computer solved it.
@@ -2674,7 +2674,7 @@ Updated: 2026-12-25
 
 ## BIP-110 soft fork signals counted: 55% was needed and 2.53% came
 
-- URL: https://btc.habitschool.kr/story/bip-110-soft-fork-signal-2-53-percent/en.html
+- URL: https://btc.habitnara.com/story/bip-110-soft-fork-signal-2-53-percent/en.html
 - Confirmed · December 2025 to August 2026 · Blocks 927,360-963,647
 - The claim: The data-limiting soft fork BIP-110 could only turn on if 55% of blocks signalled for it, but even at its peak it reached just 2.53%, and the chain carried on without it.
 - One-line conclusion: True. We counted, period by 2,016-block period, the blocks that signalled with bit 4. The busiest period had 51, or 2.53%, and the bar was 1,109 (55%). From block 961,632, where the period of mandatory signalling began, not one block in 2,016 signalled. That the nodes enforcing the rule split off and then stalled rests on reports.
@@ -2718,7 +2718,7 @@ Updated: 2026-12-26
 
 ## Freezing Satoshi’s coins: has Bitcoin decided anything?
 
-- URL: https://btc.habitschool.kr/story/freeze-satoshi-coins-quantum/en.html
+- URL: https://btc.habitnara.com/story/freeze-satoshi-coins-quantum/en.html
 - Disputed · 2025 to present · Blocks 978,540 to 980,555
 - The claim: Bitcoin has decided to freeze Satoshi's coins to prepare for quantum computers.
 - One-line conclusion: Nothing is decided. Every proposal is a draft, and no vote in favor of an upgrade is visible in the latest 2,016 blocks either.
@@ -2758,7 +2758,7 @@ Updated: 2026-12-18
 
 ## Bitcoin mined in 2009 moves after 17 years: is it Satoshi?
 
-- URL: https://btc.habitschool.kr/story/2009-bitcoin-moved-2026/en.html
+- URL: https://btc.habitnara.com/story/2009-bitcoin-moved-2026/en.html
 - Partly confirmed · December 3, 2026 · Block 978,592
 - The claim: In December 2026, hundreds of block rewards mined in 2009 moved for the first time in 17 years. It is a sign that Satoshi’s coins have woken up.
 - One-line conclusion: They did move. The three transactions we read moved 50 BTC rewards from 2009-2010 blocks to new addresses in December 2026, and all 13 signatures are valid: someone holding the keys to those rewards signed. But the count of 397 comes from an analytics firm, and the chain does not say whether the owner is Satoshi. Two of the three blocks fall outside Satoshi’s mining pattern.
@@ -2802,7 +2802,7 @@ Updated: 2026-12-18
 
 ## Solo-mined Bitcoin block 980,373: how a small miner got 3.14 BTC
 
-- URL: https://btc.habitschool.kr/story/solo-miner-block-980373/en.html
+- URL: https://btc.habitnara.com/story/solo-miner-block-980373/en.html
 - Partly confirmed · December 16, 2026 · Block 980,373
 - The claim: In December 2026 a small mining machine running alone at home mined a block and kept the whole 3.14 BTC reward.
 - One-line conclusion: It is true that one address got the whole reward. The 3.13790601 BTC of block 980,373 went out through one output, and the reward transaction carries the mark of Public-Pool, which people mining alone use. But that the machine was a small 2.4 TH/s miner at home is the seller’s guess. For one such machine, this would happen once in about 7,600 years on average.
@@ -2842,7 +2842,7 @@ Updated: 2026-12-26
 
 ## The total work of bitcoin mining: half of it piled up after 2025
 
-- URL: https://btc.habitschool.kr/story/bitcoin-total-chainwork-half-since-2025/en.html
+- URL: https://btc.habitnara.com/story/bitcoin-total-chainwork-half-since-2025/en.html
 - Confirmed · January 2009 to December 2026 · Blocks 0 to 980,555
 - The claim: Half of all the computing miners have done since bitcoin began was done in less than the last two years.
 - One-line conclusion: True. For each of the 980,556 block headers we worked out from its target how many hashes finding that block takes, and added them up. The sum is about 1.09×10^29, and half of it piled up after block 885,354 of February 26, 2025. The sum up to block 966,143 matches the value written in Bitcoin Core's code to the last digit.
@@ -2883,7 +2883,7 @@ Updated: 2026-12-26
 
 ## Will Bitcoin stop in 2106? The end of its 4-byte clock
 
-- URL: https://btc.habitschool.kr/story/bitcoin-year-2106-problem/en.html
+- URL: https://btc.habitnara.com/story/bitcoin-year-2106-problem/en.html
 - Confirmed · February 7, 2106 · The 4 time bytes of the block header
 - The claim: The time field of a Bitcoin block is 4 bytes, so after February 7, 2106 no later time can be written.
 - One-line conclusion: True. The latest time this field can hold is February 7, 2106, 06:28:15 UTC. Unless the rules are changed, the chain will stop around then, unable to make a new block. The well-known “year 2038 problem” is a limit of signed 4-byte numbers and does not apply here. There are still 79 years left.
